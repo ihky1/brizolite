@@ -19,7 +19,8 @@ Not a chatbot. Not a reasoning engine. A stone that knows things quickly.
 
 ## Status
 
-Technical specification — coming soon.
+Draft architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
+paper notes: [docs/PAPERS.md](docs/PAPERS.md).
 
 ## License
 
