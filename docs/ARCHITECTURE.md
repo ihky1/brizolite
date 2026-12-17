@@ -952,3 +952,67 @@ pre-registered gates do. The protocol:
 "Improving on the tests" in the literal sense is exactly what this protocol
 forbids: test scores are read-only evidence about generalisation, used to accept
 or reject a pre-registered claim, not a search signal.
+
+## 12. Size ladder and ultra-small options (search notes, 17 Dec 2026)
+
+Can brizolite be ultra-small? Yes, inside a declared task envelope. Can a
+10-70M model be as strong as a large general decision model? Not on current
+evidence. Numbers below are public reports; most tiny numbers are in-domain or
+self-scored, so treat them as tiers, not one leaderboard.
+
+| Class | Examples | Footprint / speed | Reported strength | Where it breaks |
+|---|---|---|---|---|
+| 10-20M | TinyDecide 10.4M (ELECTRA-small, 12 layers, width 256, 4-bit, 6.2 MB, JS/Python/Rust/ESP32); Bekko v0 17M (4M active, ~29 MB ONNX in browser) | Cardputer (ESP32-S3, 8 MB flash) 1.1 s for 4 questions / 67 tokens; browser CPU | TinyDecide held-out tiers 82.2-92.4% on known question types, new messages, numbers/dates/contacts; 65.2% on unseen task families; ECE 0.02-0.15. Bekko 17M S1MB Task Avg 27.57 (gen 18.96) | NLI/two-step reasoning near chance; first 127 tokens only; unknown instructions/domains; Decision Index 5.77 self-scored |
+| 68-400M encoders | Bekko 68M / 400M (Ettin-reranker init); Anarkali 150M web ONNX; Laya 421M, Von/Verdict ~395M, OpenDecider nano ~400M, GLiNER2.5-Decide 340M | ONNX/CPU; Laya ~33 ms T4; Bekko 400M ran 26,269 judgments in 133 s on RTX 5090 vs ~59 min for Jev over API | Bekko 400M S1MB Task Avg 50.60 (Jev 59.59; 2nd of 23 by Borda on the 30 Sep snapshot); generalisation 54.48 vs Jev 96.27; 68M 40.46 / 32.48; fine-tuned Laya 76.6 on typed-decisions | zero-shot/generalisation weak; fixed context; needs domain data; 400M is 9-20 points behind Jev on generalisation |
+| 0.4-0.8B | GLiDE 0.4B/0.8B (Qwen hybrid, non-causal full-attention, distilled from reasoning teachers); 0.8B decoder LoRA (Kev, OpenJev) | GPU or fast edge | GLiDE 0.4B beats every evaluated model of equal or smaller size on HF Decision Index | 0.8B decoders were weak zero-shot on S1MB (~18-22 Task Avg) |
+| 2-4B | Liquid d1-3B (8 ms RTX 4090, 30 ms M5 Pro, 50 ms Orin Nano), OpenJev-4B, Kev-4B, GLiDE 2B | consumer GPU | accuracy/price sweet spot for general decisions | still GPU-class vs 400M CPU |
+| 27-30B | GLiDE 27B (71.52 hidden-set score, 2.0% ECE, 92.9 ms one GPU), Jev, Clef, Starlord | one big GPU / hosted | leaderboard top | not edge |
+
+What actually moves the frontier down:
+
+1. **Data, not parameters.** Bekko's author names diverse high-quality synthetic
+   plus public data as the main lever (Bekko trained on ~6.59M cases); Glide
+   distills reasoning teachers; TinyDecide used public tasks + ~62k real
+   messages labelled by a 35B teacher + programmatic checks + an ensemble
+   teacher. [Bekko][TinyDecide][GLiDE]
+2. **Initialization.** At 68M, Ettin-reranker init beat Ettin-encoder on all
+   three types (overall CE 0.718 vs 0.762); retrieval/reranker pretraining is a
+   better start than MLM-only for decision scoring. [Bekko]
+3. **Distillation from strong teachers.** GLiDE removes causal masking from
+   full-attention layers, builds soft targets from direct and post-thinking
+   teacher distributions (blend only when direct confidence < 0.8), trains with
+   0.3 CE + 0.7 KL, progressive rounds with weight averaging; five sizes
+   0.4-27B each beat equal/smaller alternatives. FunDM keeps ~99% of a frozen
+   LLM's accuracy with a head over 24/36 layers and KL on unlabelled questions.
+   Teacher bias is inherited (B3), so verify against outcomes. [GLiDE][FunDM][TeacherSupervision]
+4. **Tiny-friendly architecture and export.** Shared-prefix attention (Bekko),
+   question isolation and a 16k vocabulary that still keeps every character
+   (TinyDecide), 4-bit matrices, ONNX; the 17M Bekko fits a browser, the 10.4M
+   TinyDecide fits an 8 MB MCU. [Bekko][TinyDecide]
+5. **Specialisation is a lever and a trap.** Curated menus (JevCascade: 0.8B on
+   a 5-option menu 95.4% vs 4B on all 150 labels 80.0%); seven finance corpora
+   showed narrow fine-tuning costs 9-45 points of general decision competence,
+   recovered by a mixed-corpus remediation; mid-scale 2B had the best ECE
+   (0.026) among 0.8B-32B rungs. [JevCascade][HonestSmall]
+6. **Zero-parameter baselines first.** Fitted linear heads on PCA features
+   (~14 microseconds, from ~6 examples), TF-IDF/logreg, deterministic rules;
+   graduate to the neural model only where they lose. [Laya/Vega][bmTiny]
+7. **Cascade.** Small model answers confident cases; larger model or human
+   handles the rest; gains scale with confidence AUROC (rank corr 0.87).
+   [SystemSwitch][JevCascade]
+8. **Honest reporting.** Split in-envelope, new-wording, and unseen-family
+   accuracy; never quote a familiar-domain tier as general strength. Bekko
+   shows the gap directly (S1MB Task Avg 50.60 vs generalisation 54.48 for
+   400M against Jev 59.59 / 96.27). [Bekko]
+
+**Implication for brizolite.** A same-recipe ladder is realistic:
+
+- **brizolite-Nano** (~10-20M, distilled from the larger rungs, 4-bit ONNX) for
+  one declared envelope: short messages, fixed question families, 2-32 options,
+  CPU/MCU.
+- **brizolite-E** (100-400M encoder, ModernBERT/Ettin-class, our mask and
+  coverage head) for local general decisions.
+- **brizolite-L** (0.4-4B distilled decoder/encoder) for near-Jev decisions.
+
+Build the smallest by distillation from the larger rungs, not from scratch, and
+do not promise Jev-level generality at 10-70M on current evidence.

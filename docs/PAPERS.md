@@ -1038,3 +1038,102 @@ etc.). None of their titles/abstracts described a new core decision architecture
 mechanism beyond those in H1-H5. The 8 non-paper ledger pages: 5 were read in the
 first pass; Vercel's latency note, robbalian/rev, and TypeSafe workflow evals were
 not opened.
+
+## I. Ultra-small models (size search, 17 Dec 2026)
+
+- **TinyDecide** (huggingface.co/TheREZOR/TinyDecide; Apache-2.0; Dec 2026
+  release, earlier Oct posts). 10.4M build and 13.8M build (full 30,534-token
+  vocab). Backbone ELECTRA-small (12 layers, width 256), FFN cut 1024 -> 768,
+  vocab 16,000 keeping every character. 4-bit matrices and embeddings; 6.2 MB
+  (10.4M) / 10 MB (13.8M). Engines in JS (reference, matches PyTorch to 3e-6),
+  Python, Rust, and ESP32-S3 (8-bit activations, probabilities within ~0.02).
+  One message + any number of questions; each question attends to the message
+  but not to other questions; reads first 127 tokens. On an M5Stack Cardputer
+  (ESP32-S3, 8 MB flash) the 4-question, 67-token quick start takes 1.1 s.
+  Training: public labelled tasks with benchmark train splits excluded, ~62k
+  real messages labelled by Qwen3.6-35B-A3B, programmatic checks for
+  numbers/times/contacts; distilled from an ensemble of two full-size models;
+  proper scoring rules with one temperature per answer type. Held-out tiers:
+  82.8% known types / new messages; 82.2% new wording; 86.3% new question kinds
+  (teacher agreement); 86.3% unseen public slot types; 92.4% numbers, times,
+  counts, contacts; 82.0% steering attempts; 65.2% on 10 unseen public task
+  families. ECE 0.02-0.15 on tiers with true labels. Decision Index self-scored
+  5.77 (10.4M) / 6.31 (13.8M) against 2026-09-28 board; first among <100M
+  entries if self-score accepted. Limits: English; first 127 tokens; short
+  everyday messages; NLI/two-step reasoning close to chance. **Adopt**: proof
+  that ~10M/6 MB on an MCU is real for a narrow envelope; 4-bit export recipe;
+  question isolation at tiny scale; proper-scoring + per-type T.
+- **Bekko System One v0** (HF blog "Bekko System One: building ultra-small
+  decision models that run in a browser", 30 Sep 2026; github.com/hotchpotch/bekko-system-one;
+  S1MB blog). 17M / 68M / 400M; all parameters vs "active" excluding lookup
+  embeddings (17M: ~4M AP; 68M: 42M AP; 400M: 343M AP). Backbone: Ettin family
+  (ModernBERT architecture; Ettin-reranker initialization better than
+  Ettin-encoder at 68M: overall CE 0.718 vs 0.762; 17M nearly tied). Architecture:
+  shared prefix (state + instruction) K/V computed once, each candidate block
+  attends to prefix + itself, never other candidates; candidate-only mean
+  pooling into scoring head. 17M exported as ONNX + INT8 token lookup, ~29 MB,
+  runs in browser CPU. S1MB (137 benchmarks, 26,269 judgments): Task Avg 400M
+  50.60, 68M 40.46, 17M 27.57 vs Jev 1.13 59.59; Borda 400M 76.21 (2nd of 23 on
+  the 30 Sep snapshot, above Open-Jev-9B/27B), 68M 62.23, 17M 46.57; but
+  generalisation benchmarks (synthetic, GPT-6-Astra): Jev 96.27, Bekko 400M
+  54.48, 68M 32.48, 17M 18.96. Training ~2 h (17M), 5.5 h (68M), 25 h (400M) on
+  one RTX 5090 on ~6.59M cases (153 subsets). Author's conclusion: data quality
+  (synthetic + public) matters more than architecture; sub-100M active models
+  could eventually get close on generalisation, not yet. S1MB blog: 23 models,
+  Jev Borda 86.51 first, Bekko 400M second, 68M 10th, 17M 12th. Benchmark
+  Almanac (17 Dec 2026): 219 entries, top superion-s1-v6-int4e-vllm-kv1 77.5,
+  pplx-decider-v1.2 72.8. **Adopt**: shared-prefix attention is a cheap tiny
+  architecture (aligns with our prefix-tree mask); Ettin-reranker init; active
+  param reporting; in-domain vs generalisation split; realistic 17M/68M/400M
+  expectations. Caveats: S1MB training domains overlap evaluation (author
+  discloses 77 subset names in common).
+- **GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning
+  Teachers** (2611.26509, Fastino; 0.4B / 0.8B / 2B / 9B / 27B). Builds on Qwen
+  hybrid: removes causal mask from the 16 full-attention layers (keeps causal
+  Gated DeltaNet recurrence), dedicated 255-option-code readout initialized
+  from LM-head rows, answer prefix position. Progressive training: LoRA
+  reasoning teacher (64k traces), remove causal mask + soft-target distillation
+  from multiple teachers (target = average of direct and post-thinking
+  distributions when direct confidence < 0.8, else direct), five short rounds
+  with recursive weight averaging, final diverse mixture; loss 0.3 CE + 0.7 KL.
+  Each of five sizes outscores alternatives of equal or smaller size on HF
+  Decision Index; 27B V1.2 rank 1 with 71.52 hidden-set score, ECE 2.0% with no
+  post-hoc temperature, 92.9 ms median on one GPU. **Adopt**: reasoning
+  distillation recipe for our decoder/tiny tracks; non-causal full-attention
+  layers; 255-way option readout; confidence-gated soft-target blending.
+- **Honest Small Decision Models for Finance: Scale, Specialization Collapse,
+  and Mixed-Corpus Remediation** (2611.03755; 0.8B-32B, nine rungs, two
+  families). Narrow fine-tuning cost 9-45 points of general decision
+  competence; effect shrinks with scale; mixed-corpus remediation recovers it;
+  on reality-labelled outcomes every rung sat at the prior (honest flat
+  probabilities); best ECE at 2B (0.026) degrading at 9-32B under prior drift.
+  **Adopt**: size ladder with mixed-corpus training; calibration sweet spot at
+  mid-scale; don't ship narrow adapters without retaining mix.
+- **Student-Guided Teacher Distillation for Efficient LLM Task Routing**
+  (2610.02516). Compact ModernBERT predicts the full 60-category distribution
+  and proposes top-k; a larger DeBERTa-v3 zero-shot NLI teacher reranks only
+  top-k; iterate. Best student 77.5% teacher agreement; Coverage@16 91-100%.
+  Warning: truncated top-k teacher scores are biased KL targets (zeroing unseen
+  classes removes dark knowledge). **Adopt**: top-k teacher-efficient
+  distillation for large taxonomies; don't KL-distill truncated targets.
+- **Anarkali** (github.com/ToufiqQureshi/anarkali; Apache-2.0). Earlier 68M
+  general typed-decision engine; now focused on web-page decisions (page_type,
+  price_field, in_stock) on an Ettin-150M encoder, ONNX CPU-only release,
+  abstains on unsure pages; `/v1/systemone`. No web-decision results published
+  yet. **Adopt**: template for a narrow ONNX specialist.
+- **FunDM** (first pass, 2610.17175): label-free KL distillation from a frozen
+  LLM's answer probabilities into a head over 24/36 layers; ~99% accuracy,
+  1.56x batched throughput, ~1/3 less peak memory. **Adopt**: tiny-rung
+  distillation baseline.
+- **μLM** (NeurIPS 2026; OpenReview yochffTF7t, not fully read): memory-first
+  sub-100M LM design for edge devices. Background only for backbone choice.
+- Other micro-entries found in the search: `bm-a/tiny-decide` (embedding +
+  rule/pipeline approach, ~0.9 ms CPU, 90% on 60 synthetic tickets, 0 stars —
+  toy baseline, unverified); `Christian1011/tinydecide` (not a model: it wraps
+  a decision API, compiles a ~0.16 MB local surrogate after 2,000 logged
+  answers, ~8 µs/call, certifies >= 98% agreement at 95% confidence with
+  fallback on drift; useful "graduate from the API" pattern); "superion-s1-v6-int4e"
+  (int4 quantized entry topping S1MB Dec 2026 at 77.5, not investigated).
+- **TinyDecide / Bekko evaluation caveat**: tiny-headline numbers are mostly
+  in-domain (known task types) or self-scored; do not compare them directly
+  with Jev's zero-shot benchmark numbers.
