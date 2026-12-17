@@ -241,7 +241,7 @@ arXiv:2610.20951 · read: method, results, appendices.
 - **Negative result**: retrofitting loops onto Qwen3.5-0.8B (ReZero gates on
   layers 8-15, rank 16) gave no gain; gates stayed ~0.006. Needs native looped
   pretraining.
-- **Adopt**: optional Brizolite-D track (5.6); use "agreement with deepest
+- **Adopt**: optional brizolite-D track (5.6); use "agreement with deepest
   readout" as a model-internal uncertainty signal for depth decisions.
 - Caveat: looped pretrained backbones are scarce and large; not a v0.1 path.
 

@@ -1,19 +1,19 @@
-# Brizolite Architecture — Draft v0.1
+# brizolite Architecture — Draft v0.1
 
 Status: design draft, 17 Dec 2026. Nothing here has been trained or measured yet.
 Numbers tagged with a paper are copied from that paper and are expectations, not
-Brizolite results. **MUST** marks load-bearing decisions; **SHOULD/MAY** marks
+brizolite results. **MUST** marks load-bearing decisions; **SHOULD/MAY** marks
 defaults to validate. Paper-by-paper notes are in [PAPERS.md](PAPERS.md).
 
 ## 0. Summary
 
-Brizolite is a **decision-native encoder**. One bidirectional backbone reads a
+brizolite is a **decision-native encoder**. One bidirectional backbone reads a
 request serialized as a prefix tree of blocks (state, questions, options) under a
 block attention mask with logical positions. It returns a calibrated probability
 distribution for every question plus a coverage (abstain) signal, in one forward
 pass, without generating text.
 
-The core, **Brizolite-E**, combines the parts that papers currently keep separate:
+The core, **brizolite-E**, combines the parts that papers currently keep separate:
 
 | Concern | Mechanism | Source |
 |---|---|---|
@@ -136,14 +136,14 @@ ablation switches or caller policies.
 | `bank` | separate head/checkpoint | large recurring option catalogs | phase 2, only if cache hits pay |
 | trust mode | separate checkpoint | untrusted-evidence deployments | phase 3, separate release |
 | Runoff / P(Yes) / thinking | caller policy | second pass for uncertain, high-value items | outside the core model |
-| Brizolite-D (decoder / looped) | separate track | if the encoder plateaus on accuracy | optional track |
+| brizolite-D (decoder / looped) | separate track | if the encoder plateaus on accuracy | optional track |
 
 Rule: a per-request flag is not a mode; an ablation switch is not a mode. If two
 options cannot share one set of weights, they are two checkpoints with separate
 names and separate evaluation. Ship one default core first; add a variant only
 when a measured use case needs it.
 
-## 2. Core architecture (Brizolite-E)
+## 2. Core architecture (brizolite-E)
 
 ### 2.1 Backbone
 
@@ -668,7 +668,7 @@ instructions [TrustJev]:
   model the conservative gate trailed baselines by 0.4-1.4 points, so tune the
   gate, not just the method. [SHIFT-Jev]
 
-### 5.6 Decoder / looped track (optional Brizolite-D)
+### 5.6 Decoder / looped track (optional brizolite-D)
 
 If the encoder plateaus on accuracy and compute allows a decoder:
 
@@ -853,7 +853,7 @@ Added from the second paper pass (all belong in the suite):
 | Milestone | Deliverable | Exit check |
 |---|---|---|
 | M0 | Harness: request format, prefix-tree packing, mask, logical positions; TypedBench-style generator; permutation/isolation tests; metric code | 0 flips; isolation and slicing tests pass; gold-free smoke set runs |
-| M1 | Brizolite-E baseline: ModernBERT-small/base, markers, scorer, CE; temperature per type | beats chance on generated suites; pooled/bucket ECE reported |
+| M1 | brizolite-E baseline: ModernBERT-small/base, markers, scorer, CE; temperature per type | beats chance on generated suites; pooled/bucket ECE reported |
 | M2 | Coverage head + open-set Noul + conformal/LTT thresholds; `facts` module | null AUROC; coverage near nominal; risk <= target under LTT |
 | M3 | Data engine + curriculum + teacher-distilled synthetic; narrow-domain fine-tune; `set_head` on/off | beats M1/M2 on held-out domain at equal data; ablations 1-8 recorded |
 | M4 | `bank` mode, KV cache, batching; DFIP-style serving audit | cache hit and latency curves; answers unchanged under caching |
@@ -878,7 +878,7 @@ Added from the second paper pass (all belong in the suite):
   10-100x more expensive per call and scale poorly with options/questions; the
   encoder choice is a bet that data + decision-native structure wins for the
   fast-decision niche. If M3 cannot beat the decoder track on target tasks,
-  switch the core to Brizolite-D (section 5.6).
+  switch the core to brizolite-D (section 5.6).
 - **Multi-correct questions are unsolved.** Thresholds find at least one correct
   option in ~98% of lists but exact sets only 39-65%; identical duplicates get
   17-79 point gaps. Do not promise multi-select.

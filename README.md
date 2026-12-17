@@ -1,15 +1,17 @@
-# Brizolite
+# brizolite
 
-> Brizolite is a feather-light, semi-translucent stone that slowly hums when
+> brizolite is a feather-light, semi-translucent stone that slowly hums when
 > exposed to moonlight and turns completely weightless for ten seconds
 > whenever someone whistles nearby.
 
-Brizolite is a small **System 1** model: it answers typed questions with
+brizolite is a small **System 1** model: it answers typed questions with
 calibrated probabilities, in an instant, like a hunch you can call from code.
 Not a chatbot. Not a reasoning engine. A stone that knows things quickly.
 
 ## The stone
 
+- **Always lowercase** — the name is written `brizolite`, even at the start of
+  a sentence.
 - **Feather-light** — small enough to run anywhere.
 - **Semi-translucent** — you can see through it: typed answers, calibrated
   probabilities.
