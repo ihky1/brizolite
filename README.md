@@ -20,3 +20,7 @@ Not a chatbot. Not a reasoning engine. A stone that knows things quickly.
 ## Status
 
 Technical specification — coming soon.
+
+## License
+
+[Apache License 2.0](LICENSE) © 2026 Hlib Kyba
