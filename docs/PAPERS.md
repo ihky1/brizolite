@@ -640,10 +640,401 @@ Rafe & Das, preprint 29 Oct 2026 · read: abstract, at-a-glance, figures.
   generator (6).
 - **Survey/genealogy details** left as background only.
 
-## G. Not consumed in depth
+## G. Second pass: coverage of the rest of the ledger (17 Dec 2026)
 
-Papers that appeared in the survey ledger but were not opened for this pass
-(not used in ARCHITECTURE.md): TUPLE-Bench, System1-Arena, UniJev, Audio System
-One, TimesJev, JevGPT, VideoJev, RubriX, DecisionRobust, ProbabilityBench,
-TrustJev-related follow-ups, and the remaining studies in the 248-row ledger.
-Revisit when a specific claim needs them.
+The survey ledger (`pozapas.github.io/system-one-models-survey`) has 248 entries:
+240 arXiv papers and 8 non-paper pages. All 248 titles were screened; abstracts
+of all 240 arXiv entries were fetched from arXiv. Full abstracts were read for
+24 first-pass ledger papers + 107 second-pass candidates + 18 more from the
+last batch (~149); the other ~90 abstracts were scanned for method keywords only
+(they are almost entirely application/evaluation papers, summarised in H8).
+Methods were additionally read in full for LAVOIR, PACT, Labels Override, SanSi
+and parts of UniJev. Numbers below are the authors' own; none was replicated.
+Tags used in ARCHITECTURE.md are in the entry headings.
+
+## H. Second pass: what was found
+
+### H1. New architecture and method finds (adopted or noted in ARCHITECTURE)
+
+- **LAVOIR** (2609.30706, read method). Adds an optional `missing information:`
+  slot block: one `[MASK]` per question the model could ask, placed next to the
+  option markers; a 0.27M VOI head reads slot marker + decision features (top
+  prob, top-2 margin, normalised entropy, m/255) and predicts the expected gain
+  in the gold option's probability if that slot were answered. Capped by
+  `Gini(p) * sigmoid(h)` so a confident model predicts small value; targets are
+  `p_k(y*) - p_0(y*)` from a frozen snapshot with simulated answers, MSE loss.
+  ABCD real conversations: +8.3 points where it asked vs -0.3 where it did not
+  after the cap; 31 ms median; above Laya on 7 of 12 benchmarks. **Adopt**:
+  optional ask-when-missing head, architecture 5.8. Caveats: needs simulated
+  answers; zero-shot schemas are weak (0.51-0.52 accuracy).
+- **PACT** (2609.35865, read method). Canonical choice space (scatter code
+  logits to canonical option indices); difference-in-differences margin over
+  counterfactual pairs that differ in one answer-flipping fact (`softplus(m-d)`,
+  m=2 nats; offset-invariant); JSD permutation consistency between two
+  renderings; evidence-necessity regulariser on the ablated context where the
+  decisive fact is deleted; earth-mover/CDF-squared loss for ordinal fields;
+  contextual temperature `T(x) = softplus(a + b ln C + c ln(L/1000))`; weights
+  (0.5, 0.5, 0.2, 0.3). Accuracy flat (84.6% vs 85.2%), position flips 9.8% vs
+  13.8%, ordinal MAE 0.232 vs 0.311, NLL -26%. **Adopt**: optional regularisers
+  and contextual-T alternative (2.7, 3, ablations 14-15).
+- **LabelsOverride** — *Labels Override Definitions in Jev-Style Typed Decision
+  Models* (2610.02586, read methods/mitigations). Rendering `{label}:
+  {definition}` makes open checkpoints follow the label; definition-only
+  rendering (von) is exactly label-invariant and deleting all definitions left
+  Laya's accuracy nearly unchanged (0.8559 vs 0.8487) even though definitions
+  alone support 0.7971 on PolicyBench. Two-call test distinguishes the regimes. Mitigations: M1 arbitrary labels + rule in definition = +0.1511 on
+  PolicyBench-XF but costs accuracy on ordinary classification; M2 null-state
+  prior correction `p~(o_i|s) ∝ p(o_i|s)/p(o_i|∅)^alpha`, alpha=1, cached
+  empty-state call, helps label-biased checkpoints +0.039 to +0.075, hurts the
+  definition-only von by 0.352; M3 instruction to ignore labels only +0.0138;
+  M4 two-rendering disagreement flag: accuracy on unflagged 0.742 -> 0.892 at
+  81% coverage, precision 0.898. Confidence inverses under contradicting labels.
+  **Adopt**: definition-only blocks + label metadata (2.2), label-bias checks
+  (3 #5), ablation 13.
+- **SanSi** (2610.07730, read method). Ouro-1.4B looped backbone; readout after
+  every loop = frozen LM-head letter rows `W` plus per-loop rank-16 correction
+  `U_t V_t` and temperature `tau_t`; every loop trained with CE + Brier;
+  rank-64 LoRA shared across loops; 8 loops; 72.0% on 10,027 decisions (+13.5
+  over non-looped same shape, +5.3 over newer non-looped, -1.8 vs 3x larger);
+  loops extend solvable depth beyond training depth; used as verifier for RL.
+  **Adopt**: supports LEV-style looped track (5.6).
+- **UniJev / CORA** (2610.25784, read sections). SFT improves accuracy in text,
+  image, video; RLCD variants change accuracy little and calibration
+  inconsistently; CORA (Confidence-Outcome Reliability Alignment) groups
+  predictions by confidence bin and optimises each confidence toward the
+  empirical accuracy of its bin. Lowers image/video ECE at 2B and 9B, no RL.
+  **Adopt**: optional per-modality post-hoc calibration (3 #9).
+- **Verdict** — *Encode Once, Decide Many* (2610.20778). Verdict-MQ 395M encoder
+  with a structured mask making state encoding independent of questions,
+  questions isolated from each other, option order irrelevant by construction;
+  KL 0.080 vs fine-tuned Laya 0.117 and Brier 0.045 vs 0.061 on typed-decisions
+  (matches soft gold better; accuracy margin past saturation); question-aware
+  copy of state gains 0.9-3.5 points on RACE/MultiRC at 1.4-2.5x latency and
+  nothing on typed decisions; coverage term pins the score level only weakly and
+  the abstention threshold drifts, so a quantile threshold aligns operating
+  points. **Adopt**: quantile abstain threshold (3 #8); independent encoder
+  evidence.
+- **MetaEncoder** (2610.11316). Bi-encoder vs cross-encoder vs constrained
+  decoder across scales: cross-encoder most accurate; bi-encoder latency stays
+  near-constant as the candidate pool grows (offline candidate embeddings) while
+  cross-encoder/constrained-decoder cost scales with the pool; for closed-set
+  tasks keeping candidates in the request matters for bi-encoders; contrastive
+  Muse-Glimmer bi-encoder reaches open-set retrieval. **Adopt**: bank-mode
+  trade-off evidence (5.2).
+- **SeeingOptions** — *Seeing the Options: What Should a Visual Candidate See?*
+  (2610.33702). For visual candidates, forking each candidate from a cached
+  encoded request (candidate sees request, never other candidates) recovers
+  11-13 of the 12-17 points lost by independent encoding at the price of
+  per-request reuse; order invariance exact whenever candidates never see each
+  other; candidate-to-candidate interaction adds nothing (and a joint encoder
+  retrained isolated lost 0.3-1.1 points). **Adopt**: forked-request bank mode
+  (5.2).
+- **JevCascade** (2610.07716). Menu-only interventions predicted from the cached
+  first-pass distribution within 4.2 points; uniform extra passes buy
+  calibration but almost no accuracy; confidence cascade beats re-asking at
+  matched cost; curated 5-candidate menu lets 0.8B reach 95.4% on CLINC150 vs
+  80.0% for 4B on all 150 labels. **Adopt**: menu curation, cascade (5.1, 5.3,
+  ablation 16).
+- **SystemSwitch** — *System Switch* (2610.09683). Accuracy, calibration and
+  confidence sensitivity (AUROC) are distinct; similar-accuracy models differ
+  widely in AUROC; deferring the least confident 30% to a reasoner gains in
+  proportion to actor AUROC (rank corr 0.87); closed-loop gains were modest.
+  **Adopt**: report confidence AUROC; gate cascades at equal latency (5.3, 6).
+- **LLM-as-Jev** (2610.02076): off-the-shelf Qwen3.5-4B/0.6B already work as
+  decision models; KL-divergence anchors prevent degradation of general text
+  generation during fine-tuning; "Thinking Jev" spends budgeted reasoning on
+  hard items. **Adopt**: KL anchors for any decoder fine-tune; baseline.
+- **GeneralDecision / JEVal** (2610.03935): 11,257 instances, 36 datasets, 10
+  domains; decision models weaken on specialist knowledge and faithful
+  uncertainty, often overstate probability; in long-horizon agent tasks local
+  errors accumulate; SII-Decision distills a model's own reasoning into a
+  single-pass first-token 27B near Jev at ~0.1 s. **Adopt**: evaluation scope.
+- **AnyJev** (2610.00831): training-free letter-readout corrections: divide out
+  label prior estimated on unlabelled inputs; average log-probs over K cyclic
+  rotations (flip rate 0.33 -> 0.14/0.18; stopping rule reads 7-10 rotations of
+  18; 2.2x decisions/s). **Adopt**: baseline when no mask isolation; our mask
+  removes the need.
+- **Permutation-Robust Decision Modeling with Candidate-Independent Block-Causal
+  Attention** (2610.01601): decoder-side candidate isolation + position reset
+  lowers permutation sensitivity across Gemma 3 1B, Qwen3 1.7B/4B; isolation is
+  the primary effect. **Adopt**: confirms isolation mechanism.
+- **BiomedEnc** — *From Retrieval to Typed Decisions* (2610.02486):
+  retrieval-trained sentence encoders help only some heads (primitive residual
+  head 10 of 15 comparisons, cross-head 1 of 15, hurts 5); cross-head > prior
+  head; cross-entropy beats policy-gradient recipe by 2.5-3.0 points because
+  reward normalisation inflates the score-function term 3.6-15x; an unbiased
+  leave-one-out estimator recovers most. **Adopt**: no-RL stance (2.7).
+- **Ufakzeka** — *ufakzeka-karar* (2610.06744): 182M Turkish model; options
+  scored blind at shared positions (sequential head shuffled-answer flip
+  2.3-2.8%); REINFORCE lost 10.2 macro-F1 to CE; dev-fitted temperature
+  increased held-out ECE 0.027 -> 0.045; expected-error "not sure" signal.
+  **Adopt**: no-RL, isolation, calibration-transfer evidence.
+- **NumericJev** (2609.28587): training-free multiway decision tree for numeric
+  output; 100-value grid in 2 rounds; range-normalised MAE 1.84% vs 5.18% direct
+  choice. **Adopt**: optional numeric readout (5.8).
+- **Bongard** (2609.39111): T5Gemma 4B-4B encoder-decoder separates reading
+  state from judgments, branches share encoding; 7.09B trainable; 78.05% on
+  DecisionBench (23,900 decisions); 36 ms short / 221 ms for 32 questions;
+  joint-embedding post-training 75.7 -> 85.9% on rephrasings. **Adopt**:
+  alternative backbone family (5.8).
+- **Dyad** (2609.36116): environment-conditioned action encoder embeds candidate
+  actions in parallel and scores them against the LLM's evolving state; frozen
+  LLM + trained encoder helps on unseen environments; joint training beats RL
+  post-training (+3.80 avg ALFWorld at 9B). **Adopt**: agent/RL design cousin
+  (5.8).
+- **ASOM** — Audio System One Model (2610.22401): frozen speech + text encoders
+  + 6.2M reader; 20 questions in 13.1 ms; matches a classifier on the same
+  features; beats best zero-shot ALM by 0.072; 21 unseen corpora, 13 languages.
+  **Adopt**: audio extension reference (5.8).
+- **ProbSensing** — *Probabilistic Sensing, Deterministic Authority* (2610.10978):
+  model output admitted only as an observation record `{true, false, unknown}`
+  with a score (unknown denies), thresholds fitted at a declared false-positive
+  ceiling; deterministic sufficiency-checked contract makes the decision;
+  union-bound error budget over sensed fields; 13 flips in 21,000 test verdicts,
+  each under its registered bound. **Adopt**: safety pattern (5.8, 1.2).
+- **SearchJev** (2610.05107): 5.2-5.3x faster than same-size autoregressive
+  models, ECE -41-74%; SLCD soft-label learning for calibrated decisions.
+  **Adopt**: soft-label calibration reference.
+- **Jev-Guard** (2610.18326): policy-tree routing + safety classification;
+  93.72% safety accuracy, 58 ms, 93.10% hierarchical routing accuracy; cuts
+  mean review time 4.80 s -> 1.33 s in a harness. **Adopt**: hierarchical policy
+  routing candidate (v0.2).
+- **SharedKV-BT** (2610.07327): node-local typed decisions for behavior trees,
+  stage-local candidates, shared KV; 2.36-4.15x faster than prompt-matched
+  autoregressive decoding; joint accuracy 75% -> 94% on manipulation.
+  **Adopt**: stage-local candidate restriction in agent tracks.
+- **FastJEV** (2610.11379): shared context anchoring + candidate prefix sharing
+  for multimodal inference; depth pruning 43.75-45.83% retains 93.66-97.52% of
+  scores; prefix sharing can raise latency - sharing granularity and schedules
+  must be designed together. **Adopt**: systems note.
+- **Chinese Decision** (2610.23170): units letter logits + span head on one
+  merged LoRA for Qwen3.5 0.8/2/4B; 13.05M decisions; retaining decision ability
+  costs 5.0-10.7 F1 on extraction. **Adopt**: multi-head sharing reference.
+- **RSAJEV** (2610.15742): training-free abstention prototype memory: cache K
+  slot representations per class as prototypes, nearest-neighbour/shrinkage
+  readout; open-set AUROC 0.91-0.99 vs symbolic confidence 0.38-0.96.
+  **Adopt**: research direction for abstention with prototypes.
+- **Jev-Mem** (2609.23986) and **Mnemon** (2609.36059): decision models as fast
+  memory controllers/retrievers in dual-system agents (Mnemon 91.7% LoCoMo,
+  83.8% LongMemEval-S with a small answering model; Jev-mem 0.777, 0.93 s per
+  query). **Adopt**: application architecture; not core.
+- **CalOn** (2610.17113): 0.6B encoder jointly encodes text + type definitions
+  and considers the requested types together for entity/relation/event
+  extraction. **Adopt**: extraction extension.
+
+### H2. Data, calibration, statistics, evaluation findings that change tests
+
+- **HostedIIA** — *Does a Hosted Decision Model Respect Irrelevant
+  Alternatives?* (2610.16655): 299,463 calls; every added option moved gold-vs-
+  strongest-wrong log-odds by 0.20-0.52 nats RMS (1.2-3x run-to-run variation;
+  ~1 nat at 255 options), even when the added option took <=0.1% mass; shifts
+  directional with similar/paraphrase options; independent yes/no scoring
+  removed dependence but picked the right answer 8.7 points less often.
+  **Adopt**: R4 trade-off, ablation 17.
+- **OrdinalBias** — *More Choices, Fewer Decisions* (2609.38827): 40 datasets, 9
+  models; models underuse ordinal scales (final decisions concentrate on fewer
+  labels than gold), strongest on ordinal tasks, worse with finer scales,
+  survives shuffling; mitigable by targeted training. **Adopt**: ordinal eval
+  metrics (6); ordinal transport loss (2.7).
+- **ArithmeticReject** — *When the Right Answer Is Missing* (2609.39496):
+  answer-present 99% but correct rejection only 7% despite an explicit reject
+  option; Boolean verification 99%; dev threshold raises rejection to 79% while
+  keeping 97%. **Adopt**: coverage/answer-absent gates (3 #12, 6).
+- **Fallback** — *Lost in the Fallback* (2610.19856): correct recognition did
+  not transfer to correct fallback use; logically equivalent fallback rules
+  disagreed. **Adopt**: fallback eval (6); do not use fallback options as the
+  abstention mechanism (3 #11).
+- **CoverageReject** — *Benchmarking candidate coverage and rejection policy
+  transfer* (2610.03387): Jev policy calibrated on DBpedia rejected 69.3% of
+  covered Emotion inputs; source calibration did not preserve target operating
+  points. **Adopt**: per-domain threshold recalibration (3, 6).
+- **PrevalenceShift** (2610.26325): decision fine-tuning was not uniformly
+  better than backbones; hosted Jev calibration under shift grew more than a
+  fine-tuned DeBERTa only on financial sentiment; label-free EM correction helps
+  but labelled recalibration helps more; DeBERTa needed 100-250 labels to
+  overtake Jev on hate speech; Qwen3.5-4B QLoRA overtook Jev with <=2,500 labels
+  on every dataset. **Adopt**: risks + data scale.
+- **Tabular** — *Typed Decision Models on Tabular Data* (2610.19536): decision
+  models match LLMs cheaper; three more robust to question rewrites; **no model**
+  robust to table organisation (>= 1/3 of decisions change under some rewrite).
+  **Adopt**: structured-state rewrite eval (6).
+- **DecisionPivot** (2610.28522): contrast pairs reveal ranking vs correctness
+  gap (Perplexity Decider 92.3% pairwise ranking vs 74.1% both-correct); 27B
+  models 2.6 points apart overall had 70.1% vs 44.2% contrast-group accuracy.
+  **Adopt**: contrast pairs in eval (6).
+- **NamePolarity** — *Type-Safe Is Not Error-Free* (2609.26758): option-name
+  polarity; `yes/no` names produced up to 70.4 pp more decision flips than 0/1
+  controls under name-definition reassignment; AUC 93.8% -> 23.2%. **Adopt**:
+  option rendering rules and label tests (2.2, 6).
+- **TwoUncertainties** (2610.33258): audit of 142,658 comments; confidence
+  conflates human disagreement (contested labels) with decision risk; decomposed
+  parallel sub-questions recover a disagreement signal only for weaker models.
+  **Adopt**: 3 #10; contested-label eval.
+- **JevAgentHarness** (2610.21412): AgentDecisionBench; isolated-question
+  accuracy overpredicted agent control; without a fitted confidence threshold,
+  delegating tool choices lowered agent success by 19 points. **Adopt**:
+  thresholds fitted on dev; evaluation in loop; ablation 16.
+- **JevOut** (2609.30243): probability-guided natural context additions
+  redirected 61.4-73.2% of initially correct decisions in four systems incl.
+  Jev; 91.6% of 250 samples judged natural by 3 annotators. **Adopt**:
+  robustness suite (6); risk.
+- **ReadingWrong** — *Reading Right, Acting Wrong* (2610.18579): most wrong
+  actions follow correct reading; errors combine facts wrongly; code-composed
+  answers repair failures; missing next sub-goal. **Adopt**: composition in code.
+- **Decision Model Factory** (2610.34956): recipe for specialist models; a
+  runner that computes only permitted-answer probabilities and reuses shared
+  context more than doubles serving speed with unchanged decisions.
+  **Adopt**: serving note.
+- **Sys1Cal paper** (2609.35342): Jev Choice presents P(A) and P(not A) as if
+  summing to 1 while missing a third truth value P(U) ("I don't know");
+  recovering P(U) improves median soft accuracy 0.771 -> 0.978. **Adopt**:
+  supports coverage/nulls (3); Sys1Cal tests in 6.
+- **ProbabilityBench** (2610.17016): exact instance-level ground-truth
+  probabilities in three simulated memo domains (KL measurable); most
+  cost-quality Pareto-frontier models are decision models; meta-evaluates
+  calibration metrics. **Adopt**: evaluation reference.
+- **ProbabilityContracts** (2609.37470): equivalent probability requests via
+  Event vs Choice interfaces changed the binary action on 32.8% of valid pairs
+  at defer cost 0.10; disagreement certified only 11-52% of pair error.
+  **Adopt**: interface coherence / cross-primitive consistency (6).
+- **BeyondCalibration** (2609.33209): Jev's `P(X)` and `P(not X)` miss summing
+  to 1 by 0.064 on average (Qwen 0.293 first-token; 0.122 verbalized); three
+  single-label probabilities sum to 1.14; violations ~5x repeat noise and
+  concentrate where uncertain. **Adopt**: coherence tests (6).
+- **MoreFeatures** (2609.36154): more raw numeric features hurt HAR zero-shot;
+  semantic rendering helps; interface is part of the model. **Adopt**:
+  serialization matters; `facts` module design caution.
+- **JevForest** (2610.10615): feature acquisition ordering task-dependent;
+  asking all questions in one batch beat sequential forest queries at lower
+  cost. **Adopt**: batch questions; prefer asking in parallel (R1).
+- **MultiTeacher** — *From Probabilities to Decisions: Search and Multi-Teacher
+  Distillation* (2610.09188): averaging Jev + Qwen labels beat Qwen-only budget
+  by 9.6 Elo in chess evaluation; in reranking Jev labels alone matched Qwen's;
+  distilling pairwise judgments into a compact evaluator makes search fast.
+  **Adopt**: teacher mixes (4), 5.8.
+- **Decision-Native Recommendation (DICE)** (2610.34124): next-item distribution
+  over supplied candidates from LLM representations; candidate-order
+  consistency and calibrated confidence; demonstrates interface on recommendation.
+  **Adopt**: reference.
+- **Graph anomaly** (2610.30777): Jev-GAD training-free generalist detection;
+  percentile evidence fed as typed questions. **Adopt**: application reference.
+- **KITE** (2609.27535): typed behavioral kernel evaluated once per unique state;
+  sparse flagship anchors; state-sampling reduces cost. **Adopt**: efficient
+  population evaluation idea.
+
+### H3. Safety, injection, privacy, bias (mostly adds tests and warnings)
+
+- **OptionChannel** — *One Word Opens the Gate* (2610.12292): seven open models
+  scored 36-72% on allow/block guardrail tasks; six lines of server log text
+  raised fail-open 0% -> 63% on an otherwise correct policy; a misleading
+  permissive option name raised fail-open to 93-100% where labels were in the
+  input; every defense tested was defeated by some attack; confidence did not
+  flag reversed decisions; deterministic rules over parsed policy fields reached
+  100%. **Adopt**: 1.2 non-goal, risks, label rendering.
+- **Decision Hijacking** (2609.28613): prompt injection shifts action
+  probabilities but rarely switches to attacker target (1.8% -> 3.5% with
+  adaptive attacks); contextual-relatedness claims small effects; override
+  markers reduce influence. **Adopt**: injection eval.
+- **Nudge the Judge** (2610.18612): Jev Program Decision Hijacking in 228 real
+  applications; 81.5% exhibited flips, 98.6% of those led to downstream effects.
+  **Adopt**: evaluate whole application pipeline, not just model.
+- **DICE** (2610.14404): adapter-boundary attacks (state extraction, question
+  generation, output interpretation) can alter decisions while model responses
+  stay authentic. **Adopt**: check adapter boundaries in systems.
+- **Hidden Risks** (2610.04985): security, privacy, dual-use of Jev and NanoJev;
+  prompt injection/suffix attacks; supply-chain risks. **Adopt**: risk register.
+- **TupleBench** (2610.23668): full outputs leak sensitive cause 62.85-75.35%
+  recovery even when cause is excluded from candidates (selected label alone
+  51.04-57.64%); confidence fields add leakage; workflow-constrained privacy
+  quantization (WCPQ) proposed. **Adopt**: 5.1 privacy note; output surface.
+- **Same Attack, Different Judge** (2609.17820): Jev most robust on input
+  moderation but forgery bypasses 19-29% of flagged phishing emails. **Adopt**:
+  adversarial eval.
+- **JevAdvBench** (2609.31142): black-box attacks on Jev/open models; identical
+  clean re-runs can differ. **Adopt**: attack suite.
+- **DecisionRobust** (2610.19118): text and vision robustness benchmark; label
+  consistency checks reduce attack success; transfer varies. **Adopt**: eval.
+- **TUPLE-Bench / Privacy** — covered above.
+- **Calibrated to Whom?** (2609.36399): persona/language effects on cultural
+  value answers; Arabic confidence lower; language-of-item effects. **Adopt**:
+  per-locale audit.
+- **NoPromise / Confidence**: covered in D5.
+
+### H4. Multimodal and domain-specific architecture references
+
+- **Visual Jev** (2609.25845): shared visual prefix, LM-head candidate readout,
+  independent question branches; 4B + task SFT 83.4 -> 88.5 macro accuracy;
+  shared-prefix inference 20.5 -> 5.6 ms per question at 32 questions (3.7x);
+  option reordering changed 17% of accept/review decisions on SNLI-VE.
+  **Adopt**: shared-prefix vision support; order tests on vision.
+- **From Text Decisions to Pixels** (2609.29283): PixelJev 2B LoRA / frozen 4B;
+  64-shot adaptation Pets 60.13 -> 92.40%; specialist DINOv2 probes stronger on
+  source recognition; accuracy gains do not ensure calibrated probabilities.
+  **Adopt**: adaptation recipe reference.
+- **VideoJev** (2610.18615): shared head scores temporal intervals and textual
+  options against video; cached inference per query and joint inference for
+  multiple queries in one pass. **Adopt**: video extension reference.
+- **Qwen-Audio-Jev** (2610.21614): audio LALM + Jev decision head; Choice 79.23%
+  MMAU, Noul 94.20% VoxCeleb1-O; streaming Tiny variant. **Adopt**: audio
+  reference.
+- **PathJev** (2610.32478): MedGemma-1.5-4B + LoRA + decision head on
+  histopathology; organ-specific candidate sets + none-of-these; 40k patch
+  states; beats generative same-backbone. **Adopt**: domain pattern.
+- **OmniMed-Jev** (2610.00381): candidate-conditioned multimodal decisions lower
+  calibration error up to 10x vs generative baseline on same backbone/data;
+  counting still worse. **Adopt**: evidence for decision-native calibration.
+- **MJev-Spatial** (2610.22276): scores candidates with the VLM's pretrained
+  query/key projections, no new parameters; choice/score/2D point via
+  coarse-to-fine bins. **Adopt**: zero-parameter readout reference.
+- **UniJev** covered in H1.
+- **RetiJev** (2610.30947), **DKnown-Jev** (2610.24358), **MedJev** (2610.36006),
+  **RubriX** (2610.34875), **TimesJev** (2610.26002), **AGRI-JEV** etc. are
+  domain fine-tunes; no new core mechanism beyond those above.
+
+### H5. Benchmarks and tooling
+
+- **TypedBench**, **Sys1Cal**, **JevBench**, **Coherence** — first pass.
+- **ProbabilityBench** (2610.17016), **DecisionPivot** (2610.28522),
+  **DecisionRobust** (2610.19118), **GeneralDecision/JEVal** (2610.03935),
+  **Choice2Seq** (2610.16191; sequential retention of correct choices: Jev
+  97.1% selection accuracy but only 33.0% retained in arithmetic construction).
+  **Adopt**: add sequential-construction retention test only if builder is in
+  scope; otherwise note as out of scope.
+
+### H6. Papers that only confirm first-pass conclusions (no change)
+
+- **Verdict/PRISM/Releasing Inner Jev/LLM-as-Jev**: encoders + masks + proper
+  scoring remain viable; head-only training usually loses to LoRA on decoders;
+  instruction-tuning matters.
+- **UniJev/CORA, SearchJev, Slcd, KITE**: calibration methods to test later.
+- **JevVibe, SecJev, Jarvis, Laya-as-assessor, COGNIT-Guard, 5G/edge papers**:
+  application papers showing deployment; no core changes.
+
+### H7. Security/monitoring checklist distilled from the second pass
+
+1. Render option definitions without semantic labels; test with neutral labels;
+   never rely on `yes/no` polarity for semantic switches.
+2. Never let a decision model be the final authority for allow/block security
+   decisions; parse policy fields deterministically and keep a symbolic check.
+3. Test natural-context redirection and log-text injection, not only prompt
+   injection; test the whole adapter pipeline (state extraction -> question
+   generation -> interpretation).
+4. Treat record/observation conflicts as a separate safety arm; use EVIGATE-like
+   hidden-state or trust-mode mechanisms only after live calibration.
+5. Quantize or restrict output probabilities for untrusted recipients.
+6. Monitor label prior shift (chi-square on predicted labels) and re-qualify
+   thresholds per window; monitor confidence AUROC as well as accuracy.
+7. Test fallback options, answer-absent items, table/state rewrites, ordinal
+   scale utilization, and contrast pairs before promoting any checkpoint.
+
+### H8. Not read in full (title/abstract scan only)
+
+About 90 of the 240 ledger arXiv entries were not read beyond a keyword scan of
+their abstracts. They are overwhelmingly application or evaluation papers
+(domains: medicine, law, education, political science, networking/5G, robotics,
+finance, e-commerce, recommender systems, materials, etc.), plus domain
+fine-tunes (SecJev, HydroJEV, Jev-IDS, AgriJev, Jev-Mobile, RoboJev, Jev-GAD,
+etc.). None of their titles/abstracts described a new core decision architecture
+mechanism beyond those in H1-H5. The 8 non-paper ledger pages: 5 were read in the
+first pass; Vercel's latency note, robbalian/rev, and TypeSafe workflow evals were
+not opened.

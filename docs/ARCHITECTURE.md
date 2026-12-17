@@ -92,10 +92,15 @@ are derived from the distribution in code, never generated. `coverage`,
   answer or probability.
 - **R4 Option-set semantics.** The default `set_head` lets options of one
   question interact after isolated encoding: permutation-equivariant, but **not**
-  independent of irrelevant alternatives (IIA). `strict_luce` mode removes that
+  independent of irrelevant alternatives (IIA). `strict_luce` removes that
   interaction: scores depend only on state, question and one option, satisfying
   Luce's choice axiom (an added option renormalizes the others, never reverses
-  them). Pick per workload; report which one a checkpoint uses.
+  them). This is a real trade-off, not a free upgrade: Prism-1 measured -0.9
+  points on Gemma / level on Qwen for isolated scoring, while a pre-registered
+  test of hosted Jev found every added option shifted the gold-vs-strongest-wrong
+  log-odds by 0.20-0.52 nats RMS (about 1 nat at 255 options) and independent
+  yes/no scoring picked the right answer 8.7 points less often. Pick per workload
+  after measuring; report which checkpoint uses which. [Prism-1][HostedIIA]
 - **R5 Null is first class.** "No option fits" is estimated by a coverage head
   that does not depend on how many sibling options exist.
 - **R6 Exact numbers where numbers decide.** A deterministic front-end supplies
@@ -108,8 +113,35 @@ are derived from the distribution in code, never generated. `coverage`,
 
 Non-goals for v0.1: chat or free text; multi-step reasoning; generating the
 option list itself (that is a separate candidate formalizer); selecting among
-several simultaneously correct options via thresholds; images and audio. Those
-have known homes (section 5) but are not core.
+several simultaneously correct options via thresholds; images and audio; and
+being the sole deciding component of a security guardrail. On the guardrail
+point, seven open decision models scored 36-72% on allow/block screening, a
+few lines of server log text raised a gate's fail-open rate from 0% to 63%, and
+a misleading permissive option name raised it to 93-100% where labels were in
+the input; a deterministic rule over fields parsed by code reached 100%. A
+decision model may triage and route; code must hold the authority. [OptionChannel]
+
+### 1.3 Modes, variants and policies — what is what
+
+"Several modes" was partly deliberate and needs discipline. Only a few things
+deserve to exist as separate trained checkpoints; the rest are request flags,
+ablation switches or caller policies.
+
+| Thing | Kind | Decision | Status |
+|---|---|---|---|
+| `open_set` | per-request flag | caller says whether "none fits" is possible | always; no weight change |
+| default core (`set_head` on) | core checkpoint | equivariant comparison among options of one question | default, if M3 ablations support it |
+| `strict_luce` | checkpoint variant (no set head) | only for workloads that need IIA (dynamic catalogs, tools) | second checkpoint only if needed |
+| `facts` | module | part of the core for numeric/tabular workloads | on/off is an ablation, not a user mode |
+| `bank` | separate head/checkpoint | large recurring option catalogs | phase 2, only if cache hits pay |
+| trust mode | separate checkpoint | untrusted-evidence deployments | phase 3, separate release |
+| Runoff / P(Yes) / thinking | caller policy | second pass for uncertain, high-value items | outside the core model |
+| Brizolite-D (decoder / looped) | separate track | if the encoder plateaus on accuracy | optional track |
+
+Rule: a per-request flag is not a mode; an ablation switch is not a mode. If two
+options cannot share one set of weights, they are two checkpoints with separate
+names and separate evaluation. Ship one default core first; add a variant only
+when a measured use case needs it.
 
 ## 2. Core architecture (Brizolite-E)
 
@@ -136,23 +168,34 @@ A request is a tree of token blocks:
 ```
 [STATE] state text
   [Q:choice] instruction + criteria descriptions
-     [OPT] label: description        (one block per option, siblings)
-     [OPT] label: description
+     [OPT] description text          (one block per option, siblings)
+     [OPT] description text
   [Q:noul] instruction + true/false criteria
-     [OPT] true: criterion
-     [OPT] false: criterion
+     [OPT] criterion for true
+     [OPT] criterion for false
   [Q:score] instruction
-     [LVL] 0: low description        (ordered levels, siblings)
-     [LVL] 1: medium description
+     [LVL] low description           (ordered levels, siblings)
+     [LVL] medium description
 ```
 
 Rules:
 
 - **Every primitive is a distribution over explicit options.** Noul becomes a
   two-option question (`false`, `true`; positive option = `true`). Choice options
-  render as `label: description`. Score levels carry their numeric value and
+  render as their description. Score levels carry their numeric value and
   description and stay ordered. This unifies scoring, coverage and calibration.
   [Beveridge][Laya/Vega]
+- **Option labels are metadata, not prompt text.** The block carries the option
+  definition; the index-to-label mapping stays in code. Evidence that this
+  matters: changing only the rendering from `{label}: {definition}` to the
+  definition alone made three open checkpoints exactly invariant to label
+  renaming, while the reverse change created label override; `yes/no` option
+  names caused up to 70.4 pp more decision flips than `0/1` names when the same
+  definitions were reassigned; and preset labels raised fail-open in an agent
+  guardrail. Some classification tasks genuinely benefit from a descriptive
+  class name being in the prompt, so decide with the two-call test (same request
+  rendered with semantic vs neutral labels) rather than by assumption.
+  [LabelsOverride][NamePolarity][OptionChannel]
 - **Markers are reserved vocabulary entries** (`<state>`, `<q:choice>`,
   `<q:score>`, `<q:noul>`, `<opt>`, `<level>`) with trainable embedding offsets,
   initialized to the mean embedding of an equivalent short phrase
@@ -329,13 +372,32 @@ L = CE(q, y)                         # Choice; soft targets allowed
   scoring reaches the same optimum as RLCD without sampling variance: REINFORCE
   with reward `r_a = c_a - p_a` has expected gradient equal to minus one half the
   Brier gradient; accuracy-only rewards (0/1) drive overconfidence. RL is for
-  cases where only the observed outcome is available. [NDM 8.1][Laya/Vega 5.1]
+  cases where only the observed outcome is available. Two second-pass
+  replications agree: a policy-gradient recipe trailed cross-entropy by 2.5-3.0
+  points on biomedical encoders (the reward normalisation inflated the
+  score-function term 3.6-15x; an unbiased leave-one-out estimator recovered
+  most of the gap), and REINFORCE lost 10.2 macro-F1 points to cross-entropy on
+  a 182M Turkish order-invariant model. [NDM 8.1][Laya/Vega 5.1][BiomedEnc][Ufakzeka]
 - Optimizer: AdamW, two parameter groups (body ~2-3e-5, heads ~10x higher),
   5% warmup, linear/cosine decay, gradient clip 1.0, bf16. Batch by token budget.
   Early stop on a fixed validation mix; restore best checkpoint. [NDM][Beveridge]
 - Shuffle the order of questions and keep random subsets during training as a
   defensive check that the invariances hold, even though the mask should make
   them hold by construction. [Beveridge]
+- **Optional regularisers when contrastive data with certificates exist**
+  (PACT): map code positions to canonical answer indices; a difference-in-
+  differences margin over pairs that differ in one answer-flipping fact
+  (`softplus(m - d)`, m=2 nats, invariant to any shared logit offset); JSD
+  permutation consistency between two renderings; an evidence-necessity term on
+  the ablated context where the decisive fact is deleted; and an earth-mover /
+  CDF-squared loss for ordinal fields. PACT weights (0.5, 0.5, 0.2, 0.3). In its
+  study this left accuracy roughly equal (84.6% vs 85.2%) while lowering
+  position flips (9.8% vs 13.8%), ordinal MAE (0.232 vs 0.311) and NLL (-26%).
+  Treat as experiments, not defaults. [PACT]
+- **Contextual temperature** is an alternative to fixed buckets: fit
+  `T(x) = softplus(a + b*ln C + c*ln(L/1000))` (C = option count, L = prompt
+  length) by NLL on held-out families; it never changes argmax. Compare against
+  per-bucket temperatures. [PACT]
 
 ## 3. Calibration, abstention and guarantees
 
@@ -357,21 +419,65 @@ L = CE(q, y)                         # Choice; soft targets allowed
    log-odds) by `logit(pi_prod) - logit(pi_cal)` when the deployment rate of
    "no option fits" is known. Monitor predicted-label distributions with a
    chi-square test; SHIFT-Jev detects 95-99% of class-prior shifts that
-   confidence-based detectors miss. [NDM][SHIFT-Jev]
-5. **Selective thresholds** are fitted on real held-out data: split conformal
+   confidence-based detectors miss. A caveat from prevalence-shift studies:
+   calibration under shift holds better with labelled recalibration than with
+   label-free EM correction, and decision fine-tuning was not uniformly better
+   than the base backbone across tasks. [NDM][SHIFT-Jev][PrevalenceShift]
+5. **Label-bias checks and corrections** (run before trusting option names).
+   *Two-call test:* render each request once with semantic labels and once with
+   neutral labels; if answers change, the model is in the label-using regime.
+   *Null-state prior correction:* divide out the empty-state distribution,
+   `p~(o_i | s) ∝ p(o_i | s) / p(o_i | ∅)^alpha` (alpha = 1; cache the
+   empty-state call). It helped label-biased checkpoints (+3.9 to +7.5 points)
+   but damaged a definition-only model by 35 points, so apply only after the
+   test. *Two-rendering disagreement:* flag items where semantic and neutral
+   renderings disagree; on one model unflagged accuracy rose 0.742 -> 0.892 at
+   81% coverage for one extra call. Do not gate on confidence here: under
+   conflicting labels confidence ranked errors the wrong way. [LabelsOverride]
+6. **Selective thresholds** are fitted on real held-out data: split conformal
    sets per primitive at alpha in {0.1, 0.05} using score `1 - p_y`
    (`{k : p_k >= 1 - q}`), and Learn-Then-Test for a target error or omission
    risk. Evidence: Vega's 90% sets covered 89.0-90.3% on held-out items;
    point-estimate thresholds broke a promised risk bound in 147 of 190
    evaluations while LTT kept it in all; naive thresholds exceeded target risk in
    roughly half of settings versus 7.8% for LTT. [Laya/Vega][RiskBudget][NoPromise]
-6. **A single probability is a statement about groups, not a guarantee for this
+7. **A single probability is a statement about groups, not a guarantee for this
    item.** Audit per schema, per language/locale, and under typing noise; never
    transfer a calibration claim across schemas. [Recalibrate][NoPromise][Survey]
-7. **Abstain decision rule.** Act on the argmax only when the calibrated top
+8. **Abstain decision rule.** Act on the argmax only when the calibrated top
    probability clears the gate and coverage clears its threshold; otherwise
    return `abstain: true` with the distribution. The gate uses the empirical or
-   LTT threshold, never raw confidence. [NDM][RiskBudget]
+   LTT threshold, never raw confidence. Abstention thresholds drift because the
+   coverage term weakly pins the score level; use a quantile threshold (or LTT)
+   fitted on held-out data to align operating points across checkpoints.
+   [NDM][RiskBudget][Verdict]
+9. **Optional supervised confidence calibration (Cora).** Group predictions by
+   confidence bin and train each prediction's confidence toward the empirical
+   accuracy of its bin; in a trimodal model this lowered image/video ECE at both
+   2B and 9B without RL, where RLCD variants changed calibration inconsistently.
+   Use it as a per-modality alternative or complement to temperature scaling,
+   fitted only on a held-out calibration split. [UniJev]
+10. **Two uncertainties are not one.** Confidence conflates annotator
+    disagreement (contested labels) with decision risk (costly wrong action).
+    For contested moderation-style tasks, decompose the judgment into parallel
+    sub-questions and read the spread of their answers; this recovered a
+    human-disagreement signal the native confidence missed, but helped only
+    weaker models and only when the decomposition matched the source of
+    disagreement. [TwoUncertainties]
+11. **Fallback options are not a safety net.** Correct recognition of the
+    fallback need did not reliably transfer to choosing the fallback, and
+    logically equivalent formulations of the same fallback rule produced
+    different answers; even an explicitly supplied correct category was missed.
+    Do not rely on a "none/other/fallback" option as the abstention mechanism;
+    use the coverage head and test paired fallback/definition variants. [Fallback]
+12. **Answer-absent numeric questions need their own gate.** With an explicit
+    rejection option, hosted Jev still rejected correctly only 7% of
+    answer-absent arithmetic items while answering 99% of answer-present items;
+    native Boolean verification reached 99% on the same items, and a threshold
+    fitted on development items raised rejection to 79% while keeping 97% of
+    answer-present accuracy. Combine the exact facts path (2.4) with a
+    calibrated coverage gate, and always include answer-absent arms in
+    evaluation. [ArithmeticReject]
 
 ## 4. Data and curriculum
 
@@ -450,9 +556,20 @@ and prefer more data before architecture tweaks. [RowsNoise]
   [DFIP]
 - Count of forward passes per request is 1 regardless of question count; adding an
   option costs one gather + MLP (+ set head) after encoding. [NDM][Laya/Vega]
+- Menu curation is a first-class lever: on CLINC150 a 0.8B model over a curated
+  5-candidate menu reached 95.4% while a 4B model over all 150 labels reached
+  80.0%; reducing noise in the option set can beat enlarging the model.
+  [JevCascade]
 - No trust placed in confidence alone: serve `probabilities`, `coverage`,
   `abstain`, and optionally `prediction_set`; thresholds belong to the caller's
   policy. [RiskBudget][NoPromise]
+- Privacy: full probability outputs reveal more than the chosen label. In a
+  paired synthetic benchmark, excluding the sensitive cause from the candidates
+  still allowed 62.85-75.35% recovery from full outputs vs 51.04-57.64% from the
+  selected category alone, and confidence fields added leakage without
+  consistently lowering cost. For external recipients consider returning only
+  the selected option and a calibrated confidence, or quantized probabilities.
+  [TupleBench]
 
 ### 5.2 Option-memory bank mode (`bank`, phase 2)
 
@@ -471,6 +588,18 @@ For large, recurring option catalogs (tools, intents, page elements):
   (section 2) lets option tokens attend to state and question, which generally
   helps accuracy. Ship joint mode as default; `bank` for catalogs where reuse
   dominates. Do not claim both properties at once.
+- Evidence for the latency side: bi-encoders keep near-constant inference
+  latency as candidate pools grow because candidate embeddings are cached
+  offline, while cross-encoders and constrained decoders scale with the pool;
+  cross-encoders were the most accurate across scales, and for closed-set tasks
+  including the candidates in the request mattered for bi-encoder
+  competitiveness. [MetaEncoder]
+- Visual candidates: forking from a cached encoded request so each candidate
+  continues with the request (but never with other candidates) recovered 11-13
+  of the 12-17 points that fully independent encoding lost, while order
+  invariance stayed exact; letting candidates attend to each other gained
+  nothing. So `bank` for request-conditioned candidates should fork from a
+  cached request state, not encode candidates blind. [SeeingOptions]
 
 ### 5.3 Two-pass and test-time compute (optional, off by default)
 
@@ -489,6 +618,14 @@ For large, recurring option catalogs (tools, intents, page elements):
   (ECE 0.05-0.10). Only for asynchronous, high-stakes use. [Laya/Vega 8.9]
 - Trigger only from calibrated uncertainty/coverage, and evaluate cost/accuracy
   per request class. [RiskBudget]
+- What extra compute buys: in JevCascade, uniform extra passes bought
+  calibration but almost no accuracy; a confidence cascade beat re-asking the
+  same model at matched cost; and offline, deferring the least-confident 30% to
+  a reasoning model gained in proportion to the actor's confidence AUROC (rank
+  correlation 0.87). In System Switch, model accuracy and confidence
+  sensitivity (AUROC) were distinct and models of similar accuracy differed
+  widely in AUROC; gate at equal latency and descent when gains disappear.
+  [JevCascade][SystemSwitch]
 
 ### 5.4 Trust mode (optional, for untrusted evidence)
 
@@ -560,6 +697,40 @@ If the encoder plateaus on accuracy and compute allows a decoder:
   veto adds no forward pass, 0.04-2.0% latency) remain research options, not core.
   [Laya/Vega][EVIGATE]
 
+### 5.8 Research extensions (later, after the core is measured)
+
+- **Ask-when-missing head (LAVOIR).** Append an optional `missing information:`
+  slot block with one `[MASK]` per candidate question; a 0.27M VOI head reads
+  slot marker + decision features (top probability, top-2 margin, normalised
+  entropy, m/255) and predicts the expected gain in the gold option's
+  probability if that slot were answered, capped by `Gini(p) * sigmoid(h)` so a
+  confident model cannot predict large value. One forward pass returns both the
+  decision and the value of asking. In LAVOIR: +8.3 points where it asked vs
+  -0.3 where it did not (ABCD real conversations), 31 ms; the cap cut asking
+  on confident cases to zero. Needs simulated slot answers for training.
+  [LAVOIR]
+- **Numeric tree decoding (NumericJev).** For numeric outputs, refine a range
+  through a multiway decision tree, keeping the question in context; 2 rounds
+  for a 100-value grid; range-normalised MAE 1.84% vs 5.18% for direct choice.
+  Training-free. Fits as an optional numeric readout when `facts` is off.
+  [NumericJev]
+- **Multi-teacher distillation.** Combine labels from a decision model and a
+  larger LLM teacher rather than one teacher alone: in chess evaluation,
+  averaging both judges' labels beat spending the same budget on the LLM alone
+  by 9.6 Elo; in reranking, Jev's labels alone matched Qwen's. Use teachers as
+  complementary label sources when their errors decorrelate. [MultiTeacher]
+- **Alternative backbones heard in the pass:** T5Gemma encoder-decoder that
+  separates reading state from judging with shared encoding (Bongard: 7.09B
+  trainable, 78.05% on DecisionBench, 36 ms short / 221 ms for 32 questions)
+  [Bongard]; an action encoder over candidate action descriptions scored
+  against an LLM's state for RL agents (Dyad) [Dyad]; frozen speech+text
+  encoders + 6.2M reader (ASOM: 20 questions in 13.1 ms) [ASOM].
+- **Probabilistic observations inside deterministic authority.** Admit a
+  model's field extraction only as an observation record with a score and a
+  three-way admission policy (true / false / unknown; unknown denies); a
+  deterministic, sufficiency-checked contract makes the decision, with a
+  union-bound error budget. [ProbSensing]
+
 ## 6. Evaluation plan
 
 Measure all of the following per checkpoint; keep raw responses and request
@@ -600,6 +771,43 @@ SCQ prompts (SCQ had 12-20% answer changes under one shuffle); Recalibrate's
 global-vs-bucket temperature effect (0.143 macro ECE, global worsens to 0.173,
 per-bucket 0.073). [NDM][Prism-1][Recalibrate]
 
+Added from the second paper pass (all belong in the suite):
+
+- **Label and name sensitivity.** Same request rendered with semantic labels vs
+  neutral codes (two-call test); name-definition reassignment; `yes/no` vs `0/1`
+  polarity; definition-only vs `label: definition`. Report flip rate and
+  probability drift. [LabelsOverride][NamePolarity]
+- **Two-rendering disagreement.** Flag rate, precision of flags, accuracy on
+  unflagged items and coverage; a zero flag rate means no label dependence, not
+  a failure. [LabelsOverride]
+- **Ordinal scale utilisation.** Effective number of labels used vs gold
+  distribution; compression under finer scales (3 -> 5 -> 10 levels) survived
+  candidate shuffling and controls across 40 datasets and 9 models; mitigable
+  with ordinal/transport losses and targeted training. [OrdinalBias]
+- **Fallback rules.** Paired fallback robustness: correct switching to the
+  fallback option, and agreement between logically equivalent definitions of the
+  same fallback rule. Correct recognition did not imply correct fallback use.
+  [Fallback]
+- **Answer-absent and rejection transfer.** None-correct and absent-answer arms
+  (arithmetic: 7% correct rejection with an explicit reject option; Boolean
+  verification 99%; dev-fitted threshold 79% while keeping 97% answer-present);
+  calibration/threshold transfer across datasets (source calibration did not
+  preserve the target operating point). [ArithmeticReject][CoverageReject]
+- **Structured-state rewrites.** Reformat the table/JSON, rename options, reorder
+  fields; in a tabular audit at least a third of every model's decisions changed
+  under some rewrite, and no model was robust to table organisation. [Tabular]
+- **Contrast pairs.** Accuracy on paired items that differ in one answer-flipping
+  detail; aggregate accuracy hid large gaps (two 27B models 2.6 points apart
+  overall had 70.1% vs 44.2% contrast-group accuracy; 92.3% pairwise ranking vs
+  74.1% both-correct). [DecisionPivot]
+- **Natural context redirection.** Probability-guided, natural-looking context
+  additions redirected 61.4-73.2% of initially correct decisions in four systems
+  including Jev; majority of annotators judged samples natural and
+  answer-preserving. [JevOut]
+- **Confidence sensitivity.** Report AUROC of confidence for correctness
+  separately from accuracy and calibration; deferral gain tracked AUROC (rank
+  correlation 0.87). [SystemSwitch][GeneralDecision]
+
 ## 7. Ablations to run (in order)
 
 1. Attention structure: full bidirectional (no block mask) vs pairwise
@@ -622,6 +830,23 @@ per-bucket 0.073). [NDM][Prism-1][Recalibrate]
     latency multiplied. [Runoff][P(Yes)]
 12. Calibration transfer: train on synthetic, test on real; shrink T; LTT vs
     empirical thresholds. [NDM][RiskBudget][NoPromise]
+13. Option rendering: definition-only vs `label: definition` vs neutral codes;
+    semantic vs neutral two-call test; null-state prior correction on/off (and
+    only where the test says label-using); two-rendering flag. [LabelsOverride]
+14. Contextual `T(x)` (count + length) vs per-bucket temperatures; Cora bin
+    calibration. [PACT][UniJev]
+15. PACT regularisers off/on when paired certificate data exists. [PACT]
+16. Menu curation (full label set vs curated top-k), cascade vs uniform extra
+    passes, fitted confidence threshold vs none (without a fitted threshold,
+    delegating tool choices lowered agent success by 19 points).
+    [JevCascade][JevAgentHarness]
+17. Option-set semantics on our domain: `set_head` vs `strict_luce`, IIA drift,
+    independent-scoring cost (Prism-1 ~0.9 point; hosted-Jev test 8.7 points).
+    [Prism-1][HostedIIA]
+18. Joint mode vs `bank` for text and visual catalogs; fork-from-request vs
+    blind option bank; cache hit rate vs accuracy. [Jeva][MetaEncoder][SeeingOptions]
+19. Quantile abstain threshold vs fixed threshold; coverage head vs softmax
+    "none" option under answer-absent arms. [Verdict][ArithmeticReject]
 
 ## 8. Build order
 
@@ -658,9 +883,72 @@ per-bucket 0.073). [NDM][Prism-1][Recalibrate]
   option in ~98% of lists but exact sets only 39-65%; identical duplicates get
   17-79 point gaps. Do not promise multi-select.
 - **One-pass limits are real.** Reasoning-heavy or multi-update state needs an
-  external loop (section 5.7).
+  external loop (section 5.7); local errors accumulate in long horizons, and
+  wrong actions often follow correct reading but wrong combination of facts
+  (code-composed answers repaired the failures). [ReadingWrong]
+- **Labels and option names can dominate.** Renaming, re-rendering or redefining
+  options moved decisions more than many architecture changes in the papers
+  above; option labels can also be an injection channel. Use definition-only
+  blocks, neutral labels, the two-call test and two-rendering flags. [LabelsOverride]
+- **Not a guardrail by itself.** Open decision models scored 36-72% on
+  allow/block screening, and short log text or a misleading option name broke
+  gates; deterministic code over parsed fields held 100%. Keep a symbolic
+  authority layer wherever a wrong answer is a security event. [OptionChannel]
+- **Evidence and records are channels.** Natural-looking context can flip most
+  initially correct decisions, and agent records can override observations. Treat
+  external text as untrusted, prefer trust mode for policy decisions, and
+  evaluate with adversarial + natural-context arms. [JevOut][EVIGATE]
+- **Privacy.** Probability vectors leak more than the selected label; exposed
+  confidence fields can increase leakage. Define the output surface per
+  recipient. [TupleBench]
+- **Data scale.** A fine-tuned classifier overtook one hosted decision model with
+  100-250 labels on hate speech; a QLoRA adapter on Qwen3.5-4B overtook it with
+  at most 2,500 labels on every tested dataset. The encoder route needs a funded
+  data plan, not just a good mask. [PrevalenceShift]
 
 ## 10. Paper basis
 
 Every decision above is traceable in [PAPERS.md](PAPERS.md), which lists each
 paper's claim, what we adopt, what we reject or defer, and the caveat.
+
+## 11. How the architecture improves: dev vs test discipline
+
+Tests do not choose the architecture; development experiments and
+pre-registered gates do. The protocol:
+
+1. **Three roles for every dataset.** `TRAIN`, `DEV`, `TEST` (sealed). Generated
+   suites are split by templates, families and seeds; a public benchmark whose
+   labels are public counts as `DEV` unless its confirmatory use was
+   pre-registered before any score was read.
+2. **Structural checks are unit tests, not tuning targets.** Permutation flips =
+   0, question isolation, slicing invariance, option-set semantics, zero output
+   tokens. They must pass before any accuracy number is quoted.
+3. **Every change is an ablation with a written hypothesis.** "Adding X improves
+   metric M on DEV by more than delta (delta > seed spread) without regressing
+   slice S." Change one thing; use paired bootstrap / McNemar; at least three
+   seeds for training changes; keep and report every run, including failures.
+4. **Pre-register confirmatory runs.** Before touching `TEST`, freeze the exact
+   checkpoint, metric, comparison and success margin. Read `TEST` once per
+   checkpoint family (or with a small pre-declared budget, e.g. two looks with
+   alpha split). If it fails, diagnose on `DEV`, fix, and confirm on a fresh
+   `TEST` split or a new pre-registered hypothesis. Never pick among checkpoints
+   by their `TEST` score.
+5. **Control multiplicity.** Many variants on a small `DEV` inflate selection;
+   use fresh `DEV` folds, held-out families, or split `DEV` into search and
+   confirmation halves.
+6. **External leaderboards are rain checks, not training signals.** Pin
+   version/date/harness; submit sparsely; never tune templates to leaderboard
+   items unless those items become `DEV` data and the change is re-validated.
+7. **Error analysis before new components.** Sample `DEV` errors and bucket them
+   (misread vs miscombined, option-set, coverage, label bias, length, language);
+   fix the largest bucket rather than the most interesting paper idea.
+8. **Calibration and thresholds are fitted on `DEV` / calibration data only**;
+   `TEST` measures the frozen artifact. In deployment, re-fit thresholds on
+   fresh held-out windows with LTT or re-qualify them per window.
+9. **Promotion rule.** A variant ships only if it beats the default on `DEV` by
+   more than seed spread and passes every structural check. An interesting paper
+   gets an ablation slot, not a free pass into the core.
+
+"Improving on the tests" in the literal sense is exactly what this protocol
+forbids: test scores are read-only evidence about generalisation, used to accept
+or reject a pre-registered claim, not a search signal.
