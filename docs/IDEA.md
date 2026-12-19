@@ -1169,57 +1169,6 @@ decision+reply pattern for later; rejected for v0.1 contract.
 **A14. Note only:** Geometry-Calibrated Conformal Abstention for LMs
 (2604.27914) seen as prior art title; not consumed.
 
-## F. Non-paper references opened
-
-**OpenJev / wev** (github.com/alanhuangyoo/OpenJev; Zenodo
-10.5281/zenodo.22941164). Qwen3 backbone with vocabulary head removed, LoRA
-merged, pointer head scores options against question; questions isolated;
-interface distillation from live agent requests with LLM-judge filtering (36%
-of DONE claims rejected). OpenJev-4B ECE 0.013, 73.1% step success (153 live
-tasks 39–41/153), 10–40 ms general decision / 184 ms browser step on RTX 5090;
-1.7B 10 ms / 91 ms; English only, rare operations, premature DONE unless
-thresholded.
-
-**Kev** (github.com/jaredpalmer/kev). Qwen3.5/3.8 base; LoRA + pointer head;
-0.8/4/9/27B; rank-16 LoRA + pointer head on Qwen3.5-4B (32 layers: 24 Gated
-DeltaNet + 8 full attention, width 2560, third-party summary); fitted
-temperature per checkpoint (1.32–2.41); validated context 8,192 (27B 65,536);
-Decision Index held-out 23.3/38.0/41.0/52.3 vs Jev 54.0; Brier new sources
-0.481/0.269/0.289/0.225 vs Jev 0.211; 10.9k stars.
-
-**Jev's Architecture Unmasked** (archerhume.com, 10k API probes). Shared-state
-prefill, isolated question branches, direct probability readouts; speculative
-reconstruction, not measurements.
-
-**Cloudflare Clef** (blog/docs). Qwen3.8-27B + joint schema head (small
-transformer routing state evidence to each question -> one logit per allowed
-option); 64k context; multimodal; Apache-2.0; Clef-flash 9B; Clef-2 57B on
-Qwen4-35B-A3B; median ~38.8 ms self-reported for flash.
-
-**Liquid AI d1** (blog). d1-3B on LFM2.5-VL-3B; d1-omni-600M on LFM2.5-Encoder-
-350M; 8 ms RTX 4090, 16 ms Jetson Thor, 26 ms Orin, 30 ms M5 Pro; Decision
-Index 48.57; LFM Open License (not Apache).
-
-**JevBench** (benchmarkheaven.com/jev-models + methodology v1.8.41). 399
-systems, 334 Jev-class; Capability = mean(Intelligence, Calibration); Composite
-= weighted harmonic mean (Intelligence, Calibration, Speed, Cost) with penalties;
-cost $/1000 decisions; p50/p95 latency; self-hosted estimate `2×p50 + 150 ms`;
-Jev-class caps 2× cost and 2× latency vs Jev 1.5. Top open decoders:
-Starlord-27B-v2.4, Strands Decider v2 31B, Torchcast Decision 31B v1.0 within
-noise of Jev 1.16.0. (Dec 2026 S1MB board: 219 entries, top
-superion-s1-v6-int4e-vllm-kv1 77.5; pplx-decider-v1.2 72.8.)
-
-**JevBench coherence tests** (jevbench.github.io). 50 metamorphic relations,
-12,000 frozen tests, 12 domains; 5 dimensions REP/BAT/MEA/LOG/CHO, pass within
-0.05 probability units; 21 open models. Leader Open-Jev-9B 83.9; most models 100
-on BAT but ~50 on MEA and 65–100 on CHO; Laya 56.5–63.9.
-
-**Sys1Cal-v1** (github.com/little-g-ai/Sys1Cal-v1). Procedurally constructed
-items with exact gold distributions rendered in equivalent forms (direct,
-counts, scaled counts, ratio, table, nested JSON, prose, distractor); metrics:
-probability recovery, TV fidelity, representation sensitivity,
-cross-primitive consistency (Noul/Choice/Score).
-
 ## B. Training, calibration, data
 
 **B1. Teacher Supervision, Fixed Representations and Calibration (2610.26797).**
@@ -1376,6 +1325,57 @@ Regularities: (R1) the contract travels, robustness to option names belongs to
 each checkpoint; (R2) calibration belongs to model + task together — audit per
 schema; (R3) escalation saves money only when confidence ranks errors AND the
 price gap to the stronger model is wide.
+
+## F. Non-paper references opened
+
+**OpenJev / wev** (github.com/alanhuangyoo/OpenJev; Zenodo
+10.5281/zenodo.22941164). Qwen3 backbone with vocabulary head removed, LoRA
+merged, pointer head scores options against question; questions isolated;
+interface distillation from live agent requests with LLM-judge filtering (36%
+of DONE claims rejected). OpenJev-4B ECE 0.013, 73.1% step success (153 live
+tasks 39–41/153), 10–40 ms general decision / 184 ms browser step on RTX 5090;
+1.7B 10 ms / 91 ms; English only, rare operations, premature DONE unless
+thresholded.
+
+**Kev** (github.com/jaredpalmer/kev). Qwen3.5/3.8 base; LoRA + pointer head;
+0.8/4/9/27B; rank-16 LoRA + pointer head on Qwen3.5-4B (32 layers: 24 Gated
+DeltaNet + 8 full attention, width 2560, third-party summary); fitted
+temperature per checkpoint (1.32–2.41); validated context 8,192 (27B 65,536);
+Decision Index held-out 23.3/38.0/41.0/52.3 vs Jev 54.0; Brier new sources
+0.481/0.269/0.289/0.225 vs Jev 0.211; 10.9k stars.
+
+**Jev's Architecture Unmasked** (archerhume.com, 10k API probes). Shared-state
+prefill, isolated question branches, direct probability readouts; speculative
+reconstruction, not measurements.
+
+**Cloudflare Clef** (blog/docs). Qwen3.8-27B + joint schema head (small
+transformer routing state evidence to each question -> one logit per allowed
+option); 64k context; multimodal; Apache-2.0; Clef-flash 9B; Clef-2 57B on
+Qwen4-35B-A3B; median ~38.8 ms self-reported for flash.
+
+**Liquid AI d1** (blog). d1-3B on LFM2.5-VL-3B; d1-omni-600M on LFM2.5-Encoder-
+350M; 8 ms RTX 4090, 16 ms Jetson Thor, 26 ms Orin, 30 ms M5 Pro; Decision
+Index 48.57; LFM Open License (not Apache).
+
+**JevBench** (benchmarkheaven.com/jev-models + methodology v1.8.41). 399
+systems, 334 Jev-class; Capability = mean(Intelligence, Calibration); Composite
+= weighted harmonic mean (Intelligence, Calibration, Speed, Cost) with penalties;
+cost $/1000 decisions; p50/p95 latency; self-hosted estimate `2×p50 + 150 ms`;
+Jev-class caps 2× cost and 2× latency vs Jev 1.5. Top open decoders:
+Starlord-27B-v2.4, Strands Decider v2 31B, Torchcast Decision 31B v1.0 within
+noise of Jev 1.16.0. (Dec 2026 S1MB board: 219 entries, top
+superion-s1-v6-int4e-vllm-kv1 77.5; pplx-decider-v1.2 72.8.)
+
+**JevBench coherence tests** (jevbench.github.io). 50 metamorphic relations,
+12,000 frozen tests, 12 domains; 5 dimensions REP/BAT/MEA/LOG/CHO, pass within
+0.05 probability units; 21 open models. Leader Open-Jev-9B 83.9; most models 100
+on BAT but ~50 on MEA and 65–100 on CHO; Laya 56.5–63.9.
+
+**Sys1Cal-v1** (github.com/little-g-ai/Sys1Cal-v1). Procedurally constructed
+items with exact gold distributions rendered in equivalent forms (direct,
+counts, scaled counts, ratio, table, nested JSON, prose, distractor); metrics:
+probability recovery, TV fidelity, representation sensitivity,
+cross-primitive consistency (Noul/Choice/Score).
 
 ## H1. Second pass: new architecture and method finds
 
