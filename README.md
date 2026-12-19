@@ -21,7 +21,8 @@ Not a chatbot. Not a reasoning engine. A stone that knows things quickly.
 
 ## Status
 
-Draft architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
+The idea and all evidence: [docs/IDEA.md](docs/IDEA.md) ·
+draft architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
 paper notes: [docs/PAPERS.md](docs/PAPERS.md) ·
 training plan: [docs/TRAINING.md](docs/TRAINING.md).
 
