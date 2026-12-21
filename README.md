@@ -1,5 +1,12 @@
 ![brizolite Nano](brand/preview.svg)
 
+## Nano v2 · architecture comparison
+
+[Results and reproduction guide](docs/NANO_V2.md) · [Checkpoints](checkpoints/nano-v2/)
+
+Reader led on familiar criteria. Joint reached 55.6% on three unseen binary
+tasks. All three struggled when a different criterion required a new answer.
+
 ## Nano v1 · research preview
 
 [Model card and quickstart](docs/PILOT.md) · [Brand board](brand/index.html) · [Training corpus](data/nano/train.jsonl)

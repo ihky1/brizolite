@@ -1,0 +1,17 @@
+{
+  "pooled": {
+    "max_delta": 0.0,
+    "above_tolerance": 0,
+    "flips": 0
+  },
+  "reader": {
+    "max_delta": 1.6764367671839864e-14,
+    "above_tolerance": 0,
+    "flips": 0
+  },
+  "joint": {
+    "max_delta": 0.0,
+    "above_tolerance": 0,
+    "flips": 0
+  }
+}

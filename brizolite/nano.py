@@ -59,7 +59,7 @@ class Nano(nn.Module):
         batch = self.tokenizer(texts, padding=True, return_tensors="pt")
         if batch.input_ids.shape[1] > 128:
             raise ValueError("pilot limit: 128 tokens per block")
-        batch = batch.to(self.reader.empty.device)
+        batch = batch.to(next(self.reader.parameters()).device)
         h = self.encoder(input_ids=batch.input_ids, attention_mask=batch.attention_mask).last_hidden_state
         return [v[m.bool()] for v, m in zip(h, batch.attention_mask)]
 
