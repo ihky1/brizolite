@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 454">
+<title>Accuracy on held-out examples, three seeds per version</title>
+<rect width="960" height="454" rx="18" fill="#060518"/>
+<g fill="#f4f4f6" font-family="Helvetica,Arial,sans-serif">
+<text x="34" y="46" font-size="24">Accuracy by evaluation set</text>
+<g font-size="16"><circle cx="640" cy="40" r="6" fill="#ac93ff"/>
+<text x="655" y="46">v2 frozen</text>
+<circle cx="780" cy="40" r="6" fill="#ccff21"/>
+<text x="795" y="46">v3 tuned</text></g>
+<path stroke="#302a48" d="M34 70H926M34 188H926M34 306H926"/>
+
+<text x="34" y="135" font-size="21">Familiar wording</text>
+<text x="249" y="118" font-size="16" fill="#c6c1df">Reader</text>
+<rect x="320" y="102" width="497.92" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="111" font-size="16" text-anchor="end" fill="#ac93ff">99.6%</text>
+<rect x="320" y="118" width="499.79" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="127" font-size="16" text-anchor="end" fill="#ccff21">100.0%</text>
+<text x="249" y="167" font-size="16" fill="#c6c1df">Joint</text>
+<rect x="320" y="151" width="358.54" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="160" font-size="16" text-anchor="end" fill="#ac93ff">71.7%</text>
+<rect x="320" y="167" width="476.67" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="176" font-size="16" text-anchor="end" fill="#ccff21">95.3%</text>
+<text x="34" y="253" font-size="21">New wording</text>
+<text x="249" y="236" font-size="16" fill="#c6c1df">Reader</text>
+<rect x="320" y="220" width="381.46" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="229" font-size="16" text-anchor="end" fill="#ac93ff">76.3%</text>
+<rect x="320" y="236" width="393.96" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="245" font-size="16" text-anchor="end" fill="#ccff21">78.8%</text>
+<text x="249" y="285" font-size="16" fill="#c6c1df">Joint</text>
+<rect x="320" y="269" width="325.21" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="278" font-size="16" text-anchor="end" fill="#ac93ff">65.0%</text>
+<rect x="320" y="285" width="322.29" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="294" font-size="16" text-anchor="end" fill="#ccff21">64.5%</text>
+<text x="34" y="371" font-size="21">New tasks</text>
+<text x="249" y="354" font-size="16" fill="#c6c1df">Reader</text>
+<rect x="320" y="338" width="256.42" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="347" font-size="16" text-anchor="end" fill="#ac93ff">51.3%</text>
+<rect x="320" y="354" width="249.31" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="363" font-size="16" text-anchor="end" fill="#ccff21">49.9%</text>
+<text x="249" y="403" font-size="16" fill="#c6c1df">Joint</text>
+<rect x="320" y="387" width="277.95" height="8" rx="4" fill="#ac93ff"/>
+<text x="925" y="396" font-size="16" text-anchor="end" fill="#ac93ff">55.6%</text>
+<rect x="320" y="403" width="290.80" height="8" rx="4" fill="#ccff21"/>
+<text x="925" y="412" font-size="16" text-anchor="end" fill="#ccff21">58.2%</text>
+</g></svg>

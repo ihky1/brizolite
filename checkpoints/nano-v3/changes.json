@@ -1,0 +1,242 @@
+{
+  "reader": {
+    "control": {
+      "accuracy": {
+        "sources": 400,
+        "observations": 2400,
+        "corrected": 10,
+        "lost": 1,
+        "delta": 0.00375,
+        "ci95": [
+          0.00125,
+          0.006666666666666666
+        ]
+      },
+      "stable": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 2,
+        "lost": 0,
+        "delta": 0.003333333333333333,
+        "ci95": [
+          0.0,
+          0.008333333333333333
+        ]
+      },
+      "change": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 8,
+        "lost": 1,
+        "delta": 0.011666666666666665,
+        "ci95": [
+          0.003333333333333333,
+          0.021666666666666664
+        ]
+      }
+    },
+    "reword": {
+      "accuracy": {
+        "sources": 400,
+        "observations": 2400,
+        "corrected": 245,
+        "lost": 185,
+        "delta": 0.025,
+        "ci95": [
+          0.0075,
+          0.042083333333333334
+        ]
+      },
+      "stable": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 16,
+        "lost": 17,
+        "delta": -0.0016666666666666668,
+        "ci95": [
+          -0.018333333333333333,
+          0.015041666666666063
+        ]
+      },
+      "change": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 135,
+        "lost": 80,
+        "delta": 0.09166666666666666,
+        "ci95": [
+          0.04166666666666666,
+          0.14
+        ]
+      }
+    },
+    "transfer": {
+      "accuracy": {
+        "sources": 480,
+        "observations": 2880,
+        "corrected": 804,
+        "lost": 845,
+        "delta": -0.0142361111111111,
+        "ci95": [
+          -0.04548611111111111,
+          0.018055555555555557
+        ]
+      },
+      "stable": {
+        "sources": 240,
+        "observations": 720,
+        "corrected": 196,
+        "lost": 211,
+        "delta": -0.02083333333333334,
+        "ci95": [
+          -0.08333333333333333,
+          0.04027777777777778
+        ]
+      },
+      "change": {
+        "sources": 240,
+        "observations": 720,
+        "corrected": 4,
+        "lost": 21,
+        "delta": -0.023611111111111107,
+        "ci95": [
+          -0.0375,
+          -0.00972222222222222
+        ]
+      }
+    },
+    "legacy": {
+      "accuracy": {
+        "sources": 300,
+        "observations": 900,
+        "corrected": 190,
+        "lost": 195,
+        "delta": -0.005555555555555558,
+        "ci95": [
+          -0.05224999999999999,
+          0.04
+        ]
+      }
+    }
+  },
+  "joint": {
+    "control": {
+      "accuracy": {
+        "sources": 400,
+        "observations": 2400,
+        "corrected": 620,
+        "lost": 53,
+        "delta": 0.23625,
+        "ci95": [
+          0.21,
+          0.26375
+        ]
+      },
+      "stable": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 93,
+        "lost": 0,
+        "delta": 0.155,
+        "ci95": [
+          0.11166666666666666,
+          0.20166666666666663
+        ]
+      },
+      "change": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 410,
+        "lost": 24,
+        "delta": 0.6433333333333334,
+        "ci95": [
+          0.5783333333333333,
+          0.71
+        ]
+      }
+    },
+    "reword": {
+      "accuracy": {
+        "sources": 400,
+        "observations": 2400,
+        "corrected": 430,
+        "lost": 444,
+        "delta": -0.00583333333333334,
+        "ci95": [
+          -0.04125,
+          0.03
+        ]
+      },
+      "stable": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 97,
+        "lost": 58,
+        "delta": 0.065,
+        "ci95": [
+          0.0016666666666666607,
+          0.13
+        ]
+      },
+      "change": {
+        "sources": 200,
+        "observations": 600,
+        "corrected": 8,
+        "lost": 75,
+        "delta": -0.11166666666666666,
+        "ci95": [
+          -0.145,
+          -0.07999999999999999
+        ]
+      }
+    },
+    "transfer": {
+      "accuracy": {
+        "sources": 480,
+        "observations": 2880,
+        "corrected": 673,
+        "lost": 599,
+        "delta": 0.025694444444444447,
+        "ci95": [
+          -0.014930555555555553,
+          0.06527777777777778
+        ]
+      },
+      "stable": {
+        "sources": 240,
+        "observations": 720,
+        "corrected": 147,
+        "lost": 186,
+        "delta": -0.05416666666666668,
+        "ci95": [
+          -0.13333333333333333,
+          0.024999999999999998
+        ]
+      },
+      "change": {
+        "sources": 240,
+        "observations": 720,
+        "corrected": 183,
+        "lost": 52,
+        "delta": 0.18194444444444444,
+        "ci95": [
+          0.125,
+          0.24166666666666667
+        ]
+      }
+    },
+    "legacy": {
+      "accuracy": {
+        "sources": 300,
+        "observations": 900,
+        "corrected": 64,
+        "lost": 127,
+        "delta": -0.07,
+        "ci95": [
+          -0.11669444444444443,
+          -0.023333333333333334
+        ]
+      }
+    }
+  }
+}

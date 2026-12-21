@@ -1,0 +1,122 @@
+{
+  "v2-reader-17": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.005218918435275555,
+      "replace": 1.0
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 1.0,
+      "replace": 0.9999972581863403
+    }
+  },
+  "v2-reader-29": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.9551548957824707,
+      "replace": 0.990889847278595
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9999995231628418,
+      "replace": 1.8419361367705278e-05
+    }
+  },
+  "v2-reader-43": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 1.598550625203643e-07,
+      "replace": 0.9698918461799622
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9945105314254761,
+      "replace": 0.9993738532066345
+    }
+  },
+  "v3-reader-17": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.9980131387710571,
+      "replace": 0.8429950475692749
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 1.0,
+      "replace": 0.9998114705085754
+    }
+  },
+  "v3-reader-29": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.9129877090454102,
+      "replace": 1.0
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 1.0,
+      "replace": 1.0
+    }
+  },
+  "v3-reader-43": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 1.3242824081771687e-07,
+      "replace": 0.2830716073513031
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9987595081329346,
+      "replace": 0.9994788765907288
+    }
+  },
+  "v2-joint-17": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.7802067399024963,
+      "replace": 0.7601823806762695
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.8664023280143738,
+      "replace": 0.8599419593811035
+    }
+  },
+  "v2-joint-29": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.7124313116073608,
+      "replace": 0.6955859065055847
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.8064660429954529,
+      "replace": 0.8170506954193115
+    }
+  },
+  "v2-joint-43": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.7596098184585571,
+      "replace": 0.7544050216674805
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.8699640035629272,
+      "replace": 0.8723207712173462
+    }
+  },
+  "v3-joint-17": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 6.688680878141895e-05,
+      "replace": 0.9987375140190125
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9971876740455627,
+      "replace": 1.0
+    }
+  },
+  "v3-joint-29": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 0.00035529007436707616,
+      "replace": 0.9994245767593384
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9992184638977051,
+      "replace": 1.0
+    }
+  },
+  "v3-joint-43": {
+    "No refund, please. Send me a replacement.": {
+      "refund": 9.983999188989401e-05,
+      "replace": 0.9987854361534119
+    },
+    "Please do not refund me. Send me a replacement.": {
+      "refund": 0.9986674785614014,
+      "replace": 1.0
+    }
+  }
+}

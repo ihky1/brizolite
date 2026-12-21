@@ -1,54 +1,91 @@
-![brizolite Nano](brand/preview.svg)
+<p align="center">
+  <img src="brand/readme.svg" width="49%" alt="brizolite Nano · 17M · System 1. One pass. Many answers."><img src="brand/stone-dark.png" width="49%" alt="A floating violet crystal refracting a lime beam">
+</p>
 
-## Nano v2 · architecture comparison
+<p align="center">
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#experiments">Experiments</a> ·
+  <a href="docs/CONCEPTS.uk.md">Українською</a> ·
+  <a href="brand/brizolite-kit.zip">Brand kit</a>
+</p>
 
-[Results and reproduction guide](docs/NANO_V2.md) · [Checkpoints](checkpoints/nano-v2/)
+**brizolite** is a small System 1 model for typed judgments. Give it text, a question and a set of possible answers. It scores every option in one forward pass. Your code decides what to do with the probabilities.
 
-Reader led on familiar criteria. Joint reached 55.6% on three unseen binary
-tasks. All three struggled when a different criterion required a new answer.
+> *“Please do not refund me. Send me a replacement.”*
 
-## Nano v1 · research preview
+| Ask about the same message | Type | Expected answer |
+|---|---|---|
+| Does the sender mention a refund? | `noul` | Yes |
+| Does the sender request a refund? | `noul` | No |
+| Which action is requested? | `choice` | Replace |
+| How urgent is it under a deadline-based rubric? | `score` | No deadline stated |
 
-[Model card and quickstart](docs/PILOT.md) · [Brand board](brand/index.html) · [Training corpus](data/nano/train.jsonl)
+The hard part is changing the answer when the **criterion** changes. Our benchmark scores both questions in a pair together, so a model cannot pass by recognizing the topic alone.
 
-The first frozen-Ettin pilot reaches 82% accuracy on familiar synthetic tasks
-and 49% on three held-out binary task families. Its probabilities are uncalibrated.
+## Quickstart
 
-> Start with the [v0.2 research proposal](docs/V02.md) for the first experiment,
-> revised coverage and isolation guarantees, and evaluation targets.
+Run from the repository root with Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
-> brizolite is a feather-light, semi-translucent stone that slowly hums when
-> exposed to moonlight and turns completely weightless for ten seconds
-> whenever someone whistles nearby.
+```sh
+uv venv --python 3.12
+uv pip install -r requirements.txt
+source .venv/bin/activate
+```
 
-brizolite is a small **System 1** model: it answers typed questions with
-calibrated probabilities, in an instant, like a hunch you can call from code.
-Not a chatbot. Not a reasoning engine. A stone that knows things quickly.
+The first run downloads a pinned revision of [Ettin 17M](https://huggingface.co/jhu-clsp/ettin-encoder-17m/tree/987607455c61e7a5bbc85f7758e0512ea6d0ae4c). Pass `path=".ettin"` to use a local copy.
 
-## The stone
+```python
+from brizolite.v3 import NanoV3
 
-- **Always lowercase** — the name is written `brizolite`, even at the start of
-  a sentence.
-- **Feather-light** — small enough to run anywhere.
-- **Semi-translucent** — you can see through it: typed answers, calibrated
-  probabilities.
-- **Hums in moonlight** — give it context and it responds, softly.
-- **Weightless for ten seconds** — a whistled question gets an answer in an
-  instant and gets out of the way.
+model = NanoV3("reader").restore("checkpoints/nano-v3/reader-17.safetensors")
+state = "Please do not refund me. Send me a replacement."
 
-## Status
+def ask(text):
+    return dict(type="noul", instructions=text,
+                criteria={"true": "Yes", "false": "No"}, open_set=False)
 
-The idea and all evidence: [docs/IDEA.md](docs/IDEA.md) ·
-draft architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
-paper notes: [docs/PAPERS.md](docs/PAPERS.md) ·
-training plan: [docs/TRAINING.md](docs/TRAINING.md).
+answers = model.predict(state, {
+    "refund": ask("Does the author ask for a refund?"),
+    "replace": ask("Does the author ask for a replacement?"),
+})
+for key, probabilities in answers.items():
+    print(key, round(probabilities["true"], 3))
+```
 
-## License
+The example above is a **failure case**. Reader v3 (seed 17) assigns both requests a probability near 1.0, missing the negation. [Compare both phrasings across all checkpoints](checkpoints/nano-v3/example.json).
+
+Each answer is a distribution over caller-defined IDs. For an open choice, `__null__` represents the possibility that no listed option fits. The model accepts English text and short inputs. **Research preview** — probabilities can be overconfident on unseen tasks.
+
+## Experiments
+
+![Held-out accuracy for v2 and v3 across familiar wording, new wording and new tasks](docs/nano-v3.svg)
+
+**Reader** improved from 76.3% to 78.8% with new wording. **Joint** reached 58.2% on new tasks, driven by list membership. Both became more overconfident on unfamiliar tasks. [See the paired results and uncertainty estimates](docs/NANO_V3.md).
+
+| Version | Research question | Resources |
+|---|---|---|
+| **Nano v3** | Does tuning the last two Ettin blocks help with unfamiliar wording? | [Report](docs/NANO_V3.md) · [Weights](checkpoints/nano-v3/) |
+| Nano v2 | When should the question interact with the text? | [Three architectures](docs/NANO_V2.md) · [Weights](checkpoints/nano-v2/) |
+| Nano v1 | Can a frozen encoder support a two-query reader? | [Pilot](docs/PILOT.md) · [Weights](checkpoints/nano-v1/) |
+
+**Reader** turns each option into two queries over shared text tokens. **Joint** encodes the text and each option together, repeating the text for every candidate. **Pooled** compares independently averaged vectors. All three use the same pretrained encoder.
+
+### Reproduce Nano v3
+
+```sh
+python -m unittest
+python -m experiments.v3
+python -m experiments.v3 --test
+```
+
+Training writes to `runs/v3/` and leaves the published checkpoints untouched. The [paired dataset generator](brizolite/criteria.py) and [original corpus](data/nano/) provide 9,960 synthetic training examples. The [benchmark guide](docs/NANO.md) covers the original JSONL format and metrics.
+
+### Research notes
+
+[Design proposal](docs/V02.md) · [Architecture](docs/ARCHITECTURE.md) · [Training plan](docs/TRAINING.md) · [Paper notes](docs/PAPERS.md) · [Original idea](docs/IDEA.md)
+
+---
+
+<img src="brand/ray/mark.svg" width="26" alt="Ray"> **brizolite** takes its name from an imaginary stone that hums in moonlight and becomes weightless for ten seconds when someone whistles nearby.
 
 [Apache License 2.0](LICENSE) © 2026 Hlib Kyba
-
-## Nano development harness
-
-Run `python3 -m unittest -v` and `python3 -m brizolite --export` with Python
-3.10+ and the standard library. See the [benchmark guide](docs/NANO.md)
-and [model concepts in Ukrainian](docs/CONCEPTS.uk.md).
