@@ -58,17 +58,22 @@ Each answer is a distribution over caller-defined IDs. For an open choice, `__nu
 
 ## Experiments
 
-![Held-out accuracy for v2 and v3 across familiar wording, new wording and new tasks](docs/nano-v3.svg)
+![Nano v3 and v4 performance on shared evaluation sets](docs/nano-v4.svg)
 
-**Reader** improved from 76.3% to 78.8% with new wording. **Joint** reached 58.2% on new tasks, driven by list membership. Both became more overconfident on unfamiliar tasks. [See the paired results and uncertainty estimates](docs/NANO_V3.md).
+**Nano v4** keeps the two v3 architectures and expands training to 50,000 examples. Joint reached 94.7% on two-option banking queries and 80.4% on reviews. Transfer to unseen task families stayed near v3 levels. Both models still struggle with negation. [Read the comparison](docs/NANO_V4.md) · [Data sources and licences](data/nano-v4/SOURCES.md)
 
 | Version | Research question | Resources |
 |---|---|---|
-| **Nano v3** | Does tuning the last two Ettin blocks help with unfamiliar wording? | [Report](docs/NANO_V3.md) · [Weights](checkpoints/nano-v3/) |
+| **Nano v4** | What changes with 50,000 mixed examples at the same update budget? | [Report](docs/NANO_V4.md) · [Weights](checkpoints/nano-v4/) |
+| Nano v3 | Does tuning the last two Ettin blocks help with unfamiliar wording? | [Report](docs/NANO_V3.md) · [Weights](checkpoints/nano-v3/) |
 | Nano v2 | When should the question interact with the text? | [Three architectures](docs/NANO_V2.md) · [Weights](checkpoints/nano-v2/) |
 | Nano v1 | Can a frozen encoder support a two-query reader? | [Pilot](docs/PILOT.md) · [Weights](checkpoints/nano-v1/) |
 
 **Reader** turns each option into two queries over shared text tokens. **Joint** encodes the text and each option together, repeating the text for every candidate. **Pooled** compares independently averaged vectors. All three use the same pretrained encoder.
+
+### Reproduce Nano v4
+
+[Build the dataset](data/nano-v4/SOURCES.md), then run the [v4 experiment](docs/NANO_V4.md#відтворення). To use v4 with the quickstart above, keep the same model class and load `checkpoints/nano-v4/reader-17.safetensors`.
 
 ### Reproduce Nano v3
 

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516">
+<title>Reader and Joint, Nano v3 versus Nano v4</title>
+<rect width="960" height="516" rx="18" fill="#060518"/>
+<g fill="#f4f4f6" font-family="Helvetica,Arial,sans-serif">
+<text x="34" y="46" font-size="24">Accuracy · three seeds</text>
+<text x="685" y="46" font-size="18" fill="#ac93ff">v3 / 9,960</text>
+<text x="812" y="46" font-size="18" fill="#ccff21">v4 / 50,000</text>
+<text x="249" y="94" font-size="19">Reader</text>
+<text x="606" y="94" font-size="19">Joint</text>
+<path stroke="#302a48" d="M34 111H926"/>
+<text x="34" y="155" font-size="19">New wording</text>
+<path stroke="#302a48" d="M34 187H926"/>
+<text x="34" y="231" font-size="19">Unseen tasks</text>
+<path stroke="#302a48" d="M34 263H926"/>
+<text x="34" y="307" font-size="19">Banking · 2 options</text>
+<path stroke="#302a48" d="M34 339H926"/>
+<text x="34" y="383" font-size="19">Reviews</text>
+<path stroke="#302a48" d="M34 415H926"/>
+<text x="34" y="459" font-size="19">Negation · all four</text>
+<rect x="249" y="134" width="190.68" height="9" rx="4" fill="#ac93ff"/>
+<text x="564" y="144" font-size="16" text-anchor="end" fill="#ac93ff">78.8%</text>
+<rect x="249" y="210" width="120.66" height="9" rx="4" fill="#ac93ff"/>
+<text x="564" y="220" font-size="16" text-anchor="end" fill="#ac93ff">49.9%</text>
+<rect x="249" y="286" width="126.32" height="9" rx="4" fill="#ac93ff"/>
+<text x="564" y="296" font-size="16" text-anchor="end" fill="#ac93ff">52.2%</text>
+<rect x="249" y="362" width="131.49" height="9" rx="4" fill="#ac93ff"/>
+<text x="564" y="372" font-size="16" text-anchor="end" fill="#ac93ff">54.3%</text>
+<rect x="249" y="438" width="13.61" height="9" rx="4" fill="#ac93ff"/>
+<text x="564" y="448" font-size="16" text-anchor="end" fill="#ac93ff">5.6%</text>
+<rect x="249" y="157" width="170.21" height="9" rx="4" fill="#ccff21"/>
+<text x="564" y="167" font-size="16" text-anchor="end" fill="#ccff21">70.3%</text>
+<rect x="249" y="233" width="121.92" height="9" rx="4" fill="#ccff21"/>
+<text x="564" y="243" font-size="16" text-anchor="end" fill="#ccff21">50.4%</text>
+<rect x="249" y="309" width="213.12" height="9" rx="4" fill="#ccff21"/>
+<text x="564" y="319" font-size="16" text-anchor="end" fill="#ccff21">88.1%</text>
+<rect x="249" y="385" width="160.80" height="9" rx="4" fill="#ccff21"/>
+<text x="564" y="395" font-size="16" text-anchor="end" fill="#ccff21">66.4%</text>
+<rect x="249" y="461" width="7.06" height="9" rx="4" fill="#ccff21"/>
+<text x="564" y="471" font-size="16" text-anchor="end" fill="#ccff21">2.9%</text>
+<rect x="606" y="134" width="155.99" height="9" rx="4" fill="#ac93ff"/>
+<text x="921" y="144" font-size="16" text-anchor="end" fill="#ac93ff">64.5%</text>
+<rect x="606" y="210" width="140.75" height="9" rx="4" fill="#ac93ff"/>
+<text x="921" y="220" font-size="16" text-anchor="end" fill="#ac93ff">58.2%</text>
+<rect x="606" y="286" width="192.79" height="9" rx="4" fill="#ac93ff"/>
+<text x="921" y="296" font-size="16" text-anchor="end" fill="#ac93ff">79.7%</text>
+<rect x="606" y="362" width="158.38" height="9" rx="4" fill="#ac93ff"/>
+<text x="921" y="372" font-size="16" text-anchor="end" fill="#ac93ff">65.4%</text>
+<rect x="606" y="438" width="2.02" height="9" rx="4" fill="#ac93ff"/>
+<text x="921" y="448" font-size="16" text-anchor="end" fill="#ac93ff">0.8%</text>
+<rect x="606" y="157" width="161.43" height="9" rx="4" fill="#ccff21"/>
+<text x="921" y="167" font-size="16" text-anchor="end" fill="#ccff21">66.7%</text>
+<rect x="606" y="233" width="138.56" height="9" rx="4" fill="#ccff21"/>
+<text x="921" y="243" font-size="16" text-anchor="end" fill="#ccff21">57.3%</text>
+<rect x="606" y="309" width="229.09" height="9" rx="4" fill="#ccff21"/>
+<text x="921" y="319" font-size="16" text-anchor="end" fill="#ccff21">94.7%</text>
+<rect x="606" y="385" width="194.68" height="9" rx="4" fill="#ccff21"/>
+<text x="921" y="395" font-size="16" text-anchor="end" fill="#ccff21">80.4%</text>
+<rect x="606" y="461" width="2.52" height="9" rx="4" fill="#ccff21"/>
+<text x="921" y="471" font-size="16" text-anchor="end" fill="#ccff21">1.0%</text>
+</g></svg>
