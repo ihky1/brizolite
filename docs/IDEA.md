@@ -1,5 +1,8 @@
 # brizolite — the idea and the evidence
 
+> Start with the [v0.2 research proposal](V02.md) for the first experiment,
+> revised coverage and isolation guarantees, and evaluation targets.
+
 Consolidated statement of what brizolite is, how the architecture works, and
 what the papers say. Companion documents: [ARCHITECTURE.md](ARCHITECTURE.md)
 (design details and tables), [PAPERS.md](PAPERS.md) (full reading ledger),

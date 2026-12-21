@@ -1,5 +1,8 @@
 # brizolite Training Plan — Draft v0.1
 
+> Start with the [v0.2 research proposal](V02.md) for the first experiment,
+> revised coverage and isolation guarantees, and evaluation targets.
+
 Status: operational plan, 17 Dec 2026. Fits [ARCHITECTURE.md](ARCHITECTURE.md)
 (size ladder §12, evaluation discipline §11). Prices and quotas change often;
 re-check before spending. Owner hardware: MacBook Air M1, 8 GB RAM, ~17 GB free

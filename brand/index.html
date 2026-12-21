@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#030212">
+<title>brizolite Nano · Brand assets</title>
+<link rel="icon" href="ray/mark.svg">
+<style>
+:root{color-scheme:dark;--lime:#cdff32;--muted:#b3b0cf;--line:#26243c}
+*{box-sizing:border-box}
+body{margin:0;background:#030212;color:#f4f4f6;font:16px/1.5 "Helvetica Neue",Arial,sans-serif}
+main{width:min(88%,1340px);margin:auto}
+header,footer,nav,figcaption,.heading{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{height:94px;border-bottom:1px solid var(--line);position:relative;z-index:1}
+header img,footer img{display:block;width:148px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible,button:focus-visible{color:var(--lime)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+nav,footer,figcaption,.kit{font-size:14px}
+nav,footer,figcaption{color:var(--muted)}
+.kit{border:1px solid #49465b;border-radius:30px;padding:10px 18px}
+.kit:hover{border-color:currentColor}
+i{font-style:normal;color:var(--lime);margin-left:8px}
+.hero{position:relative;isolation:isolate}
+.hero img{display:block;width:112%;margin-left:-6%;mask-image:linear-gradient(to right,transparent,#000 6% 94%,transparent),linear-gradient(transparent,#000 8% 90%,transparent);mask-composite:intersect}
+h1,h2,p,figure{margin:0}
+.title,.tag{position:absolute;left:0}
+.title{bottom:59%}
+small,.palette,figcaption a{font:12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.04em}
+small{color:var(--lime);text-transform:uppercase}
+h1{font-size:clamp(72px,11vw,168px);font-weight:500;letter-spacing:-.085em;line-height:1;margin:14px 0 0 -.055em}
+.tag{top:51%;font-size:clamp(20px,2.2vw,34px);letter-spacing:-.045em}
+.tag span{display:block;margin-top:12px;font-size:15px;letter-spacing:0;color:var(--muted);max-width:31ch}
+section[id]{padding:42px 0 78px;border-top:1px solid var(--line)}
+.heading{margin-bottom:32px}
+h2{font-weight:450;font-size:clamp(30px,4vw,56px);line-height:1.1;letter-spacing:-.06em}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.panel{display:grid;place-items:center;height:clamp(200px,24vw,365px);background:#0d0c20;border-radius:14px}
+.panel img{width:55%}
+figure+figure .panel{background:radial-gradient(ellipse at center,#25214d,#0d0c20)}
+figure+figure .panel img{width:38%}
+figcaption{margin-top:14px}
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+button{color:#f4f4f6;background:transparent;font:inherit;cursor:pointer;border:none;padding:0;text-align:left}
+button:before{content:"";display:block;background:var(--tone);height:clamp(104px,12vw,180px);border:1px solid #ffffff20;border-radius:12px;margin-bottom:12px}
+button span{display:block;color:var(--muted)}
+button:hover span{color:var(--lime)}
+#status{color:var(--muted);text-transform:none;text-align:right}
+#art .grid{grid-template-columns:1fr 1fr}
+#art img{width:100%;display:block;border-radius:14px;border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px}
+@media(max-width:800px){
+nav{display:none}.tag span{font-size:13px;max-width:25ch}
+.palette{grid-template-columns:repeat(3,1fr);row-gap:24px}
+}
+@media(max-width:620px){
+header{height:76px}header img,footer img{width:124px}.kit{font-size:12px;padding:8px 12px}
+.hero{display:flex;flex-direction:column;margin:42px 0 12px;overflow:hidden}
+.hero img{width:158%;margin:-8px 0 0 -58%;order:3}
+.title,.tag{position:static}.tag{margin-top:14px}.tag span{max-width:32ch;margin-top:6px}
+h1{font-size:23vw;margin-top:6px}
+.grid,#art .grid{grid-template-columns:1fr;gap:32px}
+.panel img{width:66%}figure+figure .panel img{width:96px}
+section[id]{padding:30px 0 48px}.heading{margin-bottom:22px}
+small,.palette,figcaption a{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+<img src="ray/logo.svg" alt="brizolite">
+<nav aria-label="Brand assets"><a href="#identity">Logo</a><a href="#colors">Colors</a><a href="#art">Artwork</a></nav>
+<a class="kit" href="brizolite-ray-febe9e267f.zip" download>Brand kit <i>↓</i></a>
+</header>
+<section class="hero">
+<img src="stone-dark.png" width="1536" style="height:auto" alt="A beam of lime light splits into a spectrum inside a floating violet crystal.">
+<div class="title"><small>System 1 &nbsp; / &nbsp; 17M parameters</small><h1>Nano</h1></div>
+<p class="tag">One pass. Many answers.<span>A compact model that scores the options you give it.</span></p>
+</section>
+<section id="identity">
+<div class="heading"><h2>Logo</h2><small>Ray</small></div>
+<div class="grid">
+<figure><div class="panel"><img src="ray/logo.svg" alt="brizolite"></div>
+<figcaption>Primary logo<a href="ray/logo.svg" download="brizolite.svg">SVG <i>↓</i></a></figcaption></figure>
+<figure><div class="panel"><img src="ray/mark.svg" alt="Ray"></div>
+<figcaption>Symbol<a href="ray/mark.svg" download="brizolite-mark.svg">SVG <i>↓</i></a></figcaption></figure>
+</div>
+</section>
+<section id="colors">
+<div class="heading"><h2>Colors</h2><small id="status" role="status">Click to copy HEX</small></div>
+<div class="palette">
+<button style="--tone:#030212">Midnight<span>#030212</span></button>
+<button style="--tone:#8777ff">Violet<span>#8777FF</span></button>
+<button style="--tone:#86cfff">Ice<span>#86CFFF</span></button>
+<button style="--tone:#cdff32">Beam<span>#CDFF32</span></button>
+<button style="--tone:#f4f4f6">Pearl<span>#F4F4F6</span></button>
+</div>
+</section>
+<section id="art">
+<div class="heading"><h2>Artwork</h2><small>PNG</small></div>
+<div class="grid">
+<figure><img src="stone-dark.png" alt="Crystal on midnight blue" loading="lazy">
+<figcaption>Stone · Dark<a href="stone-dark.png" download>PNG <i>↓</i></a></figcaption></figure>
+<figure><img src="stone.png" alt="Crystal on lavender" loading="lazy">
+<figcaption>Stone · Light<a href="stone.png" download>PNG <i>↓</i></a></figcaption></figure>
+</div>
+</section>
+<footer><img src="ray/logo.svg" alt="brizolite"><a href="#top">Back to top <i>↑</i></a></footer>
+</main>
+<script>
+const statusLabel = document.querySelector('#status');
+let reset;
+for (const button of document.querySelectorAll('.palette button')) {
+  button.onclick = async () => {
+    const hex = button.querySelector('span').textContent;
+    clearTimeout(reset);
+    try {
+      await navigator.clipboard.writeText(hex);
+      statusLabel.textContent = 'Copied ' + hex;
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(button.querySelector('span'));
+      statusLabel.textContent = 'Copy selected HEX';
+    }
+    reset = setTimeout(() => statusLabel.textContent = 'Click to copy HEX', 2400);
+  };
+}
+</script>
+</body>
+</html>

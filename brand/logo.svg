@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 96">
+<title>brizolite</title>
+<defs>
+<linearGradient id="glass" x2=".8" y2="1">
+<stop stop-color="#dfdeff"/><stop offset=".37" stop-color="#8777ff"/><stop offset=".66" stop-color="#392b9f"/><stop offset="1" stop-color="#93b9ff"/>
+</linearGradient>
+<linearGradient id="prism" x2=".4" y2="1">
+<stop stop-color="#eaffff"/><stop offset=".42" stop-color="#86cfff"/><stop offset=".7" stop-color="#e6a1fe"/><stop offset="1" stop-color="#8267ff"/>
+</linearGradient>
+<linearGradient id="ray">
+<stop stop-color="#baff18" stop-opacity="0"/><stop offset=".14" stop-color="#ceff24"/>
+<stop offset=".36" stop-color="#ffffef"/><stop offset=".58" stop-color="#f6ff99"/>
+<stop offset=".85" stop-color="#c5ff10"/><stop offset="1" stop-color="#c5ff10" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="halo">
+<stop stop-color="#ffffdd"/><stop offset=".28" stop-color="#dcff50" stop-opacity=".85"/>
+<stop offset="1" stop-color="#c6ff00" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#glass)" d="M10 54 24 30 60 8 72 14 86 54 74 68 42 87 15 74Z"/>
+<path fill="#d0ccff" d="M24 30 60 8 45 29 28 36Z"/>
+<path fill="url(#prism)" d="M10 54 28 36 45 29 33 54 15 74Z"/>
+<path fill="#4336a5" d="M45 29 60 8 72 14 79 34 57 23Z"/>
+<path fill="url(#prism)" d="M57 23 79 34 86 54 46 41Z"/>
+<path fill="#2c237c" d="M46 41 86 54 61 65 33 54Z"/>
+<path fill="url(#prism)" d="M33 54 61 65 42 87 15 74Z"/>
+<path fill="#7464de" d="M61 65 86 54 74 68 42 87Z"/>
+<ellipse cx="48" cy="54" rx="48" ry="5" fill="url(#halo)"/>
+<ellipse cx="33" cy="54" rx="14" ry="12" fill="url(#halo)"/>
+<path fill="url(#ray)" d="M0 54Q19 53.8 33 52.4Q64 53.4 96 54Q65 54.5 33 55.6Q15 54.2 0 54Z"/>
+<path fill="#ffffec" d="M35 46Q33.7 53 41 54Q33 54.5 31 62Q32 55 25 54Q33 53.5 35 46Z"/>
+<g transform="translate(6 0)">
+<g fill="none" stroke="#f4f4f6" stroke-width="6">
+<path d="M112 20v33a16 16 0 1 0 16-16q-16 0-16 16M157 72V34m0 19q0-16 17-16M185 34v38M197 38h28l-27 31h30"/>
+<circle cx="251" cy="53" r="16"/>
+<path d="M280 20v52M294 34v38M311 23v36q0 11 12 10M302 38h21M360 62c-7 12-29 10-29-9 0-21 31-22 31 0h-30"/>
+</g>
+<g fill="#f4f4f6"><circle cx="185" cy="23" r="4.7"/><circle cx="294" cy="23" r="4.7"/></g>
+</g>
+
+</svg>

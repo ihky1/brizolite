@@ -1,5 +1,8 @@
 # brizolite Architecture — Draft v0.1
 
+> Start with the [v0.2 research proposal](V02.md) for the first experiment,
+> revised coverage and isolation guarantees, and evaluation targets.
+
 Status: design draft, 17 Dec 2026. Nothing here has been trained or measured yet.
 Numbers tagged with a paper are copied from that paper and are expectations, not
 brizolite results. **MUST** marks load-bearing decisions; **SHOULD/MAY** marks

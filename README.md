@@ -1,4 +1,14 @@
-# brizolite
+![brizolite Nano](brand/preview.svg)
+
+## Nano v1 · research preview
+
+[Model card and quickstart](docs/PILOT.md) · [Brand board](brand/index.html) · [Training corpus](data/nano/train.jsonl)
+
+The first frozen-Ettin pilot reaches 82% accuracy on familiar synthetic tasks
+and 49% on three held-out binary task families. Its probabilities are uncalibrated.
+
+> Start with the [v0.2 research proposal](docs/V02.md) for the first experiment,
+> revised coverage and isolation guarantees, and evaluation targets.
 
 > brizolite is a feather-light, semi-translucent stone that slowly hums when
 > exposed to moonlight and turns completely weightless for ten seconds
@@ -29,3 +39,9 @@ training plan: [docs/TRAINING.md](docs/TRAINING.md).
 ## License
 
 [Apache License 2.0](LICENSE) © 2026 Hlib Kyba
+
+## Nano development harness
+
+Run `python3 -m unittest -v` and `python3 -m brizolite --export` with Python
+3.10+ and the standard library. See the [benchmark guide](docs/NANO.md)
+and [model concepts in Ukrainian](docs/CONCEPTS.uk.md).

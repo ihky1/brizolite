@@ -1,0 +1,609 @@
+{
+  "tasks": {
+    "route": {
+      "accuracy": 1,
+      "nll": 8.29718672083926e-05,
+      "brier": 1.5111945536289528e-07,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 9,
+          "n": 50,
+          "confidence": 0.999917072057724,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 1.0,
+          "risk": 0
+        }
+      ],
+      "ece": 8.292794227604539e-05
+    },
+    "sentiment": {
+      "accuracy": 1,
+      "nll": 0.0033920887855936194,
+      "brier": 0.00028316526300344995,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 9,
+          "n": 50,
+          "confidence": 0.9966833245754242,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.98,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.94,
+          "risk": 0
+        }
+      ],
+      "ece": 0.00331667542457581,
+      "rps": 0.00012913148523359202
+    },
+    "threshold": {
+      "accuracy": 0.72,
+      "nll": 0.9384103633929584,
+      "brier": 0.46290817927260697,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 5,
+          "n": 6,
+          "confidence": 0.5621767342090607,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 7,
+          "n": 1,
+          "confidence": 0.7976728677749634,
+          "accuracy": 0
+        },
+        {
+          "bin": 8,
+          "n": 4,
+          "confidence": 0.8824064135551453,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 9,
+          "n": 39,
+          "confidence": 0.9807690611252418,
+          "accuracy": 0.7948717948717948
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0.28
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0.28
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 0.88,
+          "risk": 0.25
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 0.86,
+          "risk": 0.2325581395348837
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 0.78,
+          "risk": 0.20512820512820518
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.7,
+          "risk": 0.22857142857142854
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.38,
+          "risk": 0.1578947368421053
+        }
+      ],
+      "ece": 0.19900704622268678
+    },
+    "status": {
+      "accuracy": 1,
+      "nll": 5.334952678408512e-05,
+      "brier": 8.491634210594942e-08,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 9,
+          "n": 50,
+          "confidence": 0.9999466717243195,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 1.0,
+          "risk": 0
+        }
+      ],
+      "ece": 5.332827568049758e-05
+    },
+    "relevance": {
+      "accuracy": 0.56,
+      "nll": 0.6845755033202023,
+      "brier": 0.49146625997647986,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 5,
+          "n": 48,
+          "confidence": 0.55719393491745,
+          "accuracy": 0.5625
+        },
+        {
+          "bin": 6,
+          "n": 2,
+          "confidence": 0.6108253300189972,
+          "accuracy": 0.5
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0.43999999999999995
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0.43999999999999995
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.0,
+          "risk": null
+        }
+      ],
+      "ece": 0.009526835680007935
+    },
+    "intent": {
+      "accuracy": 1,
+      "nll": 9.371281475003445e-05,
+      "brier": 7.387530337787384e-08,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 9,
+          "n": 50,
+          "confidence": 0.9999063062667847,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 1.0,
+          "risk": 0
+        }
+      ],
+      "ece": 9.369373321532759e-05
+    },
+    "count": {
+      "accuracy": 0.52,
+      "nll": 0.8681891022938099,
+      "brier": 0.5627865180078744,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 3,
+          "n": 4,
+          "confidence": 0.3746239095926285,
+          "accuracy": 0.25
+        },
+        {
+          "bin": 4,
+          "n": 18,
+          "confidence": 0.46312274204360115,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "bin": 5,
+          "n": 20,
+          "confidence": 0.5368967622518539,
+          "accuracy": 0.55
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "confidence": 0.6420357567923409,
+          "accuracy": 0.5714285714285714
+        },
+        {
+          "bin": 7,
+          "n": 1,
+          "confidence": 0.7457613945007324,
+          "accuracy": 0
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0.48
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 0.56,
+          "risk": 0.4642857142857143
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 0.02,
+          "risk": 1
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.0,
+          "risk": null
+        }
+      ],
+      "ece": 0.0732872545719147
+    },
+    "time": {
+      "accuracy": 0.98,
+      "nll": 0.0358044462828349,
+      "brier": 0.02433558860850608,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 7,
+          "n": 1,
+          "confidence": 0.767022967338562,
+          "accuracy": 0
+        },
+        {
+          "bin": 9,
+          "n": 49,
+          "confidence": 0.9934284614056957,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0.020000000000000018
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0.020000000000000018
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0.020000000000000018
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 0.98,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 0.98,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.92,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.86,
+          "risk": 0
+        }
+      ],
+      "ece": 0.021780567169189417
+    },
+    "priority": {
+      "accuracy": 1,
+      "nll": 0.0005475748331228489,
+      "brier": 1.4715327989222523e-05,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 9,
+          "n": 50,
+          "confidence": 0.9994573795795441,
+          "accuracy": 1
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 1.0,
+          "risk": 0
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.98,
+          "risk": 0
+        }
+      ],
+      "ece": 0.0005426204204559415,
+      "rps": 2.512360366334396e-06
+    },
+    "attribute": {
+      "accuracy": 0.42,
+      "nll": 1.0967622624286186,
+      "brier": 0.6649983720316155,
+      "n": 50,
+      "reliability": [
+        {
+          "bin": 3,
+          "n": 30,
+          "confidence": 0.3644282668828964,
+          "accuracy": 0.4
+        },
+        {
+          "bin": 4,
+          "n": 20,
+          "confidence": 0.42856830060482026,
+          "accuracy": 0.45
+        }
+      ],
+      "risk_coverage": [
+        {
+          "threshold": 0,
+          "acceptance": 1.0,
+          "risk": 0.5800000000000001
+        },
+        {
+          "threshold": 0.5,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.7,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.8,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.9,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.95,
+          "acceptance": 0.0,
+          "risk": null
+        },
+        {
+          "threshold": 0.99,
+          "acceptance": 0.0,
+          "risk": null
+        }
+      ],
+      "ece": 0.02991571962833406
+    }
+  },
+  "macro": {
+    "accuracy": 0.82,
+    "nll": 0.3627911375545883,
+    "brier": 0.22067931083991763,
+    "ece": 0.03376066690683365
+  },
+  "slice_accuracy": {
+    "familiar": {
+      "n": 500,
+      "rate": 0.82
+    }
+  },
+  "null_errors": {
+    "false_null": {
+      "n": 34,
+      "rate": 0
+    },
+    "false_accept/out_of_scope": {
+      "n": 16,
+      "rate": 0
+    }
+  },
+  "pairs": {}
+}
