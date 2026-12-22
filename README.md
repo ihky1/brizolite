@@ -58,19 +58,24 @@ Each answer is a distribution over caller-defined IDs. For an open choice, `__nu
 
 ## Experiments
 
-![Nano v4 and v4.1 on the same evaluation sets](docs/nano-v41.svg)
+![Nano v5 compared with v4.1 and a matched NLL-only control](docs/nano-v5.svg)
 
-**Nano v4.1** trains for six full passes over the same 50,000 examples. Joint reached 96.8% on two-option banking queries. Reader answered 75.2% of reworded questions correctly. Neither model reliably improved on unseen task families, and both became more overconfident there. [Read the comparison](docs/NANO_V41.md) · [Data sources and licences](data/nano-v4/SOURCES.md)
+**Nano v5** trains on pairs where one fact changes. On the original negation test, Joint answered all four questions correctly in 34.2% of cases, up from 13.5% for v4.1. Ordinary fine-tuning on the same examples reached 32.7% and performed better on unseen topics. [Read the controlled comparison](docs/NANO_V5.md).
 
 | Version | Research question | Resources |
 |---|---|---|
-| **Nano v4.1** | Do six epochs improve generalization? | [Report](docs/NANO_V41.md) · [Weights](checkpoints/nano-v41/) |
+| **Nano v5** | Can a model respond to negation without changing unrelated answers? | [Report](docs/NANO_V5.md) · [Weights](checkpoints/nano-v5/) |
+| Nano v4.1 | Do six epochs improve generalization? | [Report](docs/NANO_V41.md) · [Weights](checkpoints/nano-v41/) |
 | Nano v4 | What changes with 50,000 mixed examples at the same update budget? | [Report](docs/NANO_V4.md) · [Weights](checkpoints/nano-v4/) |
 | Nano v3 | Does tuning the last two Ettin blocks help with unfamiliar wording? | [Report](docs/NANO_V3.md) · [Weights](checkpoints/nano-v3/) |
 | Nano v2 | When should the question interact with the text? | [Three architectures](docs/NANO_V2.md) · [Weights](checkpoints/nano-v2/) |
 | Nano v1 | Can a frozen encoder support a two-query reader? | [Pilot](docs/PILOT.md) · [Weights](checkpoints/nano-v1/) |
 
 **Reader** turns each option into two queries over shared text tokens. **Joint** encodes the text and each option together, repeating the text for every candidate. **Pooled** compares independently averaged vectors. All three use the same pretrained encoder.
+
+### Reproduce Nano v5
+
+[Build the v4 corpus](data/nano-v4/SOURCES.md), then run the [contrastive experiment](docs/NANO_V5.md#відтворення). Load a Joint checkpoint with `NanoV3("joint").restore("checkpoints/nano-v5/contrast/joint-17.safetensors")`. The control weights use the same path under `nll/`.
 
 ### Reproduce Nano v4.1
 
