@@ -1,0 +1,1278 @@
+{
+  "reader": {
+    "v4-selected": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 384,
+          "lost": 0,
+          "delta": 0.16,
+          "ci95": [
+            0.1433333333333333,
+            0.17708333333333331
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 76,
+          "lost": 0,
+          "delta": 0.12666666666666665,
+          "ci95": [
+            0.10333333333333332,
+            0.15
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 281,
+          "lost": 0,
+          "delta": 0.46833333333333327,
+          "ci95": [
+            0.42,
+            0.5166666666666667
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 450,
+          "lost": 334,
+          "delta": 0.04833333333333334,
+          "ci95": [
+            0.02666666666666667,
+            0.06958333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 117,
+          "lost": 81,
+          "delta": 0.05999999999999999,
+          "ci95": [
+            0.016666666666666666,
+            0.10166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 145,
+          "lost": 41,
+          "delta": 0.1733333333333333,
+          "ci95": [
+            0.13333333333333336,
+            0.215
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 687,
+          "lost": 712,
+          "delta": -0.008680555555555552,
+          "ci95": [
+            -0.03854166666666667,
+            0.02013888888888889
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 151,
+          "lost": 196,
+          "delta": -0.0625,
+          "ci95": [
+            -0.12083333333333333,
+            -0.00555555555555556
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 55,
+          "lost": 15,
+          "delta": 0.05555555555555555,
+          "ci95": [
+            0.03333333333333333,
+            0.07777777777777777
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 236,
+          "lost": 196,
+          "delta": 0.04444444444444444,
+          "ci95": [
+            -0.004444444444444446,
+            0.09444444444444444
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 374,
+          "lost": 127,
+          "delta": 0.10291666666666666,
+          "ci95": [
+            0.08291666666666667,
+            0.12375
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 158,
+          "lost": 59,
+          "delta": 0.066,
+          "ci95": [
+            0.044,
+            0.08866666666666666
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 216,
+          "lost": 68,
+          "delta": 0.16444444444444445,
+          "ci95": [
+            0.12333333333333334,
+            0.20555555555555555
+          ]
+        }
+      }
+    },
+    "v4-final": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 384,
+          "lost": 0,
+          "delta": 0.16,
+          "ci95": [
+            0.1433333333333333,
+            0.17708333333333331
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 76,
+          "lost": 0,
+          "delta": 0.12666666666666665,
+          "ci95": [
+            0.10333333333333332,
+            0.15
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 281,
+          "lost": 0,
+          "delta": 0.46833333333333327,
+          "ci95": [
+            0.42,
+            0.5166666666666667
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 450,
+          "lost": 334,
+          "delta": 0.04833333333333334,
+          "ci95": [
+            0.02666666666666667,
+            0.06958333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 117,
+          "lost": 81,
+          "delta": 0.05999999999999999,
+          "ci95": [
+            0.016666666666666666,
+            0.10166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 145,
+          "lost": 41,
+          "delta": 0.1733333333333333,
+          "ci95": [
+            0.13333333333333336,
+            0.215
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 687,
+          "lost": 712,
+          "delta": -0.008680555555555552,
+          "ci95": [
+            -0.03854166666666667,
+            0.02013888888888889
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 151,
+          "lost": 196,
+          "delta": -0.0625,
+          "ci95": [
+            -0.12083333333333333,
+            -0.00555555555555556
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 55,
+          "lost": 15,
+          "delta": 0.05555555555555555,
+          "ci95": [
+            0.03333333333333333,
+            0.07777777777777777
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 236,
+          "lost": 196,
+          "delta": 0.04444444444444444,
+          "ci95": [
+            -0.004444444444444446,
+            0.09444444444444444
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 374,
+          "lost": 127,
+          "delta": 0.10291666666666666,
+          "ci95": [
+            0.08291666666666667,
+            0.12375
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 158,
+          "lost": 59,
+          "delta": 0.066,
+          "ci95": [
+            0.044,
+            0.08866666666666666
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 216,
+          "lost": 68,
+          "delta": 0.16444444444444445,
+          "ci95": [
+            0.12333333333333334,
+            0.20555555555555555
+          ]
+        }
+      }
+    },
+    "replay-selected": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 645,
+          "lost": 0,
+          "delta": 0.26875,
+          "ci95": [
+            0.2504166666666667,
+            0.28708333333333336
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 116,
+          "lost": 0,
+          "delta": 0.19333333333333333,
+          "ci95": [
+            0.16329166666666667,
+            0.22333333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 442,
+          "lost": 0,
+          "delta": 0.7366666666666666,
+          "ci95": [
+            0.71,
+            0.7633333333333333
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 591,
+          "lost": 282,
+          "delta": 0.12875,
+          "ci95": [
+            0.10083333333333334,
+            0.15708333333333332
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 142,
+          "lost": 40,
+          "delta": 0.17,
+          "ci95": [
+            0.12,
+            0.21833333333333335
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 176,
+          "lost": 24,
+          "delta": 0.2533333333333333,
+          "ci95": [
+            0.20666666666666667,
+            0.29833333333333334
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 587,
+          "lost": 527,
+          "delta": 0.020833333333333325,
+          "ci95": [
+            -0.004166666666666666,
+            0.04583333333333333
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 124,
+          "lost": 134,
+          "delta": -0.013888888888888897,
+          "ci95": [
+            -0.0625,
+            0.03611111111111111
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 55,
+          "lost": 14,
+          "delta": 0.05694444444444444,
+          "ci95": [
+            0.034722222222222224,
+            0.07916666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 230,
+          "lost": 193,
+          "delta": 0.041111111111111105,
+          "ci95": [
+            -0.013333333333333327,
+            0.09444444444444444
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 501,
+          "lost": 93,
+          "delta": 0.17,
+          "ci95": [
+            0.14875,
+            0.1904270833333332
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 282,
+          "lost": 40,
+          "delta": 0.1613333333333333,
+          "ci95": [
+            0.136,
+            0.18733333333333332
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 219,
+          "lost": 53,
+          "delta": 0.18444444444444444,
+          "ci95": [
+            0.14777777777777776,
+            0.22222222222222218
+          ]
+        }
+      }
+    },
+    "replay-final": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 645,
+          "lost": 0,
+          "delta": 0.26875,
+          "ci95": [
+            0.2504166666666667,
+            0.28708333333333336
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 116,
+          "lost": 0,
+          "delta": 0.19333333333333333,
+          "ci95": [
+            0.16329166666666667,
+            0.22333333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 442,
+          "lost": 0,
+          "delta": 0.7366666666666666,
+          "ci95": [
+            0.71,
+            0.7633333333333333
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 591,
+          "lost": 282,
+          "delta": 0.12875,
+          "ci95": [
+            0.10083333333333334,
+            0.15708333333333332
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 142,
+          "lost": 40,
+          "delta": 0.17,
+          "ci95": [
+            0.12,
+            0.21833333333333335
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 176,
+          "lost": 24,
+          "delta": 0.2533333333333333,
+          "ci95": [
+            0.20666666666666667,
+            0.29833333333333334
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 587,
+          "lost": 527,
+          "delta": 0.020833333333333325,
+          "ci95": [
+            -0.004166666666666666,
+            0.04583333333333333
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 124,
+          "lost": 134,
+          "delta": -0.013888888888888897,
+          "ci95": [
+            -0.0625,
+            0.03611111111111111
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 55,
+          "lost": 14,
+          "delta": 0.05694444444444444,
+          "ci95": [
+            0.034722222222222224,
+            0.07916666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 230,
+          "lost": 193,
+          "delta": 0.041111111111111105,
+          "ci95": [
+            -0.013333333333333327,
+            0.09444444444444444
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 501,
+          "lost": 93,
+          "delta": 0.17,
+          "ci95": [
+            0.14875,
+            0.1904270833333332
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 282,
+          "lost": 40,
+          "delta": 0.1613333333333333,
+          "ci95": [
+            0.136,
+            0.18733333333333332
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 219,
+          "lost": 53,
+          "delta": 0.18444444444444444,
+          "ci95": [
+            0.14777777777777776,
+            0.22222222222222218
+          ]
+        }
+      }
+    }
+  },
+  "joint": {
+    "v4-selected": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 394,
+          "lost": 17,
+          "delta": 0.15708333333333332,
+          "ci95": [
+            0.13708333333333333,
+            0.17791666666666664
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 41,
+          "lost": 0,
+          "delta": 0.06833333333333334,
+          "ci95": [
+            0.04833333333333333,
+            0.08999999999999998
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 305,
+          "lost": 4,
+          "delta": 0.5016666666666666,
+          "ci95": [
+            0.4516249999999999,
+            0.5533333333333332
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 321,
+          "lost": 233,
+          "delta": 0.03666666666666667,
+          "ci95": [
+            0.014166666666666668,
+            0.05916666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 101,
+          "lost": 57,
+          "delta": 0.07333333333333333,
+          "ci95": [
+            0.02333333333333333,
+            0.12166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 62,
+          "lost": 55,
+          "delta": 0.011666666666666669,
+          "ci95": [
+            -0.026666666666666665,
+            0.05
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 864,
+          "lost": 830,
+          "delta": 0.011805555555555564,
+          "ci95": [
+            -0.03298611111111111,
+            0.05590277777777778
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 197,
+          "lost": 235,
+          "delta": -0.052777777777777785,
+          "ci95": [
+            -0.14166666666666666,
+            0.03472222222222222
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 94,
+          "lost": 50,
+          "delta": 0.06111111111111111,
+          "ci95": [
+            0.03055555555555555,
+            0.09166666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 42,
+          "lost": 82,
+          "delta": -0.04444444444444444,
+          "ci95": [
+            -0.07888888888888888,
+            -0.011111111111111112
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 150,
+          "lost": 95,
+          "delta": 0.022916666666666665,
+          "ci95": [
+            0.0037499999999999994,
+            0.04333333333333333
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 46,
+          "lost": 14,
+          "delta": 0.021333333333333333,
+          "ci95": [
+            0.007333333333333334,
+            0.03533333333333333
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 104,
+          "lost": 81,
+          "delta": 0.02555555555555556,
+          "ci95": [
+            -0.02333333333333333,
+            0.07333333333333333
+          ]
+        }
+      }
+    },
+    "v4-final": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 394,
+          "lost": 17,
+          "delta": 0.15708333333333332,
+          "ci95": [
+            0.13708333333333333,
+            0.17791666666666664
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 41,
+          "lost": 0,
+          "delta": 0.06833333333333334,
+          "ci95": [
+            0.04833333333333333,
+            0.08999999999999998
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 305,
+          "lost": 4,
+          "delta": 0.5016666666666666,
+          "ci95": [
+            0.4516249999999999,
+            0.5533333333333332
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 321,
+          "lost": 233,
+          "delta": 0.03666666666666667,
+          "ci95": [
+            0.014166666666666668,
+            0.05916666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 101,
+          "lost": 57,
+          "delta": 0.07333333333333333,
+          "ci95": [
+            0.02333333333333333,
+            0.12166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 62,
+          "lost": 55,
+          "delta": 0.011666666666666669,
+          "ci95": [
+            -0.026666666666666665,
+            0.05
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 864,
+          "lost": 830,
+          "delta": 0.011805555555555564,
+          "ci95": [
+            -0.03298611111111111,
+            0.05590277777777778
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 197,
+          "lost": 235,
+          "delta": -0.052777777777777785,
+          "ci95": [
+            -0.14166666666666666,
+            0.03472222222222222
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 94,
+          "lost": 50,
+          "delta": 0.06111111111111111,
+          "ci95": [
+            0.03055555555555555,
+            0.09166666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 42,
+          "lost": 82,
+          "delta": -0.04444444444444444,
+          "ci95": [
+            -0.07888888888888888,
+            -0.011111111111111112
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 150,
+          "lost": 95,
+          "delta": 0.022916666666666665,
+          "ci95": [
+            0.0037499999999999994,
+            0.04333333333333333
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 46,
+          "lost": 14,
+          "delta": 0.021333333333333333,
+          "ci95": [
+            0.007333333333333334,
+            0.03533333333333333
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 104,
+          "lost": 81,
+          "delta": 0.02555555555555556,
+          "ci95": [
+            -0.02333333333333333,
+            0.07333333333333333
+          ]
+        }
+      }
+    },
+    "replay-selected": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 394,
+          "lost": 17,
+          "delta": 0.15708333333333332,
+          "ci95": [
+            0.13708333333333333,
+            0.17791666666666664
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 41,
+          "lost": 0,
+          "delta": 0.06833333333333334,
+          "ci95": [
+            0.04833333333333333,
+            0.08999999999999998
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 305,
+          "lost": 4,
+          "delta": 0.5016666666666666,
+          "ci95": [
+            0.4516249999999999,
+            0.5533333333333332
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 321,
+          "lost": 233,
+          "delta": 0.03666666666666667,
+          "ci95": [
+            0.014166666666666668,
+            0.05916666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 101,
+          "lost": 57,
+          "delta": 0.07333333333333333,
+          "ci95": [
+            0.02333333333333333,
+            0.12166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 62,
+          "lost": 55,
+          "delta": 0.011666666666666669,
+          "ci95": [
+            -0.026666666666666665,
+            0.05
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 864,
+          "lost": 830,
+          "delta": 0.011805555555555564,
+          "ci95": [
+            -0.03298611111111111,
+            0.05590277777777778
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 197,
+          "lost": 235,
+          "delta": -0.052777777777777785,
+          "ci95": [
+            -0.14166666666666666,
+            0.03472222222222222
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 94,
+          "lost": 50,
+          "delta": 0.06111111111111111,
+          "ci95": [
+            0.03055555555555555,
+            0.09166666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 42,
+          "lost": 82,
+          "delta": -0.04444444444444444,
+          "ci95": [
+            -0.07888888888888888,
+            -0.011111111111111112
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 150,
+          "lost": 95,
+          "delta": 0.022916666666666665,
+          "ci95": [
+            0.0037499999999999994,
+            0.04333333333333333
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 46,
+          "lost": 14,
+          "delta": 0.021333333333333333,
+          "ci95": [
+            0.007333333333333334,
+            0.03533333333333333
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 104,
+          "lost": 81,
+          "delta": 0.02555555555555556,
+          "ci95": [
+            -0.02333333333333333,
+            0.07333333333333333
+          ]
+        }
+      }
+    },
+    "replay-final": {
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 394,
+          "lost": 17,
+          "delta": 0.15708333333333332,
+          "ci95": [
+            0.13708333333333333,
+            0.17791666666666664
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 41,
+          "lost": 0,
+          "delta": 0.06833333333333334,
+          "ci95": [
+            0.04833333333333333,
+            0.08999999999999998
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 305,
+          "lost": 4,
+          "delta": 0.5016666666666666,
+          "ci95": [
+            0.4516249999999999,
+            0.5533333333333332
+          ]
+        }
+      },
+      "reword": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 321,
+          "lost": 233,
+          "delta": 0.03666666666666667,
+          "ci95": [
+            0.014166666666666668,
+            0.05916666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 101,
+          "lost": 57,
+          "delta": 0.07333333333333333,
+          "ci95": [
+            0.02333333333333333,
+            0.12166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 62,
+          "lost": 55,
+          "delta": 0.011666666666666669,
+          "ci95": [
+            -0.026666666666666665,
+            0.05
+          ]
+        }
+      },
+      "transfer": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 864,
+          "lost": 830,
+          "delta": 0.011805555555555564,
+          "ci95": [
+            -0.03298611111111111,
+            0.05590277777777778
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 197,
+          "lost": 235,
+          "delta": -0.052777777777777785,
+          "ci95": [
+            -0.14166666666666666,
+            0.03472222222222222
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 94,
+          "lost": 50,
+          "delta": 0.06111111111111111,
+          "ci95": [
+            0.03055555555555555,
+            0.09166666666666666
+          ]
+        }
+      },
+      "legacy": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 42,
+          "lost": 82,
+          "delta": -0.04444444444444444,
+          "ci95": [
+            -0.07888888888888888,
+            -0.011111111111111112
+          ]
+        }
+      },
+      "real": {
+        "accuracy": {
+          "sources": 800,
+          "observations": 2400,
+          "corrected": 150,
+          "lost": 95,
+          "delta": 0.022916666666666665,
+          "ci95": [
+            0.0037499999999999994,
+            0.04333333333333333
+          ]
+        }
+      },
+      "banking": {
+        "accuracy": {
+          "sources": 500,
+          "observations": 1500,
+          "corrected": 46,
+          "lost": 14,
+          "delta": 0.021333333333333333,
+          "ci95": [
+            0.007333333333333334,
+            0.03533333333333333
+          ]
+        }
+      },
+      "reviews": {
+        "accuracy": {
+          "sources": 300,
+          "observations": 900,
+          "corrected": 104,
+          "lost": 81,
+          "delta": 0.02555555555555556,
+          "ci95": [
+            -0.02333333333333333,
+            0.07333333333333333
+          ]
+        }
+      }
+    }
+  }
+}

@@ -53,12 +53,18 @@ def main():
     torch.set_num_threads(4)
     seen = {norm(r["state"]) for r in read("train")}
     assert not any(norm(t) in seen for _,texts,_,_ in pairs() for t in texts)
+    results = evaluate_negation(args.base, {"v3":Path("checkpoints/nano-v3"), "v4":args.out})
+    print(results)
+    (args.out/"negation.json").write_text(json.dumps(results,indent=2)+"\n")
+
+
+def evaluate_negation(base, versions):
     results = {}
     for kind in ("reader","joint"):
-        model = NanoV3(kind, args.base)
+        model = NanoV3(kind, base)
         results[kind] = {}
         for seed in SEEDS:
-            for version, folder in (("v3",Path("checkpoints/nano-v3")), ("v4",args.out)):
+            for version, folder in versions.items():
                 model.restore(folder/f"{kind}-{seed}.safetensors")
                 rows = []
                 for task,texts,questions,stable in pairs():
@@ -69,8 +75,7 @@ def main():
                                      joint=a==[True,stable] and b==[False,stable]))
                 results[kind].setdefault(version,{})[seed] = {
                     k:mean(r[k] for r in rows) for k in rows[0] if k!="task"}
-    print(results)
-    (args.out/"negation.json").write_text(json.dumps(results,indent=2)+"\n")
+    return results
 
 
 if __name__ == "__main__":

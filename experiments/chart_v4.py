@@ -18,7 +18,7 @@ def measurements(kind, version):
     ] + [mean(run["joint"] for run in neg)]
 
 
-def chart():
+def chart(measure=measurements, versions=("v3","v4"), captions=("v3 / 9,960","v4 / 50,000")):
     parts = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516">
 <title>Reader and Joint, Nano v3 versus Nano v4</title>
 <rect width="960" height="516" rx="18" fill="#060518"/>
@@ -34,12 +34,14 @@ def chart():
         parts.append(f'<path stroke="#302a48" d="M34 {y-34}H926"/>')
         parts.append(f'<text x="34" y="{y+10}" font-size="19">{label}</text>')
     for x,kind in [(249,"reader"),(606,"joint")]:
-        for offset,version,color in [(0,"v3","#ac93ff"),(23,"v4","#ccff21")]:
-            for i, value in enumerate(measurements(kind,version)):
+        for offset,version,color in [(0,versions[0],"#ac93ff"),(23,versions[1],"#ccff21")]:
+            for i, value in enumerate(measure(kind,version)):
                 y = 145+i*76+offset
                 parts.append(f'<rect x="{x}" y="{y-11}" width="{value*242:.2f}" height="9" rx="4" fill="{color}"/>')
                 parts.append(f'<text x="{x+315}" y="{y-1}" font-size="16" text-anchor="end" fill="{color}">{value:.1%}</text>')
-    return '\n'.join(parts+["</g></svg>\n"])
+    svg = '\n'.join(parts+["</g></svg>\n"])
+    return svg.replace('v3 / 9,960', captions[0]).replace('v4 / 50,000', captions[1]).replace(
+        'Nano v3 versus Nano v4', f'Nano {versions[0]} versus Nano {versions[1]}')
 
 
 if __name__=="__main__":

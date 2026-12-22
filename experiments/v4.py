@@ -33,7 +33,7 @@ def schedule(n):
     yield Random(401).sample(indices, 9808)
 
 
-def train(kind, args, results):
+def train(kind, args, results, *, extended=False):
     models, opts = {}, {}
     for seed in SEEDS:
         model = NanoV3(kind, args.base)
@@ -54,7 +54,11 @@ def train(kind, args, results):
     results[kind] = {}
     start = monotonic()
     steps = 0
-    for stage, indices in enumerate(schedule(len(rows))):
+    if extended:
+        from brizolite.schedule_v41 import stages
+        reference = json.loads(Path("checkpoints/nano-v4/validation.json").read_text())[kind]
+        history = {}
+    for stage, indices in enumerate(stages() if extended else schedule(len(rows))):
         for offset in range(0, len(indices), 4096):
             bank = cache.prepare([rows[i] for i in indices[offset:offset+4096]])
             for seed in SEEDS:
@@ -69,12 +73,24 @@ def train(kind, args, results):
             first, second = score(model, dev), score(model, criteria)
             loss = (first["nll"]+second["nll"])/2
             print(kind, seed, steps, loss, first["accuracy"], second["accuracy"])
+            if extended:
+                history.setdefault(steps, {})[seed] = dict(dev=first, criteria=second, loss=loss)
+                if steps == 936:
+                    save_file(model.tuning_state(), args.out/"replay"/f"{kind}-{seed}.safetensors")
+                    previous = reference[str(seed)]
+                    delta = max(abs(current["nll"] - previous[key]["nll"])
+                                for key, current in (("dev", first), ("criteria", second)))
+                    print("v4 replay NLL delta", seed, delta)
+                if steps == 4692:
+                    save_file(model.tuning_state(), args.out/"final"/f"{kind}-{seed}.safetensors")
             if loss < best[seed]:
                 best[seed] = loss
                 save_file(model.tuning_state(), args.out/f"{kind}-{seed}.safetensors")
                 results[kind][seed] = dict(steps=steps, dev=first, criteria=second)
+        if extended:
+            (args.out/f"{kind}-history.json").write_text(json.dumps(history, indent=2)+"\n")
         (args.out/"validation.json").write_text(json.dumps(results, indent=2)+"\n")
-    assert steps == 936
+    assert steps == (4692 if extended else 936)
 
 
 @torch.no_grad()
