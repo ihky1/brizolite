@@ -18,12 +18,13 @@ from experiments.v3 import epoch
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", default=BASE)
+    parser.add_argument("--kind", choices=("reader","joint"))
     parser.add_argument("--out", type=Path, default=Path("runs/v3"))
     args = parser.parse_args()
     torch.set_num_threads(4)
     state = "The package arrived yesterday but my card was charged twice. Please refund me today."
     report = {}
-    for kind in ("reader", "joint"):
+    for kind in ((args.kind,) if args.kind else ("reader", "joint")):
         model = NanoV3(kind, args.base).eval()
         original = {k:v.clone() for k,v in model.encoder.named_parameters()}
         probes = model.prepare(load("dev")[::50])

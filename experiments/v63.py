@@ -46,7 +46,11 @@ def tests():
 @torch.no_grad()
 def evaluate(model, rows, split):
     bank = model.prepare(rows)
-    pred = epoch(model,bank)
+    return summarize_predictions(bank,epoch(model,bank),split)
+
+
+def summarize_predictions(bank,pred,split):
+    rows = [r for r,_ in bank]
     if split in ("seen","domains","alternate"):
         choices = [winner(pred[r["id"]]["logic"])=="true" for r in rows]
         return dict(**summarize(rows,choices),choices=choices)

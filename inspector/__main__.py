@@ -20,7 +20,8 @@ FILES = {"/": HERE/"index.html", "/app.js": HERE/"app.js",
          "/style.css": HERE/"style.css", "/logo.svg": ROOT/"brand/ray/logo.svg",
          "/mark.svg": ROOT/"brand/ray/mark.svg"}
 MODELS = {}
-FOLDERS = {"6.3 Nano": "6.3/nano", "6.3 17M": "6.3/17m", "6.3 68M": "6.3/68m",
+FOLDERS = {"6.4": "6.4/binding", "6.4 NLL": "6.4/nll",
+           "6.3 Nano": "6.3/nano", "6.3 17M": "6.3/17m", "6.3 68M": "6.3/68m",
            "6.2": "6.2/tables", "6.2 Mixed": "6.2/mixed", "6.2 Balanced": "6.2/balanced",
            "6.1": "61/logic", "6.1 Control": "61/control",
            "6": "6/composition", "6 Atomic": "6/atomic",

@@ -177,6 +177,10 @@ at inference would be v7. [Decision rules and examples](docs/VERSIONING.md)
 
 ## Experiments
 
+**Nano v6.4** improved accuracy on held-out objects from 54.97% to 58.88%.
+A matched control reached 59.04%. New task types fell from 56.04% to 54.65%
+and negation quartets from 26.32% to 21.81%. [See the paired tests](docs/NANO_V64.md).
+
 **Nano v6.2** brought Joint back to 97.50% on held-out light pairs.
 Full tables rose from 43.12% to 59.53% on familiar topics and from
 10.05% to 10.89% on unfamiliar ones. [See the controls and per-rule results](docs/NANO_V62.md).
@@ -191,6 +195,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.4** | Can Joint track the right object when other facts change? | [Report](docs/NANO_V64.md) · [Weights](checkpoints/nano-v6.4/) · [Inspector](http://127.0.0.1:8765/#v64) |
 | **Nano v6.3** | Does a larger Joint encoder generalize better? | [Report](docs/NANO_V63.md) · [Weights](checkpoints/nano-v6.3/) · [Inspector](http://127.0.0.1:8765/#v63) |
 | **Nano v6.2** | Do balanced truth tables and mixed replay improve transfer? | [Report](docs/NANO_V62.md) · [Weights](checkpoints/nano-v6.2/) · [Inspector](http://127.0.0.1:8765/#v62) |
 | **Nano v6.1** | Do new operators transfer across domains? | [Report](docs/NANO_V61.md) · [Weights](checkpoints/nano-v61/) · [Inspector](http://127.0.0.1:8765/#v61) |

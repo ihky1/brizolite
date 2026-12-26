@@ -28,7 +28,9 @@ const examples=[
   ['The payment is approved. The refund is declined. The transfer is approved. The deposit is declined.',
    'Is this true? exactly one of the two (payment, refund) is approved.','Yes|No','noul'],
   ['The payment is approved. The refund is declined. The transfer is approved. The deposit is declined.',
-   'Is this true? if the payment is approved, then the refund is approved.','Yes|No','noul']
+   'Is this true? if the payment is approved, then the refund is approved.','Yes|No','noul'],
+  ['The bridge is open. The path is closed. The tunnel is closed. The road is open.',
+   'Is this true? the tunnel is open.','Yes|No','noul']
 ]
 const inputs=['state','question','options','type']
 function preset(){
@@ -188,9 +190,12 @@ async function init(){
     const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
     const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
-    const version = location.hash==='#v63' ? (i?'v6.3 68M':'v6.3 17M') : location.hash==='#v62' ? (i?'v6.2':'v6.1') : location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
-    const v6 = version+' · Joint · 17'
-    choices(select.id,models,models.indexOf(['#v6','#v61','#v62','#v63'].includes(location.hash) && models.includes(v6) ? v6 : initial))
+    const versions = {
+      '#v6':['v5.1','v6'], '#v61':['v6','v6.1'], '#v62':['v6.1','v6.2'],
+      '#v63':['v6.3 17M','v6.3 68M'], '#v64':['v6.3 Nano','v6.4']
+    }[location.hash]
+    const joint = versions && versions[i]+' · Joint · 17'
+    choices(select.id,models,models.indexOf(models.includes(joint) ? joint : initial))
     select.onchange=run
   })
   $('head').onchange=$('mode').onchange=attention
@@ -201,6 +206,7 @@ async function init(){
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
   if(['#v61','#v62','#v63'].includes(location.hash))$('example').selectedIndex=6
+  if(location.hash==='#v64')$('example').selectedIndex=8
   preset()
   run()
 }
