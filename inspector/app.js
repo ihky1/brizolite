@@ -170,7 +170,12 @@ async function init(){
     line.append(node('small',i?'B':'A'),select)
     card.append(line,output)
     $('results').append(card)
-    choices(select.id,models,models.indexOf('v5 · '+kind+' · 17'))
+    const remote = models.includes('v5.1 Kaggle GPU · Joint · 17') ? 'Kaggle GPU' : 'Kaggle CPU'
+    const pilot = 'v5.1 '+(i?remote:'Mac')+' · Joint · 17'
+    const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
+    const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
+    const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
+    choices(select.id,models,models.indexOf(initial))
     select.onchange=run
   })
   choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n))

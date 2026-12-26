@@ -1,0 +1,110 @@
+[
+  {
+    "dev": {
+      "accuracy": 0.924,
+      "nll": 0.1211805980769622,
+      "brier": 0.08332389777633704,
+      "ece": 0.034147638976573934,
+      "tasks": {
+        "route": 1,
+        "sentiment": 1,
+        "threshold": 0.78,
+        "status": 1,
+        "relevance": 1,
+        "intent": 1,
+        "count": 0.48,
+        "time": 1,
+        "priority": 1,
+        "attribute": 0.98
+      }
+    },
+    "criteria": {
+      "accuracy": 0.99,
+      "nll": 0.05043712901067709,
+      "brier": 0.02281296973778186,
+      "ece": 0.02902389891445635,
+      "tasks": {
+        "refund": 1,
+        "schedule": 1,
+        "permission": 0.95,
+        "availability": 1,
+        "delivery": 1
+      },
+      "instruction": {
+        "change": 0.97,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 100,
+        "n_stable": 100
+      },
+      "definition": {
+        "change": 0.95,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 100,
+        "n_stable": 100
+      },
+      "all": {
+        "change": 0.96,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 200,
+        "n_stable": 200
+      }
+    }
+  },
+  {
+    "dev": {
+      "accuracy": 0.9319999999999999,
+      "nll": 0.11491995143856916,
+      "brier": 0.07916776098678646,
+      "ece": 0.02704060423374178,
+      "tasks": {
+        "route": 1,
+        "sentiment": 1,
+        "threshold": 0.84,
+        "status": 1,
+        "relevance": 1,
+        "intent": 1,
+        "count": 0.48,
+        "time": 1,
+        "priority": 1,
+        "attribute": 1
+      }
+    },
+    "criteria": {
+      "accuracy": 0.98875,
+      "nll": 0.03489801822400028,
+      "brier": 0.01830199291958929,
+      "ece": 0.014332632198929777,
+      "tasks": {
+        "refund": 1,
+        "schedule": 1,
+        "permission": 0.94375,
+        "availability": 1,
+        "delivery": 1
+      },
+      "instruction": {
+        "change": 0.95,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 100,
+        "n_stable": 100
+      },
+      "definition": {
+        "change": 0.96,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 100,
+        "n_stable": 100
+      },
+      "all": {
+        "change": 0.955,
+        "stable": 1,
+        "false_flip": 0,
+        "n_change": 200,
+        "n_stable": 200
+      }
+    }
+  }
+]

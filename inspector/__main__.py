@@ -1,4 +1,4 @@
-"""Local, single-threaded Nano inference and inspection."""
+"""Local, threaded Nano inference and inspection."""
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock
@@ -20,11 +20,21 @@ FILES = {"/": HERE/"index.html", "/app.js": HERE/"app.js",
          "/style.css": HERE/"style.css", "/logo.svg": ROOT/"brand/ray/logo.svg",
          "/mark.svg": ROOT/"brand/ray/mark.svg"}
 MODELS = {}
-for version in ("5", "5 NLL", "4.1", "4", "3", "2", "1"):
-    folder = {"5": "5/contrast", "5 NLL": "5/nll"}.get(version, version.replace(".", ""))
-    for path in sorted((ROOT/"checkpoints"/f"nano-v{folder}").glob("*.safetensors")):
-        kind, _, seed = path.stem.partition("-")
-        MODELS[f"v{version} · {kind.title()}" + (f" · {seed}" if seed else "")] = (version, kind, path)
+FOLDERS = {"5.1 CPU": "51/cpu", "5.1 MPS": "51/mps", "5.1 Modal": "51/modal",
+           "5.1 Kaggle CPU": "51/kaggle-cpu", "5.1 Kaggle GPU": "51/kaggle-gpu", "5.1 Mac": "51/mac",
+           "5.1": "51/both", "5.1 Change": "51/change", "5.1 Stable": "51/stable",
+           "5.1 NLL": "51/nll", "5": "5/contrast", "5 NLL": "5/nll"}
+
+
+def discover():
+    for version in (*FOLDERS, "4.1", "4", "3", "2", "1"):
+        folder = FOLDERS.get(version, version.replace(".", ""))
+        for path in sorted((ROOT/"checkpoints"/f"nano-v{folder}").glob("*.safetensors")):
+            kind, _, seed = path.stem.partition("-")
+            MODELS[f"v{version} · {kind.title()}" + (f" · {seed}" if seed else "")] = (version, kind, path)
+
+
+discover()
 
 
 @lru_cache(maxsize=3)
@@ -111,7 +121,10 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/models":
-            return self.send(list(MODELS))
+            with prediction_lock:
+                discover()
+                keys = list(MODELS)
+            return self.send(keys)
         if self.path not in FILES:
             return self.send_error(404)
         path = FILES[self.path]

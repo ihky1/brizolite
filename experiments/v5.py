@@ -26,12 +26,12 @@ BASELINE = Path("checkpoints/nano-v41")
 OUT = Path("runs/v5")
 
 
-def corpus():
+def corpus(generator=quartets):
     if sha256((ROOT/"train.jsonl").read_bytes()).hexdigest() != "af06939f62d52b28de70e066362198a3a57692aa21aca62fe84d1d8be26b57f6":
         raise ValueError("Rebuild the v4 corpus")
     original = read("train")
     replay = Random(50).sample(original, 6400)
-    added = [row for group in quartets() for row in group]
+    added = [row for group in generator() for row in group]
     reserved = load("dev") + load("test") + read("real")
     for split in ("control","reword","transfer","dev"):
         reserved.extend(paired(split))
@@ -63,7 +63,7 @@ def batches(bank, seed, step):
         yield batch + [bank[i] for i in other[k*32:(k+1)*32]]
 
 
-def fit(model, bank, seed, use_contrast):
+def fit(model, bank, seed, use_contrast, weights=(.25, .1)):
     opt = torch.optim.AdamW([
         dict(params=model.reader.parameters(), lr=1e-4),
         dict(params=[v for v in model.encoder.parameters() if v.requires_grad], lr=1e-5)
@@ -82,7 +82,7 @@ def fit(model, bank, seed, use_contrast):
             loss = torch.stack(losses).mean()
             if use_contrast:
                 changed, stable = contrast(logits[:32])
-                loss = loss + .25*changed + .1*stable
+                loss = loss + weights[0]*changed + weights[1]*stable
             opt.zero_grad()
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1., error_if_nonfinite=True)

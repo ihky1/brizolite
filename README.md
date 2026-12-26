@@ -83,6 +83,7 @@ Each answer is a distribution over caller-defined IDs. For an open choice, `__nu
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v5.1** | Which negation penalties help transfer? | [Report](docs/NANO_V51.md) · [Weights](checkpoints/nano-v51/) · [Kaggle pilot](docs/nano-v51-kaggle.ipynb) |
 | **Nano v5** | Can a model respond to negation without changing unrelated answers? | [Report](docs/NANO_V5.md) · [Weights](checkpoints/nano-v5/) |
 | Nano v4.1 | Do six epochs improve generalization? | [Report](docs/NANO_V41.md) · [Weights](checkpoints/nano-v41/) |
 | Nano v4 | What changes with 50,000 mixed examples at the same update budget? | [Report](docs/NANO_V4.md) · [Weights](checkpoints/nano-v4/) |

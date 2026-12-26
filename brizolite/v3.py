@@ -42,10 +42,13 @@ class NanoV3(Variant):
             batch = self.tokenizer(block, padding=True, return_tensors="pt")
             if batch.input_ids.shape[1] > 128:
                 raise ValueError("pilot limit exceeded")
+            masks = batch.attention_mask
+            batch = batch.to(next(self.encoder.parameters()).device)
             hidden = self.encoder(input_ids=batch.input_ids, attention_mask=batch.attention_mask,
                                   output_hidden_states=True).hidden_states[-3]
-            for t, h, m in zip(block, hidden, batch.attention_mask):
-                bank[t] = h[m.bool()]
+            for t, h, mask in zip(block, hidden, masks):
+                bank[t] = h[mask.bool()] if h.device.type == "cpu" else h.index_select(
+                    0, mask.nonzero().flatten().to(h.device))
         return [(r, [bank[t] for t in g]) for r, g in zip(rows, groups)]
 
     def forward(self, groups):
@@ -53,8 +56,8 @@ class NanoV3(Variant):
         unique = list(dict.fromkeys(t for g in groups for t in g))
         index = {x:i for i,x in enumerate(unique)}
         x = pad_sequence(unique, batch_first=True)
-        pos = torch.arange(x.size(1))[None]
-        valid = pos < torch.tensor([len(t) for t in unique])[:, None]
+        pos = torch.arange(x.size(1), device=x.device)[None]
+        valid = pos < torch.tensor([len(t) for t in unique], device=x.device)[:, None]
         full, local = self.encoder._update_attention_mask(valid.long(), output_attentions=False)
         for layer in self.encoder.layers[-2:]:
             x = layer(x, attention_mask=full, sliding_window_mask=local, position_ids=pos)[0]
@@ -68,5 +71,5 @@ class NanoV3(Variant):
         else:
             pooled = torch.cat([x[:, 0], pooled], -1)
         width = max(map(len, groups))
-        ids = torch.tensor([[index[t] for t in g] + [0]*(width-len(g)) for g in groups])
+        ids = torch.tensor([[index[t] for t in g] + [0]*(width-len(g)) for g in groups], device=x.device)
         return self.reader(memory, mask, pooled[ids])
