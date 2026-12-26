@@ -24,7 +24,11 @@ const examples=[
   ['The red light is on. The orange light is off. The blue light is off. The pink light is on.',
    'Are both the red light and the blue light on?','Yes|No','noul'],
   ['The red light is on. The orange light is off. The blue light is off. The pink light is on.',
-   'Is at least one of the two lights (red, blue) on?','Yes|No','noul']
+   'Is at least one of the two lights (red, blue) on?','Yes|No','noul'],
+  ['The payment is approved. The refund is declined. The transfer is approved. The deposit is declined.',
+   'Is this true? exactly one of the two (payment, refund) is approved.','Yes|No','noul'],
+  ['The payment is approved. The refund is declined. The transfer is approved. The deposit is declined.',
+   'Is this true? if the payment is approved, then the refund is approved.','Yes|No','noul']
 ]
 const inputs=['state','question','options','type']
 function preset(){
@@ -179,8 +183,9 @@ async function init(){
     const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
     const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
-    const v6 = (i?'v6':'v5.1')+' · Joint · 17'
-    choices(select.id,models,models.indexOf(location.hash==='#v6' && models.includes(v6) ? v6 : initial))
+    const version = location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
+    const v6 = version+' · Joint · 17'
+    choices(select.id,models,models.indexOf(['#v6','#v61'].includes(location.hash) && models.includes(v6) ? v6 : initial))
     select.onchange=run
   })
   choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n))
@@ -191,6 +196,7 @@ async function init(){
   document.querySelector('form').onsubmit=e=>{e.preventDefault();run()}
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
+  if(location.hash==='#v61')$('example').selectedIndex=6
   preset()
   run()
 }

@@ -1,0 +1,144 @@
+{
+  "typeform/distilbert-base-uncased-mnli": {
+    "revision": "cfa538a0fddbbd978fefe8966c1aeff7ad409c90",
+    "parameters": 66955779,
+    "labels": {
+      "entailment": 0,
+      "neutral": 1,
+      "contradiction": 2
+    },
+    "transfer": {
+      "tables": 0.0375,
+      "complete_tables": {
+        "A": 0.0375,
+        "B": 0.0625,
+        "NOT": 0,
+        "AND": 0.0125,
+        "OR": 0.15,
+        "AND NOT": 0,
+        "XOR": 0.0375,
+        "IF": 0
+      },
+      "accuracy": 0.5984375,
+      "complete": 0.075,
+      "ops": {
+        "A": 0.58125,
+        "B": 0.578125,
+        "NOT": 0.51875,
+        "AND": 0.396875,
+        "OR": 0.771875,
+        "AND NOT": 0.75,
+        "XOR": 0.534375,
+        "IF": 0.65625
+      },
+      "domains": {
+        "banking": 0.6234375,
+        "booking": 0.6078125,
+        "calendar": 0.5984375,
+        "shipping": 0.5640625
+      }
+    },
+    "alternate": {
+      "tables": 0.0734375,
+      "complete_tables": {
+        "A": 0.0375,
+        "B": 0.0625,
+        "NOT": 0.025,
+        "AND": 0,
+        "OR": 0.4125,
+        "AND NOT": 0,
+        "XOR": 0.0375,
+        "IF": 0.0125
+      },
+      "accuracy": 0.60078125,
+      "complete": 0.071875,
+      "ops": {
+        "A": 0.58125,
+        "B": 0.578125,
+        "NOT": 0.553125,
+        "AND": 0.403125,
+        "OR": 0.8375,
+        "AND NOT": 0.75,
+        "XOR": 0.55625,
+        "IF": 0.546875
+      },
+      "domains": {
+        "banking": 0.653125,
+        "booking": 0.640625,
+        "calendar": 0.5578125,
+        "shipping": 0.5515625
+      }
+    }
+  },
+  "cross-encoder/nli-MiniLM2-L6-H768": {
+    "revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+    "parameters": 82120707,
+    "labels": {
+      "contradiction": 0,
+      "entailment": 1,
+      "neutral": 2
+    },
+    "transfer": {
+      "tables": 0.053125,
+      "complete_tables": {
+        "A": 0.1875,
+        "B": 0.1625,
+        "NOT": 0.025,
+        "AND": 0,
+        "OR": 0.025,
+        "AND NOT": 0.025,
+        "XOR": 0,
+        "IF": 0
+      },
+      "accuracy": 0.6125,
+      "complete": 0,
+      "ops": {
+        "A": 0.659375,
+        "B": 0.65,
+        "NOT": 0.55625,
+        "AND": 0.428125,
+        "OR": 0.75,
+        "AND NOT": 0.753125,
+        "XOR": 0.55,
+        "IF": 0.553125
+      },
+      "domains": {
+        "banking": 0.6671875,
+        "booking": 0.6375,
+        "calendar": 0.5875,
+        "shipping": 0.5578125
+      }
+    },
+    "alternate": {
+      "tables": 0.1078125,
+      "complete_tables": {
+        "A": 0.1875,
+        "B": 0.1625,
+        "NOT": 0,
+        "AND": 0.15,
+        "OR": 0.275,
+        "AND NOT": 0.025,
+        "XOR": 0.0625,
+        "IF": 0
+      },
+      "accuracy": 0.596875,
+      "complete": 0.0125,
+      "ops": {
+        "A": 0.659375,
+        "B": 0.65,
+        "NOT": 0.503125,
+        "AND": 0.584375,
+        "OR": 0.79375,
+        "AND NOT": 0.74375,
+        "XOR": 0.55,
+        "IF": 0.290625
+      },
+      "domains": {
+        "banking": 0.6390625,
+        "booking": 0.6640625,
+        "calendar": 0.5703125,
+        "shipping": 0.5140625
+      }
+    }
+  }
+}

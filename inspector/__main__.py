@@ -20,7 +20,8 @@ FILES = {"/": HERE/"index.html", "/app.js": HERE/"app.js",
          "/style.css": HERE/"style.css", "/logo.svg": ROOT/"brand/ray/logo.svg",
          "/mark.svg": ROOT/"brand/ray/mark.svg"}
 MODELS = {}
-FOLDERS = {"6": "6/composition", "6 Atomic": "6/atomic",
+FOLDERS = {"6.1": "61/logic", "6.1 Control": "61/control",
+           "6": "6/composition", "6 Atomic": "6/atomic",
            "5.1 CPU": "51/cpu", "5.1 MPS": "51/mps", "5.1 Modal": "51/modal",
            "5.1 Kaggle CPU": "51/kaggle-cpu", "5.1 Kaggle GPU": "51/kaggle-gpu", "5.1 Mac": "51/mac",
            "5.1": "51/both", "5.1 Change": "51/change", "5.1 Stable": "51/stable",

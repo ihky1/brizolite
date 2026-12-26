@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="#quickstart">Quickstart</a> ·
+  <a href="#how-nano-compares-with-other-system-1-approaches">Comparison</a> ·
   <a href="#experiments">Experiments</a> ·
   <a href="docs/CONCEPTS.uk.md">Українською</a> ·
   <a href="brand/brizolite-kit.zip">Brand kit</a>
@@ -75,7 +76,67 @@ The example above is a **failure case**. Reader v3 (seed 17) assigns both reques
 
 Each answer is a distribution over caller-defined IDs. For an open choice, `__null__` represents the possibility that no listed option fits. The model accepts English text and short inputs. **Research preview** — probabilities can be overconfident on unseen tasks.
 
+## How Nano compares with other System 1 approaches
+
+Here **System 1** means making a bounded decision without generating a chain of
+text. We use this as a functional comparison. The systems below have different
+training objectives and interfaces.
+
+| System | What it does | What to compare next |
+|---|---|---|
+| Nano Joint | Scores one text–question–candidate sequence per answer, batched together | Preserve accuracy when question wording changes |
+| Nano Reader | Shares text representations across questions, then reads them with attention | Match Joint on full truth tables before optimizing latency |
+| [Jev System One](https://github.com/jev-ai/system-one-jev) | Returns multiple typed judgments about application state in one request | Compare answer quality, calibration and latency on the same inputs |
+| [GLiClass](https://github.com/knowledgator/gliclass) | Scores candidate labels jointly for zero-shot text classification | Measure throughput as label count grows |
+| NLI cross-encoders | Test whether a premise entails a hypothesis | Compare truth judgments under vocabulary and wording shifts |
+
+### Measured on the same 320 held-out texts
+
+Each text has eight binary judgments. We also flip both target facts through
+all four combinations while keeping distractors fixed. A **full table** requires
+four correct answers to the same question. Rewording changes six of eight
+questions, so two atomic checks stay identical.
+
+| Model | Parameters | Accuracy | Full tables | Reworded accuracy | All 8 correct per text |
+|---|---:|---:|---:|---:|---:|
+| Majority per operator (ties → No) | — | 62.50% | 0% | 62.50% | 0% |
+| Nano v6 Joint | 17.0M | 55.08% | 7.55% | 54.64% | 0.10% |
+| Nano v6.1 control | 17.0M | 57.76% | 10.73% | 54.39% | 0% |
+| **Nano v6.1 Joint** | **17.0M** | **61.05%** | **10.05%** | **54.24%** | **2.50%** |
+| Nano v6.1 Reader | 17.0M | 53.54% | 3.85% | 51.93% | 0.62% |
+| [DistilBERT MNLI](https://huggingface.co/typeform/distilbert-base-uncased-mnli) | 67.0M | 59.84% | 3.75% | 60.08% | 7.50% |
+| [MiniLM2 NLI](https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768) | 82.1M | 61.25% | 5.31% | 59.69% | 0% |
+
+**What we learned.** Joint v6.1 got close to MiniLM2 on the original wording
+with about one fifth as many parameters. It lost 6.81 percentage points when
+we rephrased the rules. Even the best Nano configuration solved only about
+one in ten full tables. The next priorities are binding each state to the
+correct object, handling negation and keeping decisions stable across equivalent
+questions. Parameter count alone does not establish a speed advantage.
+
+Nano results average three seeds. Nano saw related synthetic examples during
+training. The two public NLI checkpoints were evaluated zero-shot. We supplied
+the state as premise and removed the question prefix from the claim. We chose
+the higher of entailment and contradiction, ignoring neutral, because our test
+requires a binary decision. The test assumes material implication. This choice
+and the prompt format may disadvantage NLI models. Jev and GLiClass are
+design references only. No scores are inferred for them.
+
+[Protocol and breakdown](docs/NANO_V61.md) · [NLI evaluation](experiments/nli61.py) · [Pinned revisions and scores](checkpoints/nano-v61/nli.json)
+
+## Versioning
+
+A **major** version changes the capability under investigation or how Nano
+processes a request. A **minor** version tests a variation within that research
+question. A **patch** corrects a reproducibility issue. Extending logical
+composition to more operators is v6.1. Learning a task from demonstrations
+at inference would be v7. [Decision rules and examples](docs/VERSIONING.md)
+
 ## Experiments
+
+**Nano v6.1** improved Joint accuracy on held-out vocabularies from 55.08% to
+61.05%. Accuracy on v6’s held-out light pairs fell from 96.25% to 80.12%.
+The original v6 remains the stronger checkpoint for that task. [Read the full report](docs/NANO_V61.md).
 
 ![Nano v5 compared with v4.1 and a matched NLL-only control](docs/nano-v5.svg)
 
@@ -83,6 +144,7 @@ Each answer is a distribution over caller-defined IDs. For an open choice, `__nu
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.1** | Do new operators transfer across domains? | [Report](docs/NANO_V61.md) · [Weights](checkpoints/nano-v61/) · [Inspector](http://127.0.0.1:8765/#v61) |
 | **Nano v6** | Can the same model combine known facts in unseen pairs? | [Report](docs/NANO_V6.md) · [Weights](checkpoints/nano-v6/) · [Inspector](http://127.0.0.1:8765/#v6) |
 | **Nano v5.1** | Which negation penalties help transfer? | [Report](docs/NANO_V51.md) · [Weights](checkpoints/nano-v51/) · [Kaggle pilot](docs/nano-v51-kaggle.ipynb) |
 | **Nano v5** | Can a model respond to negation without changing unrelated answers? | [Report](docs/NANO_V5.md) · [Weights](checkpoints/nano-v5/) |

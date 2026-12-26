@@ -1,0 +1,462 @@
+{
+  "reader": {
+    "seen": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 2401,
+          "lost": 1106,
+          "delta": 0.16861979166666669,
+          "ci95": [
+            0.156640625,
+            0.180859375
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1386,
+          "lost": 870,
+          "delta": 0.0671875,
+          "ci95": [
+            0.05807291666666666,
+            0.07604166666666666
+          ]
+        }
+      }
+    },
+    "alternate": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1176,
+          "lost": 1096,
+          "delta": 0.010416666666666666,
+          "ci95": [
+            0.0016927083333333336,
+            0.019140625
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 914,
+          "lost": 930,
+          "delta": -0.0020833333333333337,
+          "ci95": [
+            -0.010289713541666667,
+            0.006119791666666666
+          ]
+        }
+      }
+    },
+    "domains": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1059,
+          "lost": 850,
+          "delta": 0.027213541666666667,
+          "ci95": [
+            0.016927083333333332,
+            0.037890625
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 913,
+          "lost": 837,
+          "delta": 0.009895833333333335,
+          "ci95": [
+            0.000520833333333333,
+            0.019140625
+          ]
+        }
+      }
+    },
+    "reword": {
+      "v6": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 67,
+          "lost": 49,
+          "delta": 0.0075,
+          "ci95": [
+            -0.00125,
+            0.01625
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 21,
+          "lost": 9,
+          "delta": 0.019999999999999997,
+          "ci95": [
+            0.0033333333333333327,
+            0.03833333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 39,
+          "lost": 14,
+          "delta": 0.04166666666666666,
+          "ci95": [
+            0.018333333333333333,
+            0.065
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 97,
+          "lost": 67,
+          "delta": 0.0125,
+          "ci95": [
+            0.0025,
+            0.0225
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 38,
+          "lost": 9,
+          "delta": 0.04833333333333332,
+          "ci95": [
+            0.02666666666666667,
+            0.06999999999999999
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 30,
+          "lost": 10,
+          "delta": 0.03333333333333333,
+          "ci95": [
+            0.013333333333333332,
+            0.05333333333333333
+          ]
+        }
+      }
+    },
+    "transfer": {
+      "v6": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 141,
+          "lost": 173,
+          "delta": -0.011111111111111108,
+          "ci95": [
+            -0.022916666666666665,
+            0.0013888888888888883
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 39,
+          "lost": 34,
+          "delta": 0.006944444444444445,
+          "ci95": [
+            -0.016666666666666666,
+            0.030555555555555555
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 22,
+          "lost": 39,
+          "delta": -0.023611111111111107,
+          "ci95": [
+            -0.04583333333333333,
+            -0.0013888888888888885
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 156,
+          "lost": 136,
+          "delta": 0.006944444444444444,
+          "ci95": [
+            -0.0045138888888888885,
+            0.01909722222222222
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 39,
+          "lost": 32,
+          "delta": 0.00972222222222222,
+          "ci95": [
+            -0.013888888888888888,
+            0.03333333333333333
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 29,
+          "lost": 22,
+          "delta": 0.00972222222222222,
+          "ci95": [
+            -0.011111111111111108,
+            0.029166666666666667
+          ]
+        }
+      }
+    }
+  },
+  "joint": {
+    "seen": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 2491,
+          "lost": 586,
+          "delta": 0.248046875,
+          "ci95": [
+            0.23255208333333335,
+            0.262890625
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1495,
+          "lost": 578,
+          "delta": 0.11940104166666665,
+          "ci95": [
+            0.11002604166666666,
+            0.12864908854166662
+          ]
+        }
+      }
+    },
+    "alternate": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 914,
+          "lost": 944,
+          "delta": -0.00390625,
+          "ci95": [
+            -0.014973958333333332,
+            0.006901041666666666
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 896,
+          "lost": 907,
+          "delta": -0.0014322916666666672,
+          "ci95": [
+            -0.009635416666666667,
+            0.006640624999999999
+          ]
+        }
+      }
+    },
+    "domains": {
+      "v6": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1320,
+          "lost": 861,
+          "delta": 0.059765625,
+          "ci95": [
+            0.050390625,
+            0.06927083333333334
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 80,
+          "observations": 7680,
+          "corrected": 1094,
+          "lost": 841,
+          "delta": 0.032942708333333334,
+          "ci95": [
+            0.020830078125,
+            0.045182291666666666
+          ]
+        }
+      }
+    },
+    "reword": {
+      "v6": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 68,
+          "lost": 159,
+          "delta": -0.03791666666666667,
+          "ci95": [
+            -0.04958333333333333,
+            -0.02625
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 14,
+          "lost": 58,
+          "delta": -0.07333333333333333,
+          "ci95": [
+            -0.09833333333333333,
+            -0.04995833333333393
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 21,
+          "lost": 38,
+          "delta": -0.028333333333333332,
+          "ci95": [
+            -0.055,
+            -0.0033333333333333327
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 64,
+          "lost": 116,
+          "delta": -0.021666666666666664,
+          "ci95": [
+            -0.03208333333333333,
+            -0.010833333333333335
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 15,
+          "lost": 51,
+          "delta": -0.06,
+          "ci95": [
+            -0.08333333333333331,
+            -0.03833333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 26,
+          "lost": 20,
+          "delta": 0.009999999999999998,
+          "ci95": [
+            -0.013333333333333332,
+            0.03333333333333333
+          ]
+        }
+      }
+    },
+    "transfer": {
+      "v6": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 166,
+          "lost": 159,
+          "delta": 0.002430555555555556,
+          "ci95": [
+            -0.012499999999999995,
+            0.017361111111111112
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 44,
+          "lost": 31,
+          "delta": 0.018055555555555554,
+          "ci95": [
+            -0.006979166666666656,
+            0.043055555555555555
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 48,
+          "lost": 54,
+          "delta": -0.008333333333333333,
+          "ci95": [
+            -0.03888888888888888,
+            0.020833333333333336
+          ]
+        }
+      },
+      "control": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 288,
+          "lost": 178,
+          "delta": 0.03819444444444444,
+          "ci95": [
+            0.023611111111111107,
+            0.05312499999999999
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 85,
+          "lost": 36,
+          "delta": 0.06805555555555556,
+          "ci95": [
+            0.03888888888888888,
+            0.09861111111111111
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 69,
+          "lost": 45,
+          "delta": 0.03333333333333333,
+          "ci95": [
+            0.0027777777777777775,
+            0.06388888888888888
+          ]
+        }
+      }
+    }
+  }
+}
