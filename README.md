@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="#cli">CLI</a> ·
   <a href="#quickstart">Quickstart</a> ·
   <a href="#how-nano-compares-with-other-system-1-approaches">Comparison</a> ·
   <a href="#experiments">Experiments</a> ·
@@ -23,6 +24,34 @@
 
 The hard part is changing the answer when the **criterion** changes. Our benchmark scores both questions in a pair together, so a model cannot pass by recognizing the topic alone.
 
+## CLI
+
+Install with [uv](https://docs.astral.sh/uv/) without cloning the repository.
+
+```sh
+uv tool install --python 3.12 https://raw.githubusercontent.com/ihky1/brizolite/main/releases/brizolite-6.4.0-py3-none-any.whl
+brizolite
+```
+
+Type English text, a question and optional answers separated by `|`.
+Press Enter for Yes/No. A blank text ends the session. For repeated queries,
+the interactive session keeps the model loaded.
+
+```sh
+brizolite "The gate is locked. The door is unlocked." "Is the gate locked?"
+brizolite "The lamp is on." "What is the lamp status?" On Off
+brizolite --json --model 6.3 "The soup is hot." "Is the soup cold?"
+```
+
+The default is Nano v6.4 Joint 17M, seed 17. On first use, the CLI downloads
+the pinned Ettin base from Hugging Face and the tuned parameters from GitHub,
+checks SHA-256 and caches them under `~/.cache/brizolite`. Set `BRIZOLITE_HOME`
+to change this directory. Input stays on your machine. Use `brizolite --download`
+to prepare the cache and `brizolite --offline` to require local inference assets.
+The model scores 2–8 answers. Use `--type score` for ordinal options. Each
+text + question + candidate must fit within 128 tokens. Scores can be confidently
+wrong. [Review the v6.4 tests and limitations](docs/NANO_V64.md).
+
 ## Nano Inspector
 
 From the repository root, after installing the dependencies below, run
@@ -32,7 +61,7 @@ The app uses local `.ettin` weights if present, otherwise the pinned Hugging Fac
 
 Compare two checkpoints on the same closed set of 2–8 answers. The last
 number in each selector is the training seed. v5 NLL is the matched control.
-Switch A/B to inspect the actual token IDs, 256-dimensional vectors, attention
+Switch A/B to inspect the actual token IDs, 256- or 512-dimensional vectors, attention
 rows, logits and probabilities. For Reader, Cross A/B are its two learned
 queries per candidate. Attention alone cannot establish why a decision changed.
 Click a word to rerun both predictions without it.
