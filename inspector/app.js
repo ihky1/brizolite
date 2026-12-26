@@ -32,7 +32,8 @@ const examples=[
   ['The bridge is open. The path is closed. The tunnel is closed. The road is open.',
    'Is this true? the tunnel is open.','Yes|No','noul'],
   ["I asked about the bus and was told it's late. The train is on time.",
-   'Have I understood correctly that the train is late?','Yes|No','noul']
+   'Have I understood correctly that the train is late?','Yes|No','noul'],
+  ['Scores: Nora 3, Ezra 6, Zane 8, Luis 4','Do Nora and Luis together outscore Zane?','Yes|No','noul']
 ]
 const inputs=['state','question','options','type']
 function preset(){
@@ -195,7 +196,7 @@ async function init(){
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
     const versions = {
       '#v6':['v5.1','v6'], '#v61':['v6','v6.1'], '#v62':['v6.1','v6.2'],
-      '#v63':['v6.3 17M','v6.3 68M'], '#v64':['v6.3 Nano','v6.4'], '#v65':['v6.4','v6.5']
+      '#v63':['v6.3 17M','v6.3 68M'], '#v64':['v6.3 Nano','v6.4'], '#v65':['v6.4','v6.5'], '#v66':['v6.5','v6.6']
     }[location.hash]
     const joint = versions && versions[i]+' · Joint · 17'
     choices(select.id,models,models.indexOf(models.includes(joint) ? joint : initial))
@@ -209,6 +210,7 @@ async function init(){
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
   if(['#v61','#v62','#v63'].includes(location.hash))$('example').selectedIndex=6
+  if(location.hash==='#v66')$('example').selectedIndex=10
   if(location.hash==='#v65')$('example').selectedIndex=9
   if(location.hash==='#v64')$('example').selectedIndex=8
   preset()

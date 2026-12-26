@@ -88,7 +88,7 @@ def benchmark(model,paths=None,extra=()):
             for seed in SEEDS:
                 model.restore(folder/f"joint-{seed}.safetensors")
                 margins = []
-                if extra and split in ("cal","natural","objects","domains","alternate"):
+                if extra and split in ("cal","natural","novel","familiar","logic_cal","objects","domains","alternate"):
                     def collect(module,inputs,out):
                         margins.extend((out[:,0]-out[:,1]).tolist())
                     hook = model.reader.register_forward_hook(collect)
@@ -98,7 +98,7 @@ def benchmark(model,paths=None,extra=()):
                         hook.remove()
                     assert len(margins)==len(rows)
                     results[arm][seed].setdefault("margins",{})[split] = margins
-                    if split in ("cal","natural"):
+                    if split in ("cal","natural","novel","familiar","logic_cal"):
                         continue
                 else:
                     pred = epoch(model,bank)

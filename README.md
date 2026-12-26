@@ -111,13 +111,39 @@ Here **System 1** means making a bounded decision without generating a chain of
 text. We use this as a functional comparison. The systems below have different
 training objectives and interfaces.
 
-| System | What it does | What to compare next |
+### Reference systems
+
+[Benchmark and README convention](docs/BENCHMARKS.md) · [Versioning](docs/VERSIONING.md)
+
+We select references by task fit and access. A server may run several
+models. A listing below does not imply a measured comparison or a popularity rank.
+
+| Reference | Role | Measurement status |
 |---|---|---|
-| Nano Joint | Scores one text–question–candidate sequence per answer, batched together | Preserve accuracy when question wording changes |
-| Nano Reader | Shares text representations across questions, then reads them with attention | Match Joint on full truth tables before optimizing latency |
-| [Jev System One](https://github.com/jev-ai/system-one-jev) | Returns multiple typed judgments about application state in one request | Compare answer quality, calibration and latency on the same inputs |
-| [GLiClass](https://github.com/knowledgator/gliclass) | Scores candidate labels jointly for zero-shot text classification | Measure throughput as label count grows |
-| NLI cross-encoders | Test whether a premise entails a hypothesis | Compare truth judgments under vocabulary and wording shifts |
+| Nano Joint and Reader | Local typed decisions, both with Ettin 17M | Measured below |
+| [TypeSafe Jev](https://api.typesafe.ai/docs) | Hosted System One API for typed questions | Vendor latency only |
+| [OpenJev](https://github.com/razorback16/openjev) | Open decision server. Pin the server and backend separately | Unmeasured |
+| [Liquid d1-2B](https://huggingface.co/LiquidAI/d1-2B) and [JevK5](https://huggingface.co/alibiserikbay/JevK5) | Smaller downloadable decision models for the first external transfer runs | Unmeasured |
+| [Cloudflare Clef-Flash](https://huggingface.co/Cloudflare/clef-flash) and [Perplexity pplx-decider-v1.3](https://huggingface.co/perplexity-ai/pplx-decider-v1.3) | Larger decision models for multi-question scoring | Unmeasured |
+| [GLiClass](https://github.com/knowledgator/gliclass) and [GLiNER2](https://github.com/fastino-ai/GLiNER2) | Adjacent zero-shot classification and schema extraction | Unmeasured |
+| DistilBERT MNLI and MiniLM2 NLI | Local entailment baselines for binary judgments | Measured below |
+
+### Universal transfer · v6.6
+
+Four held-out operations, 640 scenarios, two questions per scenario.
+Balanced Yes/No labels give a 50% chance baseline. The paired change in
+accuracy was **+0.36 pp** (95% interval −1.59 to +2.37). The evidence
+supports better transfer of familiar rules to new names. Generalization
+to new rules remains near chance. **v6.5 remains the CLI default.**
+
+| Joint 17M | New rules | Both phrasings correct | Flip rate ↓ | ECE ↓ | Familiar rules, new names |
+|---|---:|---:|---:|---:|---:|
+| v6.5 | 50.16% | 32.76% | 34.79% | 23.52% | 51.02% |
+| v6.6 Tasks | 50.08% | 29.84% | 40.47% | 14.35% | 61.64% |
+| v6.6 KD | 50.70% | 30.26% | 40.89% | 13.38% | 61.04% |
+| v6.6 Full | 50.52% | 31.98% | 37.08% | 12.51% | 60.08% |
+
+[Protocol, retention and per-rule results](docs/NANO_V66.md) · [Native inference experiment](docs/NATIVE.md)
 
 ### Measured on the same 320 held-out texts
 
@@ -136,15 +162,14 @@ questions, so two atomic checks stay identical.
 | Nano v6.2 Mixed Joint | 17.0M | 61.60% | 11.04% | 54.67% | 3.85% |
 | **Nano v6.2 Joint** | **17.0M** | **61.11%** | **10.89%** | **54.45%** | **2.71%** |
 | Nano v6.2 Reader | 17.0M | 53.84% | 3.59% | 52.08% | 0.42% |
+| Nano v6.5 Joint | 17.0M | 66.54% | 16.46% | 58.11% | 6.04% |
+| Nano v6.6 Joint | 17.0M | 65.26% | 15.05% | 56.93% | 4.79% |
 | [DistilBERT MNLI](https://huggingface.co/typeform/distilbert-base-uncased-mnli) | 67.0M | 59.84% | 3.75% | 60.08% | 7.50% |
 | [MiniLM2 NLI](https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768) | 82.1M | 61.25% | 5.31% | 59.69% | 0% |
 
-**What we learned.** Joint v6.2 solved 10.89% of full tables, up from
-10.05% in v6.1. The simpler Mixed control solved 11.04%. All three still
-fall below the per-operator majority baseline on individual answers.
-Rephrasing questions costs Joint v6.2 about 6.7 percentage points.
-MiniLM2 and DistilBERT handle these wording changes better, while Joint
-solves more complete tables on the original wording.
+Joint v6.5 still leads Nano on full tables in this comparison. Both NLI
+baselines handle the changed wording better than v6.6, while v6.6 solves
+more full tables on the original wording.
 
 Nano results average three seeds. Nano saw related synthetic examples during
 training. The two public NLI checkpoints were evaluated zero-shot. We supplied
@@ -230,6 +255,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.6** | Can a model apply unseen rules? | [Report](docs/NANO_V66.md) · [Weights](checkpoints/nano-v6.6/) · [Inspector](http://127.0.0.1:8765/#v66) |
 | **Nano v6.5** | How do paraphrasing and replay affect transfer and confidence? | [Report](docs/NANO_V65.md) · [Weights](checkpoints/nano-v6.5/) · [Inspector](http://127.0.0.1:8765/#v65) |
 | **Nano v6.4** | Can Joint track the right object when other facts change? | [Report](docs/NANO_V64.md) · [Weights](checkpoints/nano-v6.4/) · [Inspector](http://127.0.0.1:8765/#v64) |
 | **Nano v6.3** | Does a larger Joint encoder generalize better? | [Report](docs/NANO_V63.md) · [Weights](checkpoints/nano-v6.3/) · [Inspector](http://127.0.0.1:8765/#v63) |

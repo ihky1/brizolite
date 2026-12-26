@@ -23,6 +23,9 @@ MODELS = {
 }
 
 
+LOCAL66 = Path(__file__).resolve().parents[1]/"checkpoints/nano-v6.6/full/joint-17.safetensors"
+
+
 def verified(path,digest):
     if not path.is_file():
         return False
@@ -62,6 +65,8 @@ def assets(version,offline):
         base = home/REV
         for name,digest in ETTIN.items():
             fetch(f"https://huggingface.co/{BASE}/resolve/{REV}/{name}",base/name,digest,offline)
+    if version=="6.6" and LOCAL66.is_file():
+        return base,LOCAL66
     commit,arm,digest = MODELS[version]
     relative = f"checkpoints/nano-v{version}/{arm}/joint-17.safetensors"
     path = root/relative
@@ -96,7 +101,7 @@ def main():
     parser.add_argument("text",nargs="?")
     parser.add_argument("question",nargs="?")
     parser.add_argument("answers",nargs="*",help="Optional choices, default Yes No")
-    parser.add_argument("--model",choices=MODELS,default="6.5",help="Nano version (default 6.5)")
+    parser.add_argument("--model",choices=[*MODELS,"6.6"] if LOCAL66.is_file() else MODELS,default="6.5",help="Nano version (default 6.5)")
     parser.add_argument("--type",choices=("noul","choice","score"))
     parser.add_argument("--json",action="store_true",help="Machine-readable output for a single question")
     parser.add_argument("--offline",action="store_true",help="Require local weights")
