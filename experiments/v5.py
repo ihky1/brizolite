@@ -63,7 +63,7 @@ def batches(bank, seed, step):
         yield batch + [bank[i] for i in other[k*32:(k+1)*32]]
 
 
-def fit(model, bank, seed, use_contrast, weights=(.25, .1)):
+def fit(model, bank, seed, use_contrast, weights=(.25, .1), *, batch_fn=batches, objective=None, arm=None):
     opt = torch.optim.AdamW([
         dict(params=model.reader.parameters(), lr=1e-4),
         dict(params=[v for v in model.encoder.parameters() if v.requires_grad], lr=1e-5)
@@ -71,7 +71,7 @@ def fit(model, bank, seed, use_contrast, weights=(.25, .1)):
     history = []
     for step in (1,2):
         model.train()
-        for batch in batches(bank["train"], seed, step):
+        for batch in batch_fn(bank["train"], seed, step):
             rows, groups = zip(*batch)
             logits = model(groups)
             losses = []
@@ -79,7 +79,8 @@ def fit(model, bank, seed, use_contrast, weights=(.25, .1)):
                 (key,q), = row["questions"].items()
                 p = distribution(scores[:len(q["criteria"])], q)
                 losses.append(-p[labels(q).index(row["gold"][key])])
-            loss = torch.stack(losses).mean()
+            losses = torch.stack(losses)
+            loss = losses.mean() if objective is None else objective(losses,logits,rows,arm)
             if use_contrast:
                 changed, stable = contrast(logits[:32])
                 loss = loss + weights[0]*changed + weights[1]*stable

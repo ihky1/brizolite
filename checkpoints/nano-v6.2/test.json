@@ -1,0 +1,6046 @@
+{
+  "reader": {
+    "v61": {
+      "17": {
+        "seen": {
+          "tables": 0.0453125,
+          "complete_tables": {
+            "A": 0.0125,
+            "B": 0.05,
+            "NOT": 0.025,
+            "AND": 0.0375,
+            "OR": 0.2375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.661328125,
+          "complete": 0.01875,
+          "ops": {
+            "A": 0.615625,
+            "B": 0.61875,
+            "NOT": 0.553125,
+            "AND": 0.75625,
+            "OR": 0.775,
+            "AND NOT": 0.75,
+            "XOR": 0.521875,
+            "IF": 0.7
+          },
+          "domains": {
+            "access": 0.628125,
+            "devices": 0.6828125,
+            "lights": 0.653125,
+            "stock": 0.68125
+          }
+        },
+        "alternate": {
+          "tables": 0.04375,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.025,
+            "NOT": 0.0125,
+            "AND": 0.0875,
+            "OR": 0.1,
+            "AND NOT": 0.05,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.503125,
+          "complete": 0,
+          "ops": {
+            "A": 0.54375,
+            "B": 0.53125,
+            "NOT": 0.465625,
+            "AND": 0.596875,
+            "OR": 0.56875,
+            "AND NOT": 0.390625,
+            "XOR": 0.490625,
+            "IF": 0.4375
+          },
+          "domains": {
+            "banking": 0.484375,
+            "booking": 0.5609375,
+            "calendar": 0.4984375,
+            "shipping": 0.46875
+          }
+        },
+        "domains": {
+          "tables": 0.040625,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.025,
+            "NOT": 0.05,
+            "AND": 0.075,
+            "OR": 0.075,
+            "AND NOT": 0.0375,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.473828125,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.54375,
+            "B": 0.53125,
+            "NOT": 0.515625,
+            "AND": 0.515625,
+            "OR": 0.459375,
+            "AND NOT": 0.39375,
+            "XOR": 0.48125,
+            "IF": 0.35
+          },
+          "domains": {
+            "banking": 0.4828125,
+            "booking": 0.50625,
+            "calendar": 0.4703125,
+            "shipping": 0.4359375
+          }
+        },
+        "pairs": {
+          "atomic": 0.5,
+          "compound": 0.6625,
+          "both": 0.41,
+          "complete": 0
+        },
+        "nested": {
+          "atomic": 0.5,
+          "compound": 0.51375,
+          "both": 0.27,
+          "complete": 0.0225
+        },
+        "rooms": {
+          "atomic": 0.50375,
+          "compound": 0.575,
+          "both": 0.3275,
+          "complete": 0
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 3.1719086111824785e-06,
+          "brier": 4.953795316651346e-09,
+          "ece": 3.170669078844668e-06,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.7875,
+          "nll": 2.5141389185308896,
+          "brier": 0.3944161481847506,
+          "ece": 0.19476835571229456,
+          "tasks": {
+            "refund": 0.875,
+            "schedule": 0.5625,
+            "permission": 1,
+            "availability": 0.5,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.47,
+            "stable": 0.91,
+            "false_flip": 0.09,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.54,
+            "stable": 0.86,
+            "false_flip": 0.13,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.505,
+            "stable": 0.885,
+            "false_flip": 0.11,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5020833333333333,
+          "nll": 1.4630849213906958,
+          "brier": 0.7987804002225729,
+          "ece": 0.37133103553205726,
+          "tasks": {
+            "spatial": 0.490625,
+            "membership": 0.509375,
+            "matching": 0.50625
+          },
+          "instruction": {
+            "change": 0.09166666666666666,
+            "stable": 0.4583333333333333,
+            "false_flip": 0.1,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.016666666666666666,
+            "stable": 0.4666666666666667,
+            "false_flip": 0.06666666666666667,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.05416666666666667,
+            "stable": 0.4625,
+            "false_flip": 0.08333333333333333,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.51,
+          "nll": 1.4197482628915479,
+          "brier": 0.7310403479063369,
+          "ece": 0.29532740890979764,
+          "tasks": {
+            "chronology": 0.49,
+            "coreference": 0.53,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8796666666666666,
+          "nll": 0.46532260209889875,
+          "brier": 0.18872858420088356,
+          "ece": 0.07902545857429506,
+          "tasks": {
+            "banking": 0.946,
+            "reviews": 0.8133333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6244791666666667,
+          "nll": 0.8368462475065547,
+          "brier": 0.5417605575203455,
+          "ece": 0.2424448333059748,
+          "tasks": {
+            "studio": 0.70625,
+            "kitchen": 0.6671875,
+            "museum": 0.5
+          },
+          "edits": {
+            "changed_correct": 0.25625,
+            "stable_correct": 0.475,
+            "joint": 0.0125,
+            "collateral": 0.2916666666666667
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.04375,
+          "complete_tables": {
+            "A": 0.0375,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.15,
+            "OR": 0.125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.6609375,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.6375,
+            "B": 0.64375,
+            "NOT": 0.475,
+            "AND": 0.7875,
+            "OR": 0.765625,
+            "AND NOT": 0.75,
+            "XOR": 0.525,
+            "IF": 0.703125
+          },
+          "domains": {
+            "access": 0.6125,
+            "devices": 0.6671875,
+            "lights": 0.6546875,
+            "stock": 0.709375
+          }
+        },
+        "alternate": {
+          "tables": 0.034375,
+          "complete_tables": {
+            "A": 0.0375,
+            "B": 0.0625,
+            "NOT": 0.025,
+            "AND": 0,
+            "OR": 0.1125,
+            "AND NOT": 0.0125,
+            "XOR": 0.025,
+            "IF": 0
+          },
+          "accuracy": 0.534375,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.559375,
+            "B": 0.565625,
+            "NOT": 0.48125,
+            "AND": 0.428125,
+            "OR": 0.56875,
+            "AND NOT": 0.59375,
+            "XOR": 0.515625,
+            "IF": 0.5625
+          },
+          "domains": {
+            "banking": 0.46875,
+            "booking": 0.5515625,
+            "calendar": 0.5484375,
+            "shipping": 0.56875
+          }
+        },
+        "domains": {
+          "tables": 0.040625,
+          "complete_tables": {
+            "A": 0.0375,
+            "B": 0.0625,
+            "NOT": 0,
+            "AND": 0.0875,
+            "OR": 0.0625,
+            "AND NOT": 0.0625,
+            "XOR": 0.0125,
+            "IF": 0
+          },
+          "accuracy": 0.591796875,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.559375,
+            "B": 0.565625,
+            "NOT": 0.496875,
+            "AND": 0.5,
+            "OR": 0.746875,
+            "AND NOT": 0.6375,
+            "XOR": 0.53125,
+            "IF": 0.696875
+          },
+          "domains": {
+            "banking": 0.521875,
+            "booking": 0.615625,
+            "calendar": 0.58125,
+            "shipping": 0.6484375
+          }
+        },
+        "pairs": {
+          "atomic": 0.5,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0
+        },
+        "nested": {
+          "atomic": 0.5,
+          "compound": 0.635,
+          "both": 0.39,
+          "complete": 0.135
+        },
+        "rooms": {
+          "atomic": 0.52375,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.0925
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 0.0010486099285302608,
+          "brier": 4.547577793998936e-05,
+          "ece": 0.0010368577390909462,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.75125,
+          "nll": 1.3259913371643057,
+          "brier": 0.4461590003780639,
+          "ece": 0.22099078439176084,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 0.64375,
+            "permission": 0.875,
+            "availability": 0.5625,
+            "delivery": 0.68125
+          },
+          "instruction": {
+            "change": 0.4,
+            "stable": 0.84,
+            "false_flip": 0.15,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.4,
+            "stable": 0.82,
+            "false_flip": 0.18,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.4,
+            "stable": 0.83,
+            "false_flip": 0.165,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.49895833333333334,
+          "nll": 2.2610421075744265,
+          "brier": 0.8955030466199108,
+          "ece": 0.42883844804018734,
+          "tasks": {
+            "spatial": 0.5,
+            "membership": 0.50625,
+            "matching": 0.490625
+          },
+          "instruction": {
+            "change": 0.016666666666666666,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.016666666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.058333333333333334,
+            "stable": 0.45,
+            "false_flip": 0.041666666666666664,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.0375,
+            "stable": 0.4666666666666667,
+            "false_flip": 0.029166666666666667,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5133333333333334,
+          "nll": 1.2498010042894157,
+          "brier": 0.7158722976314179,
+          "ece": 0.3099205587307612,
+          "tasks": {
+            "chronology": 0.44,
+            "coreference": 0.55,
+            "consistency": 0.55
+          }
+        },
+        "real": {
+          "accuracy": 0.8926666666666667,
+          "nll": 0.26826347061722067,
+          "brier": 0.16247689853783603,
+          "ece": 0.04678142523765564,
+          "tasks": {
+            "banking": 0.942,
+            "reviews": 0.8433333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6630208333333333,
+          "nll": 0.6661542456396078,
+          "brier": 0.45366740844863107,
+          "ece": 0.13386968225240706,
+          "tasks": {
+            "studio": 0.625,
+            "kitchen": 0.6171875,
+            "museum": 0.746875
+          },
+          "edits": {
+            "changed_correct": 0.36666666666666664,
+            "stable_correct": 0.46875,
+            "joint": 0.15625,
+            "collateral": 0.3875
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.0859375,
+          "complete_tables": {
+            "A": 0.075,
+            "B": 0.1125,
+            "NOT": 0.025,
+            "AND": 0.2625,
+            "OR": 0.2125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.676953125,
+          "complete": 0.046875,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.7,
+            "NOT": 0.46875,
+            "AND": 0.78125,
+            "OR": 0.784375,
+            "AND NOT": 0.740625,
+            "XOR": 0.534375,
+            "IF": 0.734375
+          },
+          "domains": {
+            "access": 0.665625,
+            "devices": 0.6765625,
+            "lights": 0.6640625,
+            "stock": 0.7015625
+          }
+        },
+        "alternate": {
+          "tables": 0.03125,
+          "complete_tables": {
+            "A": 0.025,
+            "B": 0.0125,
+            "NOT": 0.0125,
+            "AND": 0.15,
+            "OR": 0.0375,
+            "AND NOT": 0,
+            "XOR": 0.0125,
+            "IF": 0
+          },
+          "accuracy": 0.5203125,
+          "complete": 0,
+          "ops": {
+            "A": 0.584375,
+            "B": 0.559375,
+            "NOT": 0.415625,
+            "AND": 0.728125,
+            "OR": 0.415625,
+            "AND NOT": 0.5625,
+            "XOR": 0.459375,
+            "IF": 0.4375
+          },
+          "domains": {
+            "banking": 0.4890625,
+            "booking": 0.515625,
+            "calendar": 0.5078125,
+            "shipping": 0.56875
+          }
+        },
+        "domains": {
+          "tables": 0.034375,
+          "complete_tables": {
+            "A": 0.025,
+            "B": 0.0125,
+            "NOT": 0.0125,
+            "AND": 0.075,
+            "OR": 0.1375,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.540625,
+          "complete": 0.0125,
+          "ops": {
+            "A": 0.584375,
+            "B": 0.559375,
+            "NOT": 0.453125,
+            "AND": 0.653125,
+            "OR": 0.525,
+            "AND NOT": 0.575,
+            "XOR": 0.4625,
+            "IF": 0.5125
+          },
+          "domains": {
+            "banking": 0.453125,
+            "booking": 0.625,
+            "calendar": 0.503125,
+            "shipping": 0.58125
+          }
+        },
+        "pairs": {
+          "atomic": 0.5025,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.005
+        },
+        "nested": {
+          "atomic": 0.5025,
+          "compound": 0.49125,
+          "both": 0.235,
+          "complete": 0.0075
+        },
+        "rooms": {
+          "atomic": 0.5,
+          "compound": 0.505,
+          "both": 0.255,
+          "complete": 0.24
+        },
+        "control": {
+          "accuracy": 0.99875,
+          "nll": 0.002484785988922809,
+          "brier": 0.001077456814409283,
+          "ece": 0.002089477628469437,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.99375,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 0.99,
+            "false_flip": 0.01,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 0.995,
+            "false_flip": 0.005,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.79,
+          "nll": 1.9190395252790409,
+          "brier": 0.3870770962141276,
+          "ece": 0.19262542195618151,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.66875,
+            "permission": 0.8125,
+            "availability": 0.5,
+            "delivery": 0.96875
+          },
+          "instruction": {
+            "change": 0.59,
+            "stable": 0.86,
+            "false_flip": 0.14,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.55,
+            "stable": 0.84,
+            "false_flip": 0.11,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.57,
+            "stable": 0.85,
+            "false_flip": 0.125,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.4958333333333333,
+          "nll": 1.4068089045650092,
+          "brier": 0.75756324713052,
+          "ece": 0.32217764829595885,
+          "tasks": {
+            "spatial": 0.475,
+            "membership": 0.5125,
+            "matching": 0.5
+          },
+          "instruction": {
+            "change": 0.14166666666666666,
+            "stable": 0.4166666666666667,
+            "false_flip": 0.175,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.075,
+            "stable": 0.36666666666666664,
+            "false_flip": 0.15833333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.10833333333333334,
+            "stable": 0.39166666666666666,
+            "false_flip": 0.16666666666666666,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6033333333333333,
+          "nll": 0.7428667106034894,
+          "brier": 0.5075483959263217,
+          "ece": 0.18635453184445702,
+          "tasks": {
+            "chronology": 0.47,
+            "coreference": 0.84,
+            "consistency": 0.5
+          }
+        },
+        "real": {
+          "accuracy": 0.8826666666666667,
+          "nll": 0.42584281094835835,
+          "brier": 0.18305841594606165,
+          "ece": 0.07544111319382989,
+          "tasks": {
+            "banking": 0.952,
+            "reviews": 0.8133333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.5499999999999999,
+          "nll": 1.8624630666633992,
+          "brier": 0.7172133669455019,
+          "ece": 0.3119199142791331,
+          "tasks": {
+            "studio": 0.5046875,
+            "kitchen": 0.5671875,
+            "museum": 0.578125
+          },
+          "edits": {
+            "changed_correct": 0.13125,
+            "stable_correct": 0.46458333333333335,
+            "joint": 0.0125,
+            "collateral": 0.16666666666666666
+          }
+        }
+      }
+    },
+    "mixed": {
+      "17": {
+        "seen": {
+          "tables": 0.0765625,
+          "complete_tables": {
+            "A": 0.025,
+            "B": 0.1,
+            "NOT": 0.0375,
+            "AND": 0.3125,
+            "OR": 0.1375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.70234375,
+          "complete": 0.046875,
+          "ops": {
+            "A": 0.68125,
+            "B": 0.6875,
+            "NOT": 0.61875,
+            "AND": 0.80625,
+            "OR": 0.771875,
+            "AND NOT": 0.74375,
+            "XOR": 0.565625,
+            "IF": 0.74375
+          },
+          "domains": {
+            "access": 0.68125,
+            "devices": 0.7078125,
+            "lights": 0.7125,
+            "stock": 0.7078125
+          }
+        },
+        "alternate": {
+          "tables": 0.03125,
+          "complete_tables": {
+            "A": 0.075,
+            "B": 0.0125,
+            "NOT": 0.0125,
+            "AND": 0.075,
+            "OR": 0.05,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.025
+          },
+          "accuracy": 0.50234375,
+          "complete": 0,
+          "ops": {
+            "A": 0.565625,
+            "B": 0.54375,
+            "NOT": 0.45625,
+            "AND": 0.603125,
+            "OR": 0.521875,
+            "AND NOT": 0.38125,
+            "XOR": 0.490625,
+            "IF": 0.45625
+          },
+          "domains": {
+            "banking": 0.4734375,
+            "booking": 0.540625,
+            "calendar": 0.5078125,
+            "shipping": 0.4875
+          }
+        },
+        "domains": {
+          "tables": 0.0375,
+          "complete_tables": {
+            "A": 0.075,
+            "B": 0.0125,
+            "NOT": 0.0125,
+            "AND": 0.1,
+            "OR": 0.075,
+            "AND NOT": 0,
+            "XOR": 0.0125,
+            "IF": 0.0125
+          },
+          "accuracy": 0.498046875,
+          "complete": 0.00625,
+          "ops": {
+            "A": 0.565625,
+            "B": 0.54375,
+            "NOT": 0.521875,
+            "AND": 0.565625,
+            "OR": 0.48125,
+            "AND NOT": 0.4,
+            "XOR": 0.509375,
+            "IF": 0.396875
+          },
+          "domains": {
+            "banking": 0.4921875,
+            "booking": 0.5421875,
+            "calendar": 0.4671875,
+            "shipping": 0.490625
+          }
+        },
+        "pairs": {
+          "atomic": 0.49875,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.0375
+        },
+        "nested": {
+          "atomic": 0.49875,
+          "compound": 0.44875,
+          "both": 0.19,
+          "complete": 0.015
+        },
+        "rooms": {
+          "atomic": 0.525,
+          "compound": 0.74,
+          "both": 0.49,
+          "complete": 0.0725
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 1.902646115358114e-05,
+          "brier": 5.2046355785655946e-08,
+          "ece": 1.901343464849603e-05,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.76625,
+          "nll": 2.9784673009942653,
+          "brier": 0.43606901346675225,
+          "ece": 0.2166072830557823,
+          "tasks": {
+            "refund": 0.81875,
+            "schedule": 0.5625,
+            "permission": 1,
+            "availability": 0.4625,
+            "delivery": 0.9875
+          },
+          "instruction": {
+            "change": 0.48,
+            "stable": 0.78,
+            "false_flip": 0.22,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.5,
+            "stable": 0.85,
+            "false_flip": 0.14,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.49,
+            "stable": 0.815,
+            "false_flip": 0.18,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5,
+          "nll": 1.6674073664556506,
+          "brier": 0.8355487223656478,
+          "ece": 0.4028054334844152,
+          "tasks": {
+            "spatial": 0.490625,
+            "membership": 0.509375,
+            "matching": 0.5
+          },
+          "instruction": {
+            "change": 0.08333333333333333,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.14166666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.025,
+            "stable": 0.4583333333333333,
+            "false_flip": 0.075,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.05416666666666667,
+            "stable": 0.44583333333333336,
+            "false_flip": 0.10833333333333334,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.4966666666666667,
+          "nll": 1.8291069300599332,
+          "brier": 0.7638665287338157,
+          "ece": 0.33513285517692565,
+          "tasks": {
+            "chronology": 0.46,
+            "coreference": 0.53,
+            "consistency": 0.5
+          }
+        },
+        "real": {
+          "accuracy": 0.877,
+          "nll": 0.5993751299325157,
+          "brier": 0.20650218252436162,
+          "ece": 0.09130321300029756,
+          "tasks": {
+            "banking": 0.944,
+            "reviews": 0.81
+          }
+        },
+        "unseen": {
+          "accuracy": 0.690625,
+          "nll": 0.8186398618114209,
+          "brier": 0.45975996915816963,
+          "ece": 0.20217007712150614,
+          "tasks": {
+            "studio": 0.7484375,
+            "kitchen": 0.8046875,
+            "museum": 0.51875
+          },
+          "edits": {
+            "changed_correct": 0.4,
+            "stable_correct": 0.525,
+            "joint": 0.15208333333333332,
+            "collateral": 0.3125
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.05625,
+          "complete_tables": {
+            "A": 0.1375,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.2,
+            "OR": 0.075,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.67265625,
+          "complete": 0.0125,
+          "ops": {
+            "A": 0.6875,
+            "B": 0.653125,
+            "NOT": 0.496875,
+            "AND": 0.784375,
+            "OR": 0.75625,
+            "AND NOT": 0.75,
+            "XOR": 0.534375,
+            "IF": 0.71875
+          },
+          "domains": {
+            "access": 0.64375,
+            "devices": 0.6734375,
+            "lights": 0.6609375,
+            "stock": 0.7125
+          }
+        },
+        "alternate": {
+          "tables": 0.0328125,
+          "complete_tables": {
+            "A": 0.0375,
+            "B": 0.0625,
+            "NOT": 0.0125,
+            "AND": 0.0625,
+            "OR": 0.0375,
+            "AND NOT": 0.0125,
+            "XOR": 0.0125,
+            "IF": 0.025
+          },
+          "accuracy": 0.5375,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.58125,
+            "B": 0.603125,
+            "NOT": 0.4625,
+            "AND": 0.525,
+            "OR": 0.4875,
+            "AND NOT": 0.628125,
+            "XOR": 0.49375,
+            "IF": 0.51875
+          },
+          "domains": {
+            "banking": 0.4890625,
+            "booking": 0.575,
+            "calendar": 0.540625,
+            "shipping": 0.5453125
+          }
+        },
+        "domains": {
+          "tables": 0.0328125,
+          "complete_tables": {
+            "A": 0.0375,
+            "B": 0.0625,
+            "NOT": 0,
+            "AND": 0.05,
+            "OR": 0.0625,
+            "AND NOT": 0.05,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.613671875,
+          "complete": 0.0125,
+          "ops": {
+            "A": 0.58125,
+            "B": 0.603125,
+            "NOT": 0.515625,
+            "AND": 0.55,
+            "OR": 0.75,
+            "AND NOT": 0.665625,
+            "XOR": 0.525,
+            "IF": 0.71875
+          },
+          "domains": {
+            "banking": 0.5671875,
+            "booking": 0.646875,
+            "calendar": 0.6125,
+            "shipping": 0.628125
+          }
+        },
+        "pairs": {
+          "atomic": 0.49875,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0
+        },
+        "nested": {
+          "atomic": 0.49875,
+          "compound": 0.4975,
+          "both": 0.2475,
+          "complete": 0
+        },
+        "rooms": {
+          "atomic": 0.5,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0
+        },
+        "control": {
+          "accuracy": 0.99875,
+          "nll": 0.005384038339105776,
+          "brier": 0.001401353283960461,
+          "ece": 0.004829267114400844,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.995,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.73,
+          "nll": 1.7128170451060583,
+          "brier": 0.5031179304839511,
+          "ece": 0.25765207529067996,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.625,
+            "permission": 0.875,
+            "availability": 0.525,
+            "delivery": 0.625
+          },
+          "instruction": {
+            "change": 0.4,
+            "stable": 0.73,
+            "false_flip": 0.27,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.4,
+            "stable": 0.8,
+            "false_flip": 0.2,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.4,
+            "stable": 0.765,
+            "false_flip": 0.235,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.49583333333333335,
+          "nll": 2.152302855060066,
+          "brier": 0.883704990954301,
+          "ece": 0.42439357805997135,
+          "tasks": {
+            "spatial": 0.496875,
+            "membership": 0.503125,
+            "matching": 0.4875
+          },
+          "instruction": {
+            "change": 0.03333333333333333,
+            "stable": 0.4666666666666667,
+            "false_flip": 0.008333333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.06666666666666667,
+            "stable": 0.45,
+            "false_flip": 0.058333333333333334,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.05,
+            "stable": 0.4583333333333333,
+            "false_flip": 0.03333333333333333,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5266666666666666,
+          "nll": 1.2970937082444078,
+          "brier": 0.724847413100001,
+          "ece": 0.31046615461508437,
+          "tasks": {
+            "chronology": 0.42,
+            "coreference": 0.58,
+            "consistency": 0.58
+          }
+        },
+        "real": {
+          "accuracy": 0.9003333333333333,
+          "nll": 0.26228071848876466,
+          "brier": 0.15887502488889074,
+          "ece": 0.04160103309154514,
+          "tasks": {
+            "banking": 0.954,
+            "reviews": 0.8466666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.5203125,
+          "nll": 0.818134000640213,
+          "brier": 0.5658294875538181,
+          "ece": 0.24742300926397243,
+          "tasks": {
+            "studio": 0.36875,
+            "kitchen": 0.515625,
+            "museum": 0.6765625
+          },
+          "edits": {
+            "changed_correct": 0.14791666666666667,
+            "stable_correct": 0.34375,
+            "joint": 0.025,
+            "collateral": 0.3645833333333333
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.1171875,
+          "complete_tables": {
+            "A": 0.0875,
+            "B": 0.125,
+            "NOT": 0.05,
+            "AND": 0.3,
+            "OR": 0.3375,
+            "AND NOT": 0,
+            "XOR": 0.025,
+            "IF": 0.0125
+          },
+          "accuracy": 0.7046875,
+          "complete": 0.10625,
+          "ops": {
+            "A": 0.678125,
+            "B": 0.7,
+            "NOT": 0.628125,
+            "AND": 0.815625,
+            "OR": 0.80625,
+            "AND NOT": 0.75,
+            "XOR": 0.525,
+            "IF": 0.734375
+          },
+          "domains": {
+            "access": 0.7109375,
+            "devices": 0.6859375,
+            "lights": 0.678125,
+            "stock": 0.74375
+          }
+        },
+        "alternate": {
+          "tables": 0.015625,
+          "complete_tables": {
+            "A": 0.0125,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.05,
+            "OR": 0.0125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.50625,
+          "complete": 0,
+          "ops": {
+            "A": 0.546875,
+            "B": 0.55625,
+            "NOT": 0.415625,
+            "AND": 0.71875,
+            "OR": 0.35625,
+            "AND NOT": 0.59375,
+            "XOR": 0.453125,
+            "IF": 0.409375
+          },
+          "domains": {
+            "banking": 0.4875,
+            "booking": 0.496875,
+            "calendar": 0.5125,
+            "shipping": 0.528125
+          }
+        },
+        "domains": {
+          "tables": 0.03125,
+          "complete_tables": {
+            "A": 0.0125,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.0625,
+            "OR": 0.125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.5390625,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.546875,
+            "B": 0.55625,
+            "NOT": 0.4375,
+            "AND": 0.703125,
+            "OR": 0.5,
+            "AND NOT": 0.59375,
+            "XOR": 0.4625,
+            "IF": 0.5125
+          },
+          "domains": {
+            "banking": 0.484375,
+            "booking": 0.5890625,
+            "calendar": 0.50625,
+            "shipping": 0.5765625
+          }
+        },
+        "pairs": {
+          "atomic": 0.50625,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.05
+        },
+        "nested": {
+          "atomic": 0.50625,
+          "compound": 0.51625,
+          "both": 0.2675,
+          "complete": 0.035
+        },
+        "rooms": {
+          "atomic": 0.5,
+          "compound": 0.53375,
+          "both": 0.2725,
+          "complete": 0.2025
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 0.002150302364362115,
+          "brier": 0.0008823984451740173,
+          "ece": 0.0018615730851888601,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.815,
+          "nll": 1.902278271002805,
+          "brier": 0.3412607901449921,
+          "ece": 0.16260478533804418,
+          "tasks": {
+            "refund": 0.94375,
+            "schedule": 0.86875,
+            "permission": 0.7875,
+            "availability": 0.575,
+            "delivery": 0.9
+          },
+          "instruction": {
+            "change": 0.5,
+            "stable": 0.89,
+            "false_flip": 0.11,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.61,
+            "stable": 0.89,
+            "false_flip": 0.11,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.555,
+            "stable": 0.89,
+            "false_flip": 0.11,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5,
+          "nll": 1.7343555569821272,
+          "brier": 0.8092804818920958,
+          "ece": 0.3663078454633554,
+          "tasks": {
+            "spatial": 0.5,
+            "membership": 0.50625,
+            "matching": 0.49375
+          },
+          "instruction": {
+            "change": 0.2,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.14166666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.09166666666666666,
+            "stable": 0.31666666666666665,
+            "false_flip": 0.19166666666666668,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.14583333333333334,
+            "stable": 0.375,
+            "false_flip": 0.16666666666666666,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6066666666666667,
+          "nll": 0.7762119946815363,
+          "brier": 0.5200881560376811,
+          "ece": 0.17358758250872294,
+          "tasks": {
+            "chronology": 0.49,
+            "coreference": 0.82,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8766666666666667,
+          "nll": 0.5092394440472069,
+          "brier": 0.19881029739518438,
+          "ece": 0.09048005763689673,
+          "tasks": {
+            "banking": 0.95,
+            "reviews": 0.8033333333333333
+          }
+        },
+        "unseen": {
+          "accuracy": 0.5583333333333333,
+          "nll": 2.2245544433443816,
+          "brier": 0.7141259057626665,
+          "ece": 0.3191958618350327,
+          "tasks": {
+            "studio": 0.503125,
+            "kitchen": 0.609375,
+            "museum": 0.5625
+          },
+          "edits": {
+            "changed_correct": 0.13333333333333333,
+            "stable_correct": 0.4791666666666667,
+            "joint": 0.014583333333333334,
+            "collateral": 0.16666666666666666
+          }
+        }
+      }
+    },
+    "balanced": {
+      "17": {
+        "seen": {
+          "tables": 0.1265625,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.05,
+            "NOT": 0.0625,
+            "AND": 0.3875,
+            "OR": 0.45,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.646484375,
+          "complete": 0.021875,
+          "ops": {
+            "A": 0.68125,
+            "B": 0.675,
+            "NOT": 0.640625,
+            "AND": 0.771875,
+            "OR": 0.803125,
+            "AND NOT": 0.53125,
+            "XOR": 0.55625,
+            "IF": 0.5125
+          },
+          "domains": {
+            "access": 0.5796875,
+            "devices": 0.65,
+            "lights": 0.678125,
+            "stock": 0.678125
+          }
+        },
+        "alternate": {
+          "tables": 0.0453125,
+          "complete_tables": {
+            "A": 0.075,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.1625,
+            "OR": 0.075,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.5046875,
+          "complete": 0,
+          "ops": {
+            "A": 0.578125,
+            "B": 0.546875,
+            "NOT": 0.4375,
+            "AND": 0.690625,
+            "OR": 0.484375,
+            "AND NOT": 0.3875,
+            "XOR": 0.4875,
+            "IF": 0.425
+          },
+          "domains": {
+            "banking": 0.48125,
+            "booking": 0.525,
+            "calendar": 0.5265625,
+            "shipping": 0.4859375
+          }
+        },
+        "domains": {
+          "tables": 0.03125,
+          "complete_tables": {
+            "A": 0.075,
+            "B": 0.0375,
+            "NOT": 0.0125,
+            "AND": 0.0625,
+            "OR": 0.0625,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.485546875,
+          "complete": 0,
+          "ops": {
+            "A": 0.578125,
+            "B": 0.546875,
+            "NOT": 0.534375,
+            "AND": 0.575,
+            "OR": 0.440625,
+            "AND NOT": 0.384375,
+            "XOR": 0.5,
+            "IF": 0.325
+          },
+          "domains": {
+            "banking": 0.4984375,
+            "booking": 0.49375,
+            "calendar": 0.45,
+            "shipping": 0.5
+          }
+        },
+        "pairs": {
+          "atomic": 0.5025,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.01
+        },
+        "nested": {
+          "atomic": 0.5025,
+          "compound": 0.495,
+          "both": 0.245,
+          "complete": 0.005
+        },
+        "rooms": {
+          "atomic": 0.50625,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.05
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 2.566625857695922e-05,
+          "brier": 1.8646781044623096e-07,
+          "ece": 2.5619491934780746e-05,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.76125,
+          "nll": 3.1120994599897394,
+          "brier": 0.4471930709196258,
+          "ece": 0.2175380043685436,
+          "tasks": {
+            "refund": 0.81875,
+            "schedule": 0.54375,
+            "permission": 1,
+            "availability": 0.4625,
+            "delivery": 0.98125
+          },
+          "instruction": {
+            "change": 0.48,
+            "stable": 0.77,
+            "false_flip": 0.22,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.5,
+            "stable": 0.83,
+            "false_flip": 0.13,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.49,
+            "stable": 0.8,
+            "false_flip": 0.175,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.4979166666666667,
+          "nll": 1.349799683793713,
+          "brier": 0.7603263718686657,
+          "ece": 0.3518409493689736,
+          "tasks": {
+            "spatial": 0.478125,
+            "membership": 0.521875,
+            "matching": 0.49375
+          },
+          "instruction": {
+            "change": 0.09166666666666666,
+            "stable": 0.4166666666666667,
+            "false_flip": 0.15833333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.041666666666666664,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.125,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.06666666666666667,
+            "stable": 0.425,
+            "false_flip": 0.14166666666666666,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.4966666666666667,
+          "nll": 1.9270209403015064,
+          "brier": 0.7828623272869053,
+          "ece": 0.353031044403712,
+          "tasks": {
+            "chronology": 0.46,
+            "coreference": 0.52,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8813333333333333,
+          "nll": 0.6082407327586996,
+          "brier": 0.20074893777103273,
+          "ece": 0.08745687939723334,
+          "tasks": {
+            "banking": 0.946,
+            "reviews": 0.8166666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6640625,
+          "nll": 0.796454153662823,
+          "brier": 0.4673136397769912,
+          "ece": 0.2196770729186634,
+          "tasks": {
+            "studio": 0.7578125,
+            "kitchen": 0.734375,
+            "museum": 0.5
+          },
+          "edits": {
+            "changed_correct": 0.32708333333333334,
+            "stable_correct": 0.49583333333333335,
+            "joint": 0.1375,
+            "collateral": 0.3375
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.096875,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.35,
+            "OR": 0.3,
+            "AND NOT": 0.0375,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.63828125,
+          "complete": 0.025,
+          "ops": {
+            "A": 0.665625,
+            "B": 0.640625,
+            "NOT": 0.540625,
+            "AND": 0.778125,
+            "OR": 0.775,
+            "AND NOT": 0.65625,
+            "XOR": 0.540625,
+            "IF": 0.509375
+          },
+          "domains": {
+            "access": 0.6,
+            "devices": 0.6484375,
+            "lights": 0.628125,
+            "stock": 0.6765625
+          }
+        },
+        "alternate": {
+          "tables": 0.0484375,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.075,
+            "NOT": 0.0125,
+            "AND": 0.0125,
+            "OR": 0.1625,
+            "AND NOT": 0.05,
+            "XOR": 0.025,
+            "IF": 0
+          },
+          "accuracy": 0.5390625,
+          "complete": 0.021875,
+          "ops": {
+            "A": 0.584375,
+            "B": 0.5875,
+            "NOT": 0.440625,
+            "AND": 0.409375,
+            "OR": 0.625,
+            "AND NOT": 0.540625,
+            "XOR": 0.51875,
+            "IF": 0.60625
+          },
+          "domains": {
+            "banking": 0.490625,
+            "booking": 0.5796875,
+            "calendar": 0.5578125,
+            "shipping": 0.528125
+          }
+        },
+        "domains": {
+          "tables": 0.0390625,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.075,
+            "NOT": 0,
+            "AND": 0.0375,
+            "OR": 0.0875,
+            "AND NOT": 0.0375,
+            "XOR": 0.025,
+            "IF": 0
+          },
+          "accuracy": 0.583203125,
+          "complete": 0.00625,
+          "ops": {
+            "A": 0.584375,
+            "B": 0.5875,
+            "NOT": 0.509375,
+            "AND": 0.41875,
+            "OR": 0.753125,
+            "AND NOT": 0.609375,
+            "XOR": 0.534375,
+            "IF": 0.66875
+          },
+          "domains": {
+            "banking": 0.54375,
+            "booking": 0.6171875,
+            "calendar": 0.6,
+            "shipping": 0.571875
+          }
+        },
+        "pairs": {
+          "atomic": 0.5025,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.0375
+        },
+        "nested": {
+          "atomic": 0.5025,
+          "compound": 0.4975,
+          "both": 0.2475,
+          "complete": 0.0225
+        },
+        "rooms": {
+          "atomic": 0.5,
+          "compound": 0.75125,
+          "both": 0.5025,
+          "complete": 0.0025
+        },
+        "control": {
+          "accuracy": 0.99875,
+          "nll": 0.006345448665364775,
+          "brier": 0.0016635556785710142,
+          "ece": 0.005704622566699984,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.995,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.73,
+          "nll": 1.5842847366458983,
+          "brier": 0.48707930161314333,
+          "ece": 0.24968510322272777,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 0.625,
+            "permission": 0.875,
+            "availability": 0.53125,
+            "delivery": 0.625
+          },
+          "instruction": {
+            "change": 0.39,
+            "stable": 0.74,
+            "false_flip": 0.26,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.4,
+            "stable": 0.8,
+            "false_flip": 0.2,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.395,
+            "stable": 0.77,
+            "false_flip": 0.23,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.49895833333333334,
+          "nll": 2.103783484093821,
+          "brier": 0.8842383604699919,
+          "ece": 0.42001870417346554,
+          "tasks": {
+            "spatial": 0.496875,
+            "membership": 0.503125,
+            "matching": 0.496875
+          },
+          "instruction": {
+            "change": 0.016666666666666666,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.008333333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.058333333333333334,
+            "stable": 0.45,
+            "false_flip": 0.05,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.0375,
+            "stable": 0.4666666666666667,
+            "false_flip": 0.029166666666666667,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5166666666666666,
+          "nll": 1.2429034700032406,
+          "brier": 0.7108391435816528,
+          "ece": 0.29302567561467485,
+          "tasks": {
+            "chronology": 0.39,
+            "coreference": 0.57,
+            "consistency": 0.59
+          }
+        },
+        "real": {
+          "accuracy": 0.895,
+          "nll": 0.26392325248342086,
+          "brier": 0.1589782389368125,
+          "ece": 0.03588655930757521,
+          "tasks": {
+            "banking": 0.95,
+            "reviews": 0.84
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6104166666666667,
+          "nll": 0.7141483311818829,
+          "brier": 0.49588780564287144,
+          "ece": 0.16555683286860584,
+          "tasks": {
+            "studio": 0.528125,
+            "kitchen": 0.6125,
+            "museum": 0.690625
+          },
+          "edits": {
+            "changed_correct": 0.25,
+            "stable_correct": 0.42083333333333334,
+            "joint": 0.06458333333333334,
+            "collateral": 0.38333333333333336
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.1328125,
+          "complete_tables": {
+            "A": 0.0875,
+            "B": 0.0875,
+            "NOT": 0.05,
+            "AND": 0.35,
+            "OR": 0.3875,
+            "AND NOT": 0.0625,
+            "XOR": 0.025,
+            "IF": 0.0125
+          },
+          "accuracy": 0.648046875,
+          "complete": 0.025,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.6875,
+            "NOT": 0.63125,
+            "AND": 0.74375,
+            "OR": 0.7625,
+            "AND NOT": 0.58125,
+            "XOR": 0.534375,
+            "IF": 0.571875
+          },
+          "domains": {
+            "access": 0.6421875,
+            "devices": 0.6609375,
+            "lights": 0.634375,
+            "stock": 0.6546875
+          }
+        },
+        "alternate": {
+          "tables": 0.034375,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.05,
+            "NOT": 0,
+            "AND": 0.1625,
+            "OR": 0.0125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.530078125,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.609375,
+            "B": 0.6,
+            "NOT": 0.403125,
+            "AND": 0.696875,
+            "OR": 0.46875,
+            "AND NOT": 0.525,
+            "XOR": 0.471875,
+            "IF": 0.465625
+          },
+          "domains": {
+            "banking": 0.5328125,
+            "booking": 0.5359375,
+            "calendar": 0.5078125,
+            "shipping": 0.54375
+          }
+        },
+        "domains": {
+          "tables": 0.0546875,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.05,
+            "NOT": 0.0125,
+            "AND": 0.175,
+            "OR": 0.1375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.536328125,
+          "complete": 0,
+          "ops": {
+            "A": 0.609375,
+            "B": 0.6,
+            "NOT": 0.4125,
+            "AND": 0.6875,
+            "OR": 0.490625,
+            "AND NOT": 0.50625,
+            "XOR": 0.478125,
+            "IF": 0.50625
+          },
+          "domains": {
+            "banking": 0.5125,
+            "booking": 0.571875,
+            "calendar": 0.496875,
+            "shipping": 0.5640625
+          }
+        },
+        "pairs": {
+          "atomic": 0.49125,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.055
+        },
+        "nested": {
+          "atomic": 0.49125,
+          "compound": 0.50625,
+          "both": 0.2575,
+          "complete": 0.0375
+        },
+        "rooms": {
+          "atomic": 0.49625,
+          "compound": 0.65125,
+          "both": 0.39,
+          "complete": 0.1175
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 0.00262095158909695,
+          "brier": 0.0010356445144335464,
+          "ece": 0.00228466488420961,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.80875,
+          "nll": 1.7264944954629682,
+          "brier": 0.34803898486144524,
+          "ece": 0.17070668056607252,
+          "tasks": {
+            "refund": 0.93125,
+            "schedule": 0.8625,
+            "permission": 0.7875,
+            "availability": 0.56875,
+            "delivery": 0.89375
+          },
+          "instruction": {
+            "change": 0.52,
+            "stable": 0.84,
+            "false_flip": 0.16,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.63,
+            "stable": 0.89,
+            "false_flip": 0.11,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.575,
+            "stable": 0.865,
+            "false_flip": 0.135,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.50625,
+          "nll": 1.564523156648343,
+          "brier": 0.7778370751641129,
+          "ece": 0.33457515928894277,
+          "tasks": {
+            "spatial": 0.534375,
+            "membership": 0.490625,
+            "matching": 0.49375
+          },
+          "instruction": {
+            "change": 0.175,
+            "stable": 0.4166666666666667,
+            "false_flip": 0.2,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.09166666666666666,
+            "stable": 0.31666666666666665,
+            "false_flip": 0.25,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.13333333333333333,
+            "stable": 0.36666666666666664,
+            "false_flip": 0.225,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.62,
+          "nll": 0.7889966012428269,
+          "brier": 0.5283681896229592,
+          "ece": 0.1977747509876887,
+          "tasks": {
+            "chronology": 0.5,
+            "coreference": 0.84,
+            "consistency": 0.52
+          }
+        },
+        "real": {
+          "accuracy": 0.878,
+          "nll": 0.47386647629360595,
+          "brier": 0.19333026328865824,
+          "ece": 0.08997753735383353,
+          "tasks": {
+            "banking": 0.946,
+            "reviews": 0.81
+          }
+        },
+        "unseen": {
+          "accuracy": 0.575,
+          "nll": 1.8893116054109584,
+          "brier": 0.6566506086667983,
+          "ece": 0.2811093559799095,
+          "tasks": {
+            "studio": 0.5140625,
+            "kitchen": 0.6328125,
+            "museum": 0.578125
+          },
+          "edits": {
+            "changed_correct": 0.17916666666666667,
+            "stable_correct": 0.48125,
+            "joint": 0.03958333333333333,
+            "collateral": 0.18958333333333333
+          }
+        }
+      }
+    },
+    "v62": {
+      "17": {
+        "seen": {
+          "tables": 0.125,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.0625,
+            "NOT": 0.0875,
+            "AND": 0.4,
+            "OR": 0.3875,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.677734375,
+          "complete": 0.0375,
+          "ops": {
+            "A": 0.6875,
+            "B": 0.6875,
+            "NOT": 0.65,
+            "AND": 0.778125,
+            "OR": 0.8125,
+            "AND NOT": 0.628125,
+            "XOR": 0.5375,
+            "IF": 0.640625
+          },
+          "domains": {
+            "access": 0.63125,
+            "devices": 0.671875,
+            "lights": 0.7046875,
+            "stock": 0.703125
+          }
+        },
+        "alternate": {
+          "tables": 0.0421875,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.0375,
+            "NOT": 0,
+            "AND": 0.1625,
+            "OR": 0.0625,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.50625,
+          "complete": 0,
+          "ops": {
+            "A": 0.565625,
+            "B": 0.54375,
+            "NOT": 0.44375,
+            "AND": 0.69375,
+            "OR": 0.490625,
+            "AND NOT": 0.4,
+            "XOR": 0.490625,
+            "IF": 0.421875
+          },
+          "domains": {
+            "banking": 0.48125,
+            "booking": 0.5421875,
+            "calendar": 0.528125,
+            "shipping": 0.4734375
+          }
+        },
+        "domains": {
+          "tables": 0.0328125,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.0375,
+            "NOT": 0.025,
+            "AND": 0.075,
+            "OR": 0.0375,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.4890625,
+          "complete": 0,
+          "ops": {
+            "A": 0.565625,
+            "B": 0.54375,
+            "NOT": 0.525,
+            "AND": 0.56875,
+            "OR": 0.453125,
+            "AND NOT": 0.39375,
+            "XOR": 0.5125,
+            "IF": 0.35
+          },
+          "domains": {
+            "banking": 0.49375,
+            "booking": 0.521875,
+            "calendar": 0.453125,
+            "shipping": 0.4875
+          }
+        },
+        "pairs": {
+          "atomic": 0.49625,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.01
+        },
+        "nested": {
+          "atomic": 0.49625,
+          "compound": 0.47125,
+          "both": 0.22,
+          "complete": 0.0075
+        },
+        "rooms": {
+          "atomic": 0.51,
+          "compound": 0.7525,
+          "both": 0.505,
+          "complete": 0.0575
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 4.860992292182659e-05,
+          "brier": 1.2549219876098778e-06,
+          "ece": 4.829183220862454e-05,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.77,
+          "nll": 3.0572512592813275,
+          "brier": 0.4383193463772023,
+          "ece": 0.21506563670933246,
+          "tasks": {
+            "refund": 0.825,
+            "schedule": 0.575,
+            "permission": 1,
+            "availability": 0.4625,
+            "delivery": 0.9875
+          },
+          "instruction": {
+            "change": 0.48,
+            "stable": 0.79,
+            "false_flip": 0.21,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.5,
+            "stable": 0.85,
+            "false_flip": 0.14,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.49,
+            "stable": 0.82,
+            "false_flip": 0.175,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.49895833333333334,
+          "nll": 1.376216829738421,
+          "brier": 0.7701706113673301,
+          "ece": 0.3610924718280633,
+          "tasks": {
+            "spatial": 0.4875,
+            "membership": 0.515625,
+            "matching": 0.49375
+          },
+          "instruction": {
+            "change": 0.09166666666666666,
+            "stable": 0.425,
+            "false_flip": 0.15,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.041666666666666664,
+            "stable": 0.45,
+            "false_flip": 0.08333333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.06666666666666667,
+            "stable": 0.4375,
+            "false_flip": 0.11666666666666667,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.4966666666666667,
+          "nll": 1.785047921896273,
+          "brier": 0.7630450668097818,
+          "ece": 0.3333029282093048,
+          "tasks": {
+            "chronology": 0.45,
+            "coreference": 0.53,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8823333333333333,
+          "nll": 0.5740749720337259,
+          "brier": 0.19771677949168026,
+          "ece": 0.08480286359786988,
+          "tasks": {
+            "banking": 0.948,
+            "reviews": 0.8166666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6677083333333333,
+          "nll": 0.7653908820111033,
+          "brier": 0.45945637103355136,
+          "ece": 0.20743521265685558,
+          "tasks": {
+            "studio": 0.75,
+            "kitchen": 0.7359375,
+            "museum": 0.5171875
+          },
+          "edits": {
+            "changed_correct": 0.3375,
+            "stable_correct": 0.49375,
+            "joint": 0.12291666666666666,
+            "collateral": 0.3458333333333333
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.1046875,
+          "complete_tables": {
+            "A": 0.05,
+            "B": 0.025,
+            "NOT": 0.025,
+            "AND": 0.3875,
+            "OR": 0.325,
+            "AND NOT": 0,
+            "XOR": 0.025,
+            "IF": 0
+          },
+          "accuracy": 0.665625,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.684375,
+            "B": 0.6625,
+            "NOT": 0.528125,
+            "AND": 0.796875,
+            "OR": 0.784375,
+            "AND NOT": 0.715625,
+            "XOR": 0.565625,
+            "IF": 0.5875
+          },
+          "domains": {
+            "access": 0.6375,
+            "devices": 0.65625,
+            "lights": 0.6578125,
+            "stock": 0.7109375
+          }
+        },
+        "alternate": {
+          "tables": 0.040625,
+          "complete_tables": {
+            "A": 0.0125,
+            "B": 0.05,
+            "NOT": 0.0125,
+            "AND": 0.025,
+            "OR": 0.15,
+            "AND NOT": 0.025,
+            "XOR": 0.0375,
+            "IF": 0.0125
+          },
+          "accuracy": 0.535546875,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.5625,
+            "B": 0.58125,
+            "NOT": 0.4375,
+            "AND": 0.421875,
+            "OR": 0.61875,
+            "AND NOT": 0.5625,
+            "XOR": 0.5,
+            "IF": 0.6
+          },
+          "domains": {
+            "banking": 0.4921875,
+            "booking": 0.5609375,
+            "calendar": 0.56875,
+            "shipping": 0.5203125
+          }
+        },
+        "domains": {
+          "tables": 0.025,
+          "complete_tables": {
+            "A": 0.0125,
+            "B": 0.05,
+            "NOT": 0,
+            "AND": 0.025,
+            "OR": 0.0875,
+            "AND NOT": 0.0125,
+            "XOR": 0.0125,
+            "IF": 0
+          },
+          "accuracy": 0.584765625,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.5625,
+            "B": 0.58125,
+            "NOT": 0.50625,
+            "AND": 0.434375,
+            "OR": 0.75,
+            "AND NOT": 0.63125,
+            "XOR": 0.53125,
+            "IF": 0.68125
+          },
+          "domains": {
+            "banking": 0.5484375,
+            "booking": 0.6234375,
+            "calendar": 0.59375,
+            "shipping": 0.5734375
+          }
+        },
+        "pairs": {
+          "atomic": 0.49625,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.005
+        },
+        "nested": {
+          "atomic": 0.49625,
+          "compound": 0.5,
+          "both": 0.2475,
+          "complete": 0.0025
+        },
+        "rooms": {
+          "atomic": 0.5,
+          "compound": 0.75125,
+          "both": 0.5025,
+          "complete": 0.0025
+        },
+        "control": {
+          "accuracy": 0.99875,
+          "nll": 0.011071933897423369,
+          "brier": 0.003565017955139817,
+          "ece": 0.009008422046899804,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.995,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.73375,
+          "nll": 1.4456355499924423,
+          "brier": 0.47225385333859055,
+          "ece": 0.24231917262077335,
+          "tasks": {
+            "refund": 0.99375,
+            "schedule": 0.63125,
+            "permission": 0.875,
+            "availability": 0.5375,
+            "delivery": 0.63125
+          },
+          "instruction": {
+            "change": 0.39,
+            "stable": 0.75,
+            "false_flip": 0.25,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.4,
+            "stable": 0.8,
+            "false_flip": 0.2,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.395,
+            "stable": 0.775,
+            "false_flip": 0.225,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.49895833333333334,
+          "nll": 2.1016167821750127,
+          "brier": 0.8890410567404531,
+          "ece": 0.42030342270930604,
+          "tasks": {
+            "spatial": 0.503125,
+            "membership": 0.496875,
+            "matching": 0.496875
+          },
+          "instruction": {
+            "change": 0.03333333333333333,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.008333333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.075,
+            "stable": 0.425,
+            "false_flip": 0.075,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.05416666666666667,
+            "stable": 0.45416666666666666,
+            "false_flip": 0.041666666666666664,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5166666666666666,
+          "nll": 1.239228321093806,
+          "brier": 0.7065477573389237,
+          "ece": 0.29907574415206906,
+          "tasks": {
+            "chronology": 0.39,
+            "coreference": 0.58,
+            "consistency": 0.58
+          }
+        },
+        "real": {
+          "accuracy": 0.8966666666666667,
+          "nll": 0.26047106654747476,
+          "brier": 0.15868348983557246,
+          "ece": 0.037425508459409056,
+          "tasks": {
+            "banking": 0.95,
+            "reviews": 0.8433333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6005208333333334,
+          "nll": 0.7100734667068406,
+          "brier": 0.49439627879971604,
+          "ece": 0.17179970862343907,
+          "tasks": {
+            "studio": 0.496875,
+            "kitchen": 0.6140625,
+            "museum": 0.690625
+          },
+          "edits": {
+            "changed_correct": 0.21666666666666667,
+            "stable_correct": 0.42291666666666666,
+            "joint": 0.05625,
+            "collateral": 0.3645833333333333
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.134375,
+          "complete_tables": {
+            "A": 0.1,
+            "B": 0.125,
+            "NOT": 0.0125,
+            "AND": 0.3625,
+            "OR": 0.4375,
+            "AND NOT": 0.025,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.68046875,
+          "complete": 0.065625,
+          "ops": {
+            "A": 0.678125,
+            "B": 0.7,
+            "NOT": 0.6375,
+            "AND": 0.771875,
+            "OR": 0.796875,
+            "AND NOT": 0.721875,
+            "XOR": 0.5125,
+            "IF": 0.625
+          },
+          "domains": {
+            "access": 0.6953125,
+            "devices": 0.678125,
+            "lights": 0.6625,
+            "stock": 0.6859375
+          }
+        },
+        "alternate": {
+          "tables": 0.0359375,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.05,
+            "NOT": 0,
+            "AND": 0.125,
+            "OR": 0,
+            "AND NOT": 0,
+            "XOR": 0.025,
+            "IF": 0.025
+          },
+          "accuracy": 0.520703125,
+          "complete": 0,
+          "ops": {
+            "A": 0.58125,
+            "B": 0.5875,
+            "NOT": 0.41875,
+            "AND": 0.6875,
+            "OR": 0.421875,
+            "AND NOT": 0.5375,
+            "XOR": 0.471875,
+            "IF": 0.459375
+          },
+          "domains": {
+            "banking": 0.5203125,
+            "booking": 0.521875,
+            "calendar": 0.5078125,
+            "shipping": 0.5328125
+          }
+        },
+        "domains": {
+          "tables": 0.05,
+          "complete_tables": {
+            "A": 0.0625,
+            "B": 0.05,
+            "NOT": 0,
+            "AND": 0.1125,
+            "OR": 0.1625,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.54140625,
+          "complete": 0.009375,
+          "ops": {
+            "A": 0.58125,
+            "B": 0.5875,
+            "NOT": 0.425,
+            "AND": 0.684375,
+            "OR": 0.503125,
+            "AND NOT": 0.553125,
+            "XOR": 0.46875,
+            "IF": 0.528125
+          },
+          "domains": {
+            "banking": 0.5078125,
+            "booking": 0.5875,
+            "calendar": 0.503125,
+            "shipping": 0.5671875
+          }
+        },
+        "pairs": {
+          "atomic": 0.49125,
+          "compound": 0.75,
+          "both": 0.5,
+          "complete": 0.055
+        },
+        "nested": {
+          "atomic": 0.49125,
+          "compound": 0.5125,
+          "both": 0.26,
+          "complete": 0.0425
+        },
+        "rooms": {
+          "atomic": 0.5075,
+          "compound": 0.5625,
+          "both": 0.3025,
+          "complete": 0.2075
+        },
+        "control": {
+          "accuracy": 1,
+          "nll": 0.002582120899710822,
+          "brier": 0.0009745032051365616,
+          "ece": 0.002269229292869565,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 1,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 1,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.805,
+          "nll": 1.7630084530364303,
+          "brier": 0.34944534885542977,
+          "ece": 0.16519445016980172,
+          "tasks": {
+            "refund": 0.94375,
+            "schedule": 0.8,
+            "permission": 0.79375,
+            "availability": 0.58125,
+            "delivery": 0.90625
+          },
+          "instruction": {
+            "change": 0.53,
+            "stable": 0.84,
+            "false_flip": 0.14,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.62,
+            "stable": 0.86,
+            "false_flip": 0.12,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.575,
+            "stable": 0.85,
+            "false_flip": 0.13,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.4979166666666667,
+          "nll": 1.554348550228311,
+          "brier": 0.7771071642279139,
+          "ece": 0.3375052586197853,
+          "tasks": {
+            "spatial": 0.50625,
+            "membership": 0.49375,
+            "matching": 0.49375
+          },
+          "instruction": {
+            "change": 0.15833333333333333,
+            "stable": 0.425,
+            "false_flip": 0.16666666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.06666666666666667,
+            "stable": 0.31666666666666665,
+            "false_flip": 0.23333333333333334,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.1125,
+            "stable": 0.37083333333333335,
+            "false_flip": 0.2,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6233333333333333,
+          "nll": 0.7781607828660455,
+          "brier": 0.5226134574244095,
+          "ece": 0.19024983406066895,
+          "tasks": {
+            "chronology": 0.5,
+            "coreference": 0.85,
+            "consistency": 0.52
+          }
+        },
+        "real": {
+          "accuracy": 0.8773333333333333,
+          "nll": 0.46539934177171943,
+          "brier": 0.19415286696850015,
+          "ece": 0.0893895731965701,
+          "tasks": {
+            "banking": 0.948,
+            "reviews": 0.8066666666666666
+          }
+        },
+        "unseen": {
+          "accuracy": 0.5807291666666667,
+          "nll": 1.8281633403220132,
+          "brier": 0.6482383849711175,
+          "ece": 0.27332925541947284,
+          "tasks": {
+            "studio": 0.503125,
+            "kitchen": 0.6421875,
+            "museum": 0.596875
+          },
+          "edits": {
+            "changed_correct": 0.18333333333333332,
+            "stable_correct": 0.48125,
+            "joint": 0.0375,
+            "collateral": 0.2
+          }
+        }
+      }
+    }
+  },
+  "joint": {
+    "v61": {
+      "17": {
+        "seen": {
+          "tables": 0.4296875,
+          "complete_tables": {
+            "A": 0.8625,
+            "B": 0.8625,
+            "NOT": 0.5125,
+            "AND": 0.675,
+            "OR": 0.5,
+            "AND NOT": 0,
+            "XOR": 0.025,
+            "IF": 0
+          },
+          "accuracy": 0.802734375,
+          "complete": 0.1875,
+          "ops": {
+            "A": 0.959375,
+            "B": 0.9625,
+            "NOT": 0.80625,
+            "AND": 0.91875,
+            "OR": 0.865625,
+            "AND NOT": 0.74375,
+            "XOR": 0.490625,
+            "IF": 0.675
+          },
+          "domains": {
+            "access": 0.7375,
+            "devices": 0.7859375,
+            "lights": 0.871875,
+            "stock": 0.815625
+          }
+        },
+        "alternate": {
+          "tables": 0.103125,
+          "complete_tables": {
+            "A": 0.2625,
+            "B": 0.2125,
+            "NOT": 0,
+            "AND": 0.15,
+            "OR": 0.1125,
+            "AND NOT": 0.0625,
+            "XOR": 0.0125,
+            "IF": 0.0125
+          },
+          "accuracy": 0.5625,
+          "complete": 0.00625,
+          "ops": {
+            "A": 0.715625,
+            "B": 0.715625,
+            "NOT": 0.25625,
+            "AND": 0.653125,
+            "OR": 0.609375,
+            "AND NOT": 0.459375,
+            "XOR": 0.546875,
+            "IF": 0.54375
+          },
+          "domains": {
+            "banking": 0.590625,
+            "booking": 0.521875,
+            "calendar": 0.571875,
+            "shipping": 0.565625
+          }
+        },
+        "domains": {
+          "tables": 0.125,
+          "complete_tables": {
+            "A": 0.2625,
+            "B": 0.2125,
+            "NOT": 0.05,
+            "AND": 0.2125,
+            "OR": 0.1875,
+            "AND NOT": 0.05,
+            "XOR": 0.0125,
+            "IF": 0.0125
+          },
+          "accuracy": 0.62734375,
+          "complete": 0.021875,
+          "ops": {
+            "A": 0.715625,
+            "B": 0.715625,
+            "NOT": 0.50625,
+            "AND": 0.74375,
+            "OR": 0.684375,
+            "AND NOT": 0.5,
+            "XOR": 0.51875,
+            "IF": 0.634375
+          },
+          "domains": {
+            "banking": 0.6109375,
+            "booking": 0.61875,
+            "calendar": 0.5828125,
+            "shipping": 0.696875
+          }
+        },
+        "pairs": {
+          "atomic": 0.9975,
+          "compound": 0.78,
+          "both": 0.56,
+          "complete": 0.56
+        },
+        "nested": {
+          "atomic": 0.9975,
+          "compound": 0.51875,
+          "both": 0.2875,
+          "complete": 0.285
+        },
+        "rooms": {
+          "atomic": 1,
+          "compound": 0.80125,
+          "both": 0.6125,
+          "complete": 0.6125
+        },
+        "control": {
+          "accuracy": 0.98375,
+          "nll": 0.051896210325676484,
+          "brier": 0.03008551984140219,
+          "ece": 0.013631458282470687,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.91875,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.92,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.95,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.935,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.68875,
+          "nll": 1.9999034394996278,
+          "brier": 0.5590614234356516,
+          "ece": 0.27202934756875036,
+          "tasks": {
+            "refund": 0.7625,
+            "schedule": 0.75,
+            "permission": 0.75,
+            "availability": 0.53125,
+            "delivery": 0.65
+          },
+          "instruction": {
+            "change": 0.23,
+            "stable": 0.67,
+            "false_flip": 0.31,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.22,
+            "stable": 0.72,
+            "false_flip": 0.28,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.225,
+            "stable": 0.695,
+            "false_flip": 0.295,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5739583333333333,
+          "nll": 1.7237025620413409,
+          "brier": 0.7014075338951447,
+          "ece": 0.3092026781911652,
+          "tasks": {
+            "spatial": 0.571875,
+            "membership": 0.63125,
+            "matching": 0.51875
+          },
+          "instruction": {
+            "change": 0.075,
+            "stable": 0.5083333333333333,
+            "false_flip": 0.1,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.30833333333333335,
+            "stable": 0.4583333333333333,
+            "false_flip": 0.30833333333333335,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.19166666666666668,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.20416666666666666,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5833333333333334,
+          "nll": 2.7061466612185576,
+          "brier": 0.695582383187193,
+          "ece": 0.31777829289436343,
+          "tasks": {
+            "chronology": 0.43,
+            "coreference": 0.87,
+            "consistency": 0.45
+          }
+        },
+        "real": {
+          "accuracy": 0.8993333333333333,
+          "nll": 0.3138026959144136,
+          "brier": 0.16226265299328757,
+          "ece": 0.06086261002222699,
+          "tasks": {
+            "banking": 0.962,
+            "reviews": 0.8366666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.7859375,
+          "nll": 1.0074645007141592,
+          "brier": 0.367623345337012,
+          "ece": 0.17030992895985642,
+          "tasks": {
+            "studio": 0.6640625,
+            "kitchen": 0.94375,
+            "museum": 0.75
+          },
+          "edits": {
+            "changed_correct": 0.5666666666666667,
+            "stable_correct": 0.6333333333333333,
+            "joint": 0.25833333333333336,
+            "collateral": 0.3104166666666667
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.440625,
+          "complete_tables": {
+            "A": 0.8875,
+            "B": 0.825,
+            "NOT": 0.525,
+            "AND": 0.775,
+            "OR": 0.4,
+            "AND NOT": 0.025,
+            "XOR": 0.0625,
+            "IF": 0.025
+          },
+          "accuracy": 0.821484375,
+          "complete": 0.28125,
+          "ops": {
+            "A": 0.96875,
+            "B": 0.95,
+            "NOT": 0.828125,
+            "AND": 0.94375,
+            "OR": 0.840625,
+            "AND NOT": 0.74375,
+            "XOR": 0.571875,
+            "IF": 0.725
+          },
+          "domains": {
+            "access": 0.7671875,
+            "devices": 0.809375,
+            "lights": 0.875,
+            "stock": 0.834375
+          }
+        },
+        "alternate": {
+          "tables": 0.05625,
+          "complete_tables": {
+            "A": 0.1125,
+            "B": 0.1125,
+            "NOT": 0,
+            "AND": 0.1375,
+            "OR": 0.025,
+            "AND NOT": 0.05,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.537890625,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.6375,
+            "B": 0.634375,
+            "NOT": 0.296875,
+            "AND": 0.56875,
+            "OR": 0.60625,
+            "AND NOT": 0.415625,
+            "XOR": 0.515625,
+            "IF": 0.628125
+          },
+          "domains": {
+            "banking": 0.5234375,
+            "booking": 0.525,
+            "calendar": 0.4984375,
+            "shipping": 0.6046875
+          }
+        },
+        "domains": {
+          "tables": 0.096875,
+          "complete_tables": {
+            "A": 0.1125,
+            "B": 0.1125,
+            "NOT": 0.0375,
+            "AND": 0.3,
+            "OR": 0.1,
+            "AND NOT": 0.0125,
+            "XOR": 0.075,
+            "IF": 0.025
+          },
+          "accuracy": 0.61875,
+          "complete": 0.053125,
+          "ops": {
+            "A": 0.6375,
+            "B": 0.634375,
+            "NOT": 0.55625,
+            "AND": 0.7,
+            "OR": 0.7,
+            "AND NOT": 0.44375,
+            "XOR": 0.58125,
+            "IF": 0.696875
+          },
+          "domains": {
+            "banking": 0.578125,
+            "booking": 0.659375,
+            "calendar": 0.540625,
+            "shipping": 0.696875
+          }
+        },
+        "pairs": {
+          "atomic": 0.9975,
+          "compound": 0.7975,
+          "both": 0.595,
+          "complete": 0.595
+        },
+        "nested": {
+          "atomic": 0.9975,
+          "compound": 0.49375,
+          "both": 0.2525,
+          "complete": 0.25
+        },
+        "rooms": {
+          "atomic": 1,
+          "compound": 0.82125,
+          "both": 0.6625,
+          "complete": 0.6625
+        },
+        "control": {
+          "accuracy": 0.995,
+          "nll": 0.01615549826684306,
+          "brier": 0.008843491643824562,
+          "ece": 0.005311321020126352,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.98125,
+            "availability": 1,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.97,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.98,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.64375,
+          "nll": 2.108924110623924,
+          "brier": 0.6127067402852076,
+          "ece": 0.3061894904822111,
+          "tasks": {
+            "refund": 0.6125,
+            "schedule": 0.51875,
+            "permission": 0.63125,
+            "availability": 0.625,
+            "delivery": 0.83125
+          },
+          "instruction": {
+            "change": 0.34,
+            "stable": 0.68,
+            "false_flip": 0.32,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.24,
+            "stable": 0.53,
+            "false_flip": 0.33,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.29,
+            "stable": 0.605,
+            "false_flip": 0.325,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5729166666666666,
+          "nll": 1.9506089209684063,
+          "brier": 0.6855722820485305,
+          "ece": 0.2936315488070249,
+          "tasks": {
+            "spatial": 0.4375,
+            "membership": 0.759375,
+            "matching": 0.521875
+          },
+          "instruction": {
+            "change": 0.11666666666666667,
+            "stable": 0.4083333333333333,
+            "false_flip": 0.20833333333333334,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.39166666666666666,
+            "stable": 0.49166666666666664,
+            "false_flip": 0.26666666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.25416666666666665,
+            "stable": 0.45,
+            "false_flip": 0.2375,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6133333333333333,
+          "nll": 2.2598032670550996,
+          "brier": 0.6597779308391871,
+          "ece": 0.31360575139522556,
+          "tasks": {
+            "chronology": 0.43,
+            "coreference": 0.97,
+            "consistency": 0.44
+          }
+        },
+        "real": {
+          "accuracy": 0.901,
+          "nll": 0.284365054213237,
+          "brier": 0.15646591336579155,
+          "ece": 0.05445321184396745,
+          "tasks": {
+            "banking": 0.962,
+            "reviews": 0.84
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6265625,
+          "nll": 1.5197222641531427,
+          "brier": 0.6343954017118244,
+          "ece": 0.31679475310569005,
+          "tasks": {
+            "studio": 0.5734375,
+            "kitchen": 0.80625,
+            "museum": 0.5
+          },
+          "edits": {
+            "changed_correct": 0.25625,
+            "stable_correct": 0.5354166666666667,
+            "joint": 0.11666666666666667,
+            "collateral": 0.17916666666666667
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.4234375,
+          "complete_tables": {
+            "A": 0.9375,
+            "B": 0.8625,
+            "NOT": 0.5375,
+            "AND": 0.7625,
+            "OR": 0.2,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0.075
+          },
+          "accuracy": 0.81953125,
+          "complete": 0.209375,
+          "ops": {
+            "A": 0.984375,
+            "B": 0.959375,
+            "NOT": 0.859375,
+            "AND": 0.940625,
+            "OR": 0.796875,
+            "AND NOT": 0.7,
+            "XOR": 0.59375,
+            "IF": 0.721875
+          },
+          "domains": {
+            "access": 0.76875,
+            "devices": 0.8125,
+            "lights": 0.865625,
+            "stock": 0.83125
+          }
+        },
+        "alternate": {
+          "tables": 0.059375,
+          "complete_tables": {
+            "A": 0.1875,
+            "B": 0.1875,
+            "NOT": 0,
+            "AND": 0.0875,
+            "OR": 0.0125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.526953125,
+          "complete": 0,
+          "ops": {
+            "A": 0.66875,
+            "B": 0.6625,
+            "NOT": 0.384375,
+            "AND": 0.475,
+            "OR": 0.559375,
+            "AND NOT": 0.278125,
+            "XOR": 0.496875,
+            "IF": 0.690625
+          },
+          "domains": {
+            "banking": 0.5375,
+            "booking": 0.4890625,
+            "calendar": 0.5203125,
+            "shipping": 0.5609375
+          }
+        },
+        "domains": {
+          "tables": 0.0796875,
+          "complete_tables": {
+            "A": 0.1875,
+            "B": 0.1875,
+            "NOT": 0.0375,
+            "AND": 0.15,
+            "OR": 0.075,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.585546875,
+          "complete": 0,
+          "ops": {
+            "A": 0.66875,
+            "B": 0.6625,
+            "NOT": 0.53125,
+            "AND": 0.528125,
+            "OR": 0.76875,
+            "AND NOT": 0.278125,
+            "XOR": 0.534375,
+            "IF": 0.7125
+          },
+          "domains": {
+            "banking": 0.5703125,
+            "booking": 0.5453125,
+            "calendar": 0.5453125,
+            "shipping": 0.68125
+          }
+        },
+        "pairs": {
+          "atomic": 0.9975,
+          "compound": 0.82625,
+          "both": 0.6525,
+          "complete": 0.6525
+        },
+        "nested": {
+          "atomic": 0.9975,
+          "compound": 0.4975,
+          "both": 0.25,
+          "complete": 0.25
+        },
+        "rooms": {
+          "atomic": 0.9975,
+          "compound": 0.83625,
+          "both": 0.7075,
+          "complete": 0.705
+        },
+        "control": {
+          "accuracy": 0.99125,
+          "nll": 0.02875741229259088,
+          "brier": 0.0156820974074993,
+          "ece": 0.007903159260749859,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.95625,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.98,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.95,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.965,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.6625,
+          "nll": 1.7469161269492213,
+          "brier": 0.563497504994187,
+          "ece": 0.27772440925240516,
+          "tasks": {
+            "refund": 0.825,
+            "schedule": 0.71875,
+            "permission": 0.65,
+            "availability": 0.44375,
+            "delivery": 0.675
+          },
+          "instruction": {
+            "change": 0.14,
+            "stable": 0.84,
+            "false_flip": 0.16,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.12,
+            "stable": 0.67,
+            "false_flip": 0.2,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.13,
+            "stable": 0.755,
+            "false_flip": 0.18,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.6,
+          "nll": 1.3351064915982371,
+          "brier": 0.6187504271143129,
+          "ece": 0.26579308634003007,
+          "tasks": {
+            "spatial": 0.409375,
+            "membership": 0.85625,
+            "matching": 0.534375
+          },
+          "instruction": {
+            "change": 0.38333333333333336,
+            "stable": 0.425,
+            "false_flip": 0.39166666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.30833333333333335,
+            "stable": 0.45,
+            "false_flip": 0.36666666666666664,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.3458333333333333,
+            "stable": 0.4375,
+            "false_flip": 0.37916666666666665,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5966666666666667,
+          "nll": 2.6350407029910476,
+          "brier": 0.7212688894034703,
+          "ece": 0.35429958740870166,
+          "tasks": {
+            "chronology": 0.37,
+            "coreference": 0.92,
+            "consistency": 0.5
+          }
+        },
+        "real": {
+          "accuracy": 0.9026666666666667,
+          "nll": 0.25161536474083157,
+          "brier": 0.14173661764629136,
+          "ece": 0.03614278940359752,
+          "tasks": {
+            "banking": 0.962,
+            "reviews": 0.8433333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6135416666666667,
+          "nll": 1.908664812186379,
+          "brier": 0.6689780028592441,
+          "ece": 0.3234934426223238,
+          "tasks": {
+            "studio": 0.5484375,
+            "kitchen": 0.65625,
+            "museum": 0.6359375
+          },
+          "edits": {
+            "changed_correct": 0.2604166666666667,
+            "stable_correct": 0.4666666666666667,
+            "joint": 0.09791666666666667,
+            "collateral": 0.3
+          }
+        }
+      }
+    },
+    "mixed": {
+      "17": {
+        "seen": {
+          "tables": 0.5828125,
+          "complete_tables": {
+            "A": 0.9875,
+            "B": 0.9875,
+            "NOT": 0.8625,
+            "AND": 0.925,
+            "OR": 0.55,
+            "AND NOT": 0.0875,
+            "XOR": 0.175,
+            "IF": 0.0875
+          },
+          "accuracy": 0.873828125,
+          "complete": 0.409375,
+          "ops": {
+            "A": 0.996875,
+            "B": 0.996875,
+            "NOT": 0.959375,
+            "AND": 0.98125,
+            "OR": 0.884375,
+            "AND NOT": 0.753125,
+            "XOR": 0.675,
+            "IF": 0.74375
+          },
+          "domains": {
+            "access": 0.840625,
+            "devices": 0.8625,
+            "lights": 0.8921875,
+            "stock": 0.9
+          }
+        },
+        "alternate": {
+          "tables": 0.1109375,
+          "complete_tables": {
+            "A": 0.2875,
+            "B": 0.225,
+            "NOT": 0,
+            "AND": 0.175,
+            "OR": 0.1125,
+            "AND NOT": 0.0375,
+            "XOR": 0.0125,
+            "IF": 0.0375
+          },
+          "accuracy": 0.561328125,
+          "complete": 0,
+          "ops": {
+            "A": 0.69375,
+            "B": 0.7,
+            "NOT": 0.29375,
+            "AND": 0.5875,
+            "OR": 0.646875,
+            "AND NOT": 0.3875,
+            "XOR": 0.540625,
+            "IF": 0.640625
+          },
+          "domains": {
+            "banking": 0.5875,
+            "booking": 0.5546875,
+            "calendar": 0.5484375,
+            "shipping": 0.5546875
+          }
+        },
+        "domains": {
+          "tables": 0.1421875,
+          "complete_tables": {
+            "A": 0.2875,
+            "B": 0.225,
+            "NOT": 0.0625,
+            "AND": 0.275,
+            "OR": 0.15,
+            "AND NOT": 0.0625,
+            "XOR": 0.0125,
+            "IF": 0.0625
+          },
+          "accuracy": 0.63515625,
+          "complete": 0.040625,
+          "ops": {
+            "A": 0.69375,
+            "B": 0.7,
+            "NOT": 0.5375,
+            "AND": 0.6875,
+            "OR": 0.7375,
+            "AND NOT": 0.453125,
+            "XOR": 0.55,
+            "IF": 0.721875
+          },
+          "domains": {
+            "banking": 0.6546875,
+            "booking": 0.684375,
+            "calendar": 0.54375,
+            "shipping": 0.6578125
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.97,
+          "both": 0.94,
+          "complete": 0.94
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.4925,
+          "both": 0.235,
+          "complete": 0.235
+        },
+        "rooms": {
+          "atomic": 0.99375,
+          "compound": 0.86875,
+          "both": 0.75,
+          "complete": 0.745
+        },
+        "control": {
+          "accuracy": 0.9725,
+          "nll": 0.05976914397043787,
+          "brier": 0.03550325957716447,
+          "ece": 0.016585722416639335,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.875,
+            "availability": 0.99375,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.85,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.93,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.89,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.6725,
+          "nll": 2.090210361790447,
+          "brier": 0.5710666372405412,
+          "ece": 0.28022861026227475,
+          "tasks": {
+            "refund": 0.7625,
+            "schedule": 0.70625,
+            "permission": 0.64375,
+            "availability": 0.5875,
+            "delivery": 0.6625
+          },
+          "instruction": {
+            "change": 0.3,
+            "stable": 0.75,
+            "false_flip": 0.25,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.23,
+            "stable": 0.64,
+            "false_flip": 0.29,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.265,
+            "stable": 0.695,
+            "false_flip": 0.27,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5604166666666667,
+          "nll": 2.4181338449623904,
+          "brier": 0.6933441641847504,
+          "ece": 0.28280652643491827,
+          "tasks": {
+            "spatial": 0.60625,
+            "membership": 0.5625,
+            "matching": 0.5125
+          },
+          "instruction": {
+            "change": 0.15,
+            "stable": 0.44166666666666665,
+            "false_flip": 0.21666666666666667,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.225,
+            "stable": 0.45,
+            "false_flip": 0.225,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.1875,
+            "stable": 0.44583333333333336,
+            "false_flip": 0.22083333333333333,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6066666666666667,
+          "nll": 3.1173701632580753,
+          "brier": 0.745562385741132,
+          "ece": 0.3626672718922297,
+          "tasks": {
+            "chronology": 0.43,
+            "coreference": 0.88,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8913333333333333,
+          "nll": 0.3482502718584385,
+          "brier": 0.17350829433903348,
+          "ece": 0.0646229912042618,
+          "tasks": {
+            "banking": 0.956,
+            "reviews": 0.8266666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.815625,
+          "nll": 1.0026094302035753,
+          "brier": 0.3341064455164531,
+          "ece": 0.16636785203590987,
+          "tasks": {
+            "studio": 0.7578125,
+            "kitchen": 0.9390625,
+            "museum": 0.75
+          },
+          "edits": {
+            "changed_correct": 0.625,
+            "stable_correct": 0.675,
+            "joint": 0.31875,
+            "collateral": 0.2875
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.5859375,
+          "complete_tables": {
+            "A": 1,
+            "B": 1,
+            "NOT": 0.85,
+            "AND": 0.95,
+            "OR": 0.4875,
+            "AND NOT": 0.1125,
+            "XOR": 0.2375,
+            "IF": 0.05
+          },
+          "accuracy": 0.875,
+          "complete": 0.4125,
+          "ops": {
+            "A": 1,
+            "B": 1,
+            "NOT": 0.95,
+            "AND": 0.9875,
+            "OR": 0.871875,
+            "AND NOT": 0.76875,
+            "XOR": 0.721875,
+            "IF": 0.7
+          },
+          "domains": {
+            "access": 0.8359375,
+            "devices": 0.8734375,
+            "lights": 0.909375,
+            "stock": 0.88125
+          }
+        },
+        "alternate": {
+          "tables": 0.0765625,
+          "complete_tables": {
+            "A": 0.2,
+            "B": 0.1875,
+            "NOT": 0,
+            "AND": 0.125,
+            "OR": 0.0375,
+            "AND NOT": 0.05,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.54921875,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.659375,
+            "B": 0.66875,
+            "NOT": 0.290625,
+            "AND": 0.55625,
+            "OR": 0.64375,
+            "AND NOT": 0.384375,
+            "XOR": 0.534375,
+            "IF": 0.65625
+          },
+          "domains": {
+            "banking": 0.5453125,
+            "booking": 0.5375,
+            "calendar": 0.503125,
+            "shipping": 0.6109375
+          }
+        },
+        "domains": {
+          "tables": 0.125,
+          "complete_tables": {
+            "A": 0.2,
+            "B": 0.1875,
+            "NOT": 0.05,
+            "AND": 0.225,
+            "OR": 0.2625,
+            "AND NOT": 0.025,
+            "XOR": 0.025,
+            "IF": 0.025
+          },
+          "accuracy": 0.63046875,
+          "complete": 0.053125,
+          "ops": {
+            "A": 0.659375,
+            "B": 0.66875,
+            "NOT": 0.56875,
+            "AND": 0.66875,
+            "OR": 0.79375,
+            "AND NOT": 0.38125,
+            "XOR": 0.6,
+            "IF": 0.703125
+          },
+          "domains": {
+            "banking": 0.6171875,
+            "booking": 0.6796875,
+            "calendar": 0.5203125,
+            "shipping": 0.7046875
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.9825,
+          "both": 0.965,
+          "complete": 0.965
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.46625,
+          "both": 0.1975,
+          "complete": 0.1975
+        },
+        "rooms": {
+          "atomic": 1,
+          "compound": 0.8425,
+          "both": 0.7175,
+          "complete": 0.7175
+        },
+        "control": {
+          "accuracy": 0.98875,
+          "nll": 0.036025992920349574,
+          "brier": 0.018604429665707058,
+          "ece": 0.009813025370240192,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.9875,
+            "permission": 0.9625,
+            "availability": 1,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.94,
+            "stable": 0.98,
+            "false_flip": 0.02,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.965,
+            "stable": 0.99,
+            "false_flip": 0.01,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.68375,
+          "nll": 2.6829634647416727,
+          "brier": 0.5873701123202196,
+          "ece": 0.28785029947757723,
+          "tasks": {
+            "refund": 0.61875,
+            "schedule": 0.6375,
+            "permission": 0.64375,
+            "availability": 0.625,
+            "delivery": 0.89375
+          },
+          "instruction": {
+            "change": 0.31,
+            "stable": 0.75,
+            "false_flip": 0.25,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.26,
+            "stable": 0.58,
+            "false_flip": 0.32,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.285,
+            "stable": 0.665,
+            "false_flip": 0.285,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5520833333333334,
+          "nll": 3.0695484675579765,
+          "brier": 0.777468002712214,
+          "ece": 0.3602849952876568,
+          "tasks": {
+            "spatial": 0.475,
+            "membership": 0.671875,
+            "matching": 0.509375
+          },
+          "instruction": {
+            "change": 0.13333333333333333,
+            "stable": 0.35,
+            "false_flip": 0.2833333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.3333333333333333,
+            "stable": 0.44166666666666665,
+            "false_flip": 0.275,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.23333333333333334,
+            "stable": 0.3958333333333333,
+            "false_flip": 0.2791666666666667,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6233333333333333,
+          "nll": 2.529276099386035,
+          "brier": 0.688578541463057,
+          "ece": 0.3434498572349548,
+          "tasks": {
+            "chronology": 0.4,
+            "coreference": 0.96,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.891,
+          "nll": 0.3136458239430899,
+          "brier": 0.16551066737123254,
+          "ece": 0.058589458862940494,
+          "tasks": {
+            "banking": 0.962,
+            "reviews": 0.82
+          }
+        },
+        "unseen": {
+          "accuracy": 0.8036458333333333,
+          "nll": 0.8631348073457277,
+          "brier": 0.336796486774577,
+          "ece": 0.15281755610679587,
+          "tasks": {
+            "studio": 0.734375,
+            "kitchen": 0.9890625,
+            "museum": 0.6875
+          },
+          "edits": {
+            "changed_correct": 0.60625,
+            "stable_correct": 0.6895833333333333,
+            "joint": 0.3729166666666667,
+            "collateral": 0.22916666666666666
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.5640625,
+          "complete_tables": {
+            "A": 1,
+            "B": 0.975,
+            "NOT": 0.875,
+            "AND": 0.9125,
+            "OR": 0.5,
+            "AND NOT": 0.0625,
+            "XOR": 0.075,
+            "IF": 0.1125
+          },
+          "accuracy": 0.8671875,
+          "complete": 0.375,
+          "ops": {
+            "A": 1,
+            "B": 0.99375,
+            "NOT": 0.9625,
+            "AND": 0.978125,
+            "OR": 0.875,
+            "AND NOT": 0.734375,
+            "XOR": 0.659375,
+            "IF": 0.734375
+          },
+          "domains": {
+            "access": 0.84375,
+            "devices": 0.853125,
+            "lights": 0.9015625,
+            "stock": 0.8703125
+          }
+        },
+        "alternate": {
+          "tables": 0.0421875,
+          "complete_tables": {
+            "A": 0.1,
+            "B": 0.1125,
+            "NOT": 0,
+            "AND": 0,
+            "OR": 0.125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.5296875,
+          "complete": 0,
+          "ops": {
+            "A": 0.625,
+            "B": 0.61875,
+            "NOT": 0.4,
+            "AND": 0.378125,
+            "OR": 0.690625,
+            "AND NOT": 0.290625,
+            "XOR": 0.503125,
+            "IF": 0.73125
+          },
+          "domains": {
+            "banking": 0.528125,
+            "booking": 0.5125,
+            "calendar": 0.5,
+            "shipping": 0.578125
+          }
+        },
+        "domains": {
+          "tables": 0.0640625,
+          "complete_tables": {
+            "A": 0.1,
+            "B": 0.1125,
+            "NOT": 0.05,
+            "AND": 0.1125,
+            "OR": 0.1375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.582421875,
+          "complete": 0.021875,
+          "ops": {
+            "A": 0.625,
+            "B": 0.61875,
+            "NOT": 0.540625,
+            "AND": 0.503125,
+            "OR": 0.784375,
+            "AND NOT": 0.3,
+            "XOR": 0.553125,
+            "IF": 0.734375
+          },
+          "domains": {
+            "banking": 0.5734375,
+            "booking": 0.565625,
+            "calendar": 0.5171875,
+            "shipping": 0.6734375
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.985,
+          "both": 0.97,
+          "complete": 0.97
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.48,
+          "both": 0.2125,
+          "complete": 0.2125
+        },
+        "rooms": {
+          "atomic": 0.985,
+          "compound": 0.80375,
+          "both": 0.6275,
+          "complete": 0.625
+        },
+        "control": {
+          "accuracy": 0.97875,
+          "nll": 0.04926689214625088,
+          "brier": 0.03093563642279475,
+          "ece": 0.011106782183051127,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.98125,
+            "permission": 0.9125,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.88,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.95,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.915,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.64375,
+          "nll": 1.609273152416414,
+          "brier": 0.5669729028239234,
+          "ece": 0.2831811683624983,
+          "tasks": {
+            "refund": 0.725,
+            "schedule": 0.7125,
+            "permission": 0.675,
+            "availability": 0.46875,
+            "delivery": 0.6375
+          },
+          "instruction": {
+            "change": 0.08,
+            "stable": 0.84,
+            "false_flip": 0.16,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.13,
+            "stable": 0.65,
+            "false_flip": 0.35,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.105,
+            "stable": 0.745,
+            "false_flip": 0.255,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5677083333333334,
+          "nll": 1.543717915194502,
+          "brier": 0.7099128872235265,
+          "ece": 0.31985836898287134,
+          "tasks": {
+            "spatial": 0.509375,
+            "membership": 0.690625,
+            "matching": 0.503125
+          },
+          "instruction": {
+            "change": 0.26666666666666666,
+            "stable": 0.3416666666666667,
+            "false_flip": 0.4,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.25,
+            "stable": 0.4666666666666667,
+            "false_flip": 0.3,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.25833333333333336,
+            "stable": 0.4041666666666667,
+            "false_flip": 0.35,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5966666666666667,
+          "nll": 2.7154389636924585,
+          "brier": 0.736013124986328,
+          "ece": 0.3550206416845322,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.87,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.9013333333333333,
+          "nll": 0.2643356666473081,
+          "brier": 0.14420055237570184,
+          "ece": 0.04406542013088868,
+          "tasks": {
+            "banking": 0.966,
+            "reviews": 0.8366666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6578125,
+          "nll": 1.4801161697822391,
+          "brier": 0.5694083700207099,
+          "ece": 0.2757738180148105,
+          "tasks": {
+            "studio": 0.5765625,
+            "kitchen": 0.68125,
+            "museum": 0.715625
+          },
+          "edits": {
+            "changed_correct": 0.32708333333333334,
+            "stable_correct": 0.5,
+            "joint": 0.09166666666666666,
+            "collateral": 0.3145833333333333
+          }
+        }
+      }
+    },
+    "balanced": {
+      "17": {
+        "seen": {
+          "tables": 0.58125,
+          "complete_tables": {
+            "A": 1,
+            "B": 0.9875,
+            "NOT": 0.875,
+            "AND": 0.8875,
+            "OR": 0.575,
+            "AND NOT": 0.075,
+            "XOR": 0.2125,
+            "IF": 0.0375
+          },
+          "accuracy": 0.8515625,
+          "complete": 0.346875,
+          "ops": {
+            "A": 1,
+            "B": 0.996875,
+            "NOT": 0.9625,
+            "AND": 0.971875,
+            "OR": 0.878125,
+            "AND NOT": 0.6625,
+            "XOR": 0.696875,
+            "IF": 0.64375
+          },
+          "domains": {
+            "access": 0.815625,
+            "devices": 0.853125,
+            "lights": 0.875,
+            "stock": 0.8625
+          }
+        },
+        "alternate": {
+          "tables": 0.090625,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.2125,
+            "NOT": 0,
+            "AND": 0.15,
+            "OR": 0.1,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0.025
+          },
+          "accuracy": 0.546484375,
+          "complete": 0,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.6875,
+            "NOT": 0.30625,
+            "AND": 0.559375,
+            "OR": 0.653125,
+            "AND NOT": 0.3375,
+            "XOR": 0.534375,
+            "IF": 0.621875
+          },
+          "domains": {
+            "banking": 0.5734375,
+            "booking": 0.5296875,
+            "calendar": 0.528125,
+            "shipping": 0.5546875
+          }
+        },
+        "domains": {
+          "tables": 0.125,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.2125,
+            "NOT": 0.05,
+            "AND": 0.3,
+            "OR": 0.1375,
+            "AND NOT": 0.0375,
+            "XOR": 0.0125,
+            "IF": 0.025
+          },
+          "accuracy": 0.613671875,
+          "complete": 0.028125,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.6875,
+            "NOT": 0.534375,
+            "AND": 0.68125,
+            "OR": 0.715625,
+            "AND NOT": 0.36875,
+            "XOR": 0.553125,
+            "IF": 0.696875
+          },
+          "domains": {
+            "banking": 0.6265625,
+            "booking": 0.65,
+            "calendar": 0.5328125,
+            "shipping": 0.6453125
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.97375,
+          "both": 0.9475,
+          "complete": 0.9475
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.49125,
+          "both": 0.2325,
+          "complete": 0.2325
+        },
+        "rooms": {
+          "atomic": 0.99375,
+          "compound": 0.865,
+          "both": 0.7475,
+          "complete": 0.7425
+        },
+        "control": {
+          "accuracy": 0.97375,
+          "nll": 0.06363979043135,
+          "brier": 0.0368359959615613,
+          "ece": 0.016652262881398212,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.88125,
+            "availability": 0.99375,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.85,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.94,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.895,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.66875,
+          "nll": 2.0693032118365213,
+          "brier": 0.5707693198493549,
+          "ece": 0.2798536132276058,
+          "tasks": {
+            "refund": 0.7625,
+            "schedule": 0.6875,
+            "permission": 0.66875,
+            "availability": 0.575,
+            "delivery": 0.65
+          },
+          "instruction": {
+            "change": 0.29,
+            "stable": 0.72,
+            "false_flip": 0.28,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.23,
+            "stable": 0.67,
+            "false_flip": 0.27,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.26,
+            "stable": 0.695,
+            "false_flip": 0.275,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.55625,
+          "nll": 2.6155044916496117,
+          "brier": 0.6960708572436869,
+          "ece": 0.2911007013792793,
+          "tasks": {
+            "spatial": 0.61875,
+            "membership": 0.540625,
+            "matching": 0.509375
+          },
+          "instruction": {
+            "change": 0.15,
+            "stable": 0.4583333333333333,
+            "false_flip": 0.20833333333333334,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.18333333333333332,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.25,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.16666666666666666,
+            "stable": 0.44583333333333336,
+            "false_flip": 0.22916666666666666,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6033333333333333,
+          "nll": 3.040708970917164,
+          "brier": 0.7345471408754133,
+          "ece": 0.362484566171964,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.89,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8846666666666667,
+          "nll": 0.354681938324094,
+          "brier": 0.17599463901807783,
+          "ece": 0.06685080558061604,
+          "tasks": {
+            "banking": 0.956,
+            "reviews": 0.8133333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.8104166666666667,
+          "nll": 1.087343375030016,
+          "brier": 0.35029494114839366,
+          "ece": 0.16182289998978377,
+          "tasks": {
+            "studio": 0.7421875,
+            "kitchen": 0.9390625,
+            "museum": 0.75
+          },
+          "edits": {
+            "changed_correct": 0.6145833333333334,
+            "stable_correct": 0.6729166666666667,
+            "joint": 0.3145833333333333,
+            "collateral": 0.28125
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.5828125,
+          "complete_tables": {
+            "A": 0.9875,
+            "B": 0.9875,
+            "NOT": 0.875,
+            "AND": 0.925,
+            "OR": 0.525,
+            "AND NOT": 0.0875,
+            "XOR": 0.25,
+            "IF": 0.025
+          },
+          "accuracy": 0.85234375,
+          "complete": 0.3,
+          "ops": {
+            "A": 0.996875,
+            "B": 0.996875,
+            "NOT": 0.9625,
+            "AND": 0.98125,
+            "OR": 0.86875,
+            "AND NOT": 0.628125,
+            "XOR": 0.71875,
+            "IF": 0.665625
+          },
+          "domains": {
+            "access": 0.803125,
+            "devices": 0.85,
+            "lights": 0.8921875,
+            "stock": 0.8640625
+          }
+        },
+        "alternate": {
+          "tables": 0.078125,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.175,
+            "NOT": 0,
+            "AND": 0.125,
+            "OR": 0.0625,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0.025
+          },
+          "accuracy": 0.5453125,
+          "complete": 0,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.66875,
+            "NOT": 0.275,
+            "AND": 0.5625,
+            "OR": 0.671875,
+            "AND NOT": 0.321875,
+            "XOR": 0.5375,
+            "IF": 0.653125
+          },
+          "domains": {
+            "banking": 0.5484375,
+            "booking": 0.5421875,
+            "calendar": 0.50625,
+            "shipping": 0.584375
+          }
+        },
+        "domains": {
+          "tables": 0.115625,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.175,
+            "NOT": 0.05,
+            "AND": 0.2375,
+            "OR": 0.1625,
+            "AND NOT": 0,
+            "XOR": 0.05,
+            "IF": 0.025
+          },
+          "accuracy": 0.610546875,
+          "complete": 0.01875,
+          "ops": {
+            "A": 0.671875,
+            "B": 0.66875,
+            "NOT": 0.575,
+            "AND": 0.659375,
+            "OR": 0.728125,
+            "AND NOT": 0.3125,
+            "XOR": 0.609375,
+            "IF": 0.659375
+          },
+          "domains": {
+            "banking": 0.6015625,
+            "booking": 0.6703125,
+            "calendar": 0.5140625,
+            "shipping": 0.65625
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.9825,
+          "both": 0.965,
+          "complete": 0.965
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.4625,
+          "both": 0.1925,
+          "complete": 0.1925
+        },
+        "rooms": {
+          "atomic": 1,
+          "compound": 0.84375,
+          "both": 0.7175,
+          "complete": 0.7175
+        },
+        "control": {
+          "accuracy": 0.98875,
+          "nll": 0.039838119039231824,
+          "brier": 0.020943026749150134,
+          "ece": 0.009374782592058177,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.9875,
+            "permission": 0.9625,
+            "availability": 1,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.94,
+            "stable": 0.98,
+            "false_flip": 0.02,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.965,
+            "stable": 0.99,
+            "false_flip": 0.01,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.6775,
+          "nll": 2.6015958807005117,
+          "brier": 0.597172903890365,
+          "ece": 0.29168031394481664,
+          "tasks": {
+            "refund": 0.60625,
+            "schedule": 0.625,
+            "permission": 0.65,
+            "availability": 0.625,
+            "delivery": 0.88125
+          },
+          "instruction": {
+            "change": 0.31,
+            "stable": 0.73,
+            "false_flip": 0.27,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.25,
+            "stable": 0.56,
+            "false_flip": 0.34,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.28,
+            "stable": 0.645,
+            "false_flip": 0.305,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5541666666666667,
+          "nll": 3.0072170917376106,
+          "brier": 0.7652332713682738,
+          "ece": 0.3555255187054475,
+          "tasks": {
+            "spatial": 0.471875,
+            "membership": 0.684375,
+            "matching": 0.50625
+          },
+          "instruction": {
+            "change": 0.14166666666666666,
+            "stable": 0.35,
+            "false_flip": 0.2833333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.36666666666666664,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.26666666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.25416666666666665,
+            "stable": 0.39166666666666666,
+            "false_flip": 0.275,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.62,
+          "nll": 2.524781818772695,
+          "brier": 0.6890466215758252,
+          "ece": 0.34320052464803064,
+          "tasks": {
+            "chronology": 0.39,
+            "coreference": 0.96,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8893333333333333,
+          "nll": 0.31183525371798587,
+          "brier": 0.16456658896917742,
+          "ece": 0.060232510487238544,
+          "tasks": {
+            "banking": 0.962,
+            "reviews": 0.8166666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.7921875,
+          "nll": 0.8797602254821578,
+          "brier": 0.35086286111575316,
+          "ece": 0.15327721784512202,
+          "tasks": {
+            "studio": 0.7609375,
+            "kitchen": 0.9390625,
+            "museum": 0.6765625
+          },
+          "edits": {
+            "changed_correct": 0.58125,
+            "stable_correct": 0.6520833333333333,
+            "joint": 0.30625,
+            "collateral": 0.2833333333333333
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.5609375,
+          "complete_tables": {
+            "A": 1,
+            "B": 0.9625,
+            "NOT": 0.875,
+            "AND": 0.8875,
+            "OR": 0.475,
+            "AND NOT": 0.075,
+            "XOR": 0.0875,
+            "IF": 0.125
+          },
+          "accuracy": 0.83671875,
+          "complete": 0.23125,
+          "ops": {
+            "A": 1,
+            "B": 0.990625,
+            "NOT": 0.9625,
+            "AND": 0.971875,
+            "OR": 0.859375,
+            "AND NOT": 0.546875,
+            "XOR": 0.66875,
+            "IF": 0.69375
+          },
+          "domains": {
+            "access": 0.78125,
+            "devices": 0.8328125,
+            "lights": 0.871875,
+            "stock": 0.8609375
+          }
+        },
+        "alternate": {
+          "tables": 0.0421875,
+          "complete_tables": {
+            "A": 0.0875,
+            "B": 0.1125,
+            "NOT": 0,
+            "AND": 0,
+            "OR": 0.125,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.521875,
+          "complete": 0,
+          "ops": {
+            "A": 0.6125,
+            "B": 0.6125,
+            "NOT": 0.40625,
+            "AND": 0.359375,
+            "OR": 0.690625,
+            "AND NOT": 0.253125,
+            "XOR": 0.5,
+            "IF": 0.740625
+          },
+          "domains": {
+            "banking": 0.528125,
+            "booking": 0.4953125,
+            "calendar": 0.496875,
+            "shipping": 0.5671875
+          }
+        },
+        "domains": {
+          "tables": 0.0625,
+          "complete_tables": {
+            "A": 0.0875,
+            "B": 0.1125,
+            "NOT": 0.05,
+            "AND": 0.0875,
+            "OR": 0.15,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.571875,
+          "complete": 0,
+          "ops": {
+            "A": 0.6125,
+            "B": 0.6125,
+            "NOT": 0.540625,
+            "AND": 0.46875,
+            "OR": 0.7875,
+            "AND NOT": 0.2625,
+            "XOR": 0.55625,
+            "IF": 0.734375
+          },
+          "domains": {
+            "banking": 0.5640625,
+            "booking": 0.55625,
+            "calendar": 0.5078125,
+            "shipping": 0.659375
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.98125,
+          "both": 0.9625,
+          "complete": 0.9625
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.4725,
+          "both": 0.1975,
+          "complete": 0.1975
+        },
+        "rooms": {
+          "atomic": 0.98625,
+          "compound": 0.805,
+          "both": 0.635,
+          "complete": 0.6325
+        },
+        "control": {
+          "accuracy": 0.97875,
+          "nll": 0.050955255963756815,
+          "brier": 0.0310642873210923,
+          "ece": 0.009230742231011375,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.98125,
+            "permission": 0.9125,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.88,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.95,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.915,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.64875,
+          "nll": 1.5953260117823722,
+          "brier": 0.5659401869856584,
+          "ece": 0.2790796709060669,
+          "tasks": {
+            "refund": 0.725,
+            "schedule": 0.7125,
+            "permission": 0.675,
+            "availability": 0.48125,
+            "delivery": 0.65
+          },
+          "instruction": {
+            "change": 0.08,
+            "stable": 0.85,
+            "false_flip": 0.15,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.15,
+            "stable": 0.65,
+            "false_flip": 0.35,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.115,
+            "stable": 0.75,
+            "false_flip": 0.25,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5729166666666666,
+          "nll": 1.4952534343937658,
+          "brier": 0.7057419199669474,
+          "ece": 0.31455439285685616,
+          "tasks": {
+            "spatial": 0.50625,
+            "membership": 0.696875,
+            "matching": 0.515625
+          },
+          "instruction": {
+            "change": 0.275,
+            "stable": 0.35833333333333334,
+            "false_flip": 0.36666666666666664,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.25,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.2833333333333333,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.2625,
+            "stable": 0.42083333333333334,
+            "false_flip": 0.325,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5966666666666667,
+          "nll": 2.6992335450238722,
+          "brier": 0.7424808002488121,
+          "ece": 0.3626437817017237,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.87,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.897,
+          "nll": 0.2644109440914948,
+          "brier": 0.1443950966773698,
+          "ece": 0.0454602005084356,
+          "tasks": {
+            "banking": 0.964,
+            "reviews": 0.83
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6578125,
+          "nll": 1.4685694161894374,
+          "brier": 0.5744429004665782,
+          "ece": 0.2769302587024868,
+          "tasks": {
+            "studio": 0.5734375,
+            "kitchen": 0.6765625,
+            "museum": 0.7234375
+          },
+          "edits": {
+            "changed_correct": 0.31875,
+            "stable_correct": 0.50625,
+            "joint": 0.08958333333333333,
+            "collateral": 0.30833333333333335
+          }
+        }
+      }
+    },
+    "v62": {
+      "17": {
+        "seen": {
+          "tables": 0.6,
+          "complete_tables": {
+            "A": 0.9875,
+            "B": 0.9875,
+            "NOT": 0.9125,
+            "AND": 0.9375,
+            "OR": 0.6125,
+            "AND NOT": 0.0875,
+            "XOR": 0.175,
+            "IF": 0.1
+          },
+          "accuracy": 0.860546875,
+          "complete": 0.346875,
+          "ops": {
+            "A": 0.996875,
+            "B": 0.996875,
+            "NOT": 0.971875,
+            "AND": 0.984375,
+            "OR": 0.890625,
+            "AND NOT": 0.696875,
+            "XOR": 0.678125,
+            "IF": 0.66875
+          },
+          "domains": {
+            "access": 0.828125,
+            "devices": 0.8515625,
+            "lights": 0.875,
+            "stock": 0.8875
+          }
+        },
+        "alternate": {
+          "tables": 0.096875,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.225,
+            "NOT": 0,
+            "AND": 0.1625,
+            "OR": 0.1125,
+            "AND NOT": 0.025,
+            "XOR": 0,
+            "IF": 0.025
+          },
+          "accuracy": 0.55390625,
+          "complete": 0,
+          "ops": {
+            "A": 0.678125,
+            "B": 0.696875,
+            "NOT": 0.3125,
+            "AND": 0.5625,
+            "OR": 0.653125,
+            "AND NOT": 0.35625,
+            "XOR": 0.540625,
+            "IF": 0.63125
+          },
+          "domains": {
+            "banking": 0.5765625,
+            "booking": 0.5421875,
+            "calendar": 0.5421875,
+            "shipping": 0.5546875
+          }
+        },
+        "domains": {
+          "tables": 0.134375,
+          "complete_tables": {
+            "A": 0.225,
+            "B": 0.225,
+            "NOT": 0.05,
+            "AND": 0.3125,
+            "OR": 0.1625,
+            "AND NOT": 0.0375,
+            "XOR": 0.0125,
+            "IF": 0.05
+          },
+          "accuracy": 0.625,
+          "complete": 0.03125,
+          "ops": {
+            "A": 0.678125,
+            "B": 0.696875,
+            "NOT": 0.5375,
+            "AND": 0.6875,
+            "OR": 0.746875,
+            "AND NOT": 0.3875,
+            "XOR": 0.5625,
+            "IF": 0.703125
+          },
+          "domains": {
+            "banking": 0.6390625,
+            "booking": 0.6671875,
+            "calendar": 0.540625,
+            "shipping": 0.653125
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.9675,
+          "both": 0.935,
+          "complete": 0.935
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.49375,
+          "both": 0.2375,
+          "complete": 0.2375
+        },
+        "rooms": {
+          "atomic": 0.9925,
+          "compound": 0.86625,
+          "both": 0.75,
+          "complete": 0.745
+        },
+        "control": {
+          "accuracy": 0.97375,
+          "nll": 0.06485718544958088,
+          "brier": 0.038080683930347206,
+          "ece": 0.017448448762297637,
+          "tasks": {
+            "refund": 1,
+            "schedule": 1,
+            "permission": 0.88125,
+            "availability": 0.99375,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.85,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.94,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.895,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.66625,
+          "nll": 2.065037464775297,
+          "brier": 0.583981155642847,
+          "ece": 0.28596858605742453,
+          "tasks": {
+            "refund": 0.7625,
+            "schedule": 0.69375,
+            "permission": 0.65625,
+            "availability": 0.575,
+            "delivery": 0.64375
+          },
+          "instruction": {
+            "change": 0.33,
+            "stable": 0.72,
+            "false_flip": 0.28,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.23,
+            "stable": 0.64,
+            "false_flip": 0.28,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.28,
+            "stable": 0.68,
+            "false_flip": 0.28,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5604166666666667,
+          "nll": 2.5766491514455,
+          "brier": 0.6944388164416948,
+          "ece": 0.28690649239967264,
+          "tasks": {
+            "spatial": 0.621875,
+            "membership": 0.553125,
+            "matching": 0.50625
+          },
+          "instruction": {
+            "change": 0.19166666666666668,
+            "stable": 0.44166666666666665,
+            "false_flip": 0.21666666666666667,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.20833333333333334,
+            "stable": 0.44166666666666665,
+            "false_flip": 0.21666666666666667,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.2,
+            "stable": 0.44166666666666665,
+            "false_flip": 0.21666666666666667,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6033333333333333,
+          "nll": 2.944643476194457,
+          "brier": 0.7322943050956588,
+          "ece": 0.3540625097354253,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.89,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8836666666666666,
+          "nll": 0.3528087314088291,
+          "brier": 0.17544915123127225,
+          "ece": 0.06937279121081033,
+          "tasks": {
+            "banking": 0.954,
+            "reviews": 0.8133333333333334
+          }
+        },
+        "unseen": {
+          "accuracy": 0.8119791666666667,
+          "nll": 0.9915762398258082,
+          "brier": 0.3545592416447203,
+          "ece": 0.17437968319281932,
+          "tasks": {
+            "studio": 0.75,
+            "kitchen": 0.9359375,
+            "museum": 0.75
+          },
+          "edits": {
+            "changed_correct": 0.6229166666666667,
+            "stable_correct": 0.6708333333333333,
+            "joint": 0.3145833333333333,
+            "collateral": 0.2833333333333333
+          }
+        }
+      },
+      "29": {
+        "seen": {
+          "tables": 0.6,
+          "complete_tables": {
+            "A": 0.9875,
+            "B": 0.9875,
+            "NOT": 0.8875,
+            "AND": 0.975,
+            "OR": 0.55,
+            "AND NOT": 0.1375,
+            "XOR": 0.225,
+            "IF": 0.05
+          },
+          "accuracy": 0.86796875,
+          "complete": 0.359375,
+          "ops": {
+            "A": 0.996875,
+            "B": 0.996875,
+            "NOT": 0.96875,
+            "AND": 0.99375,
+            "OR": 0.878125,
+            "AND NOT": 0.709375,
+            "XOR": 0.7125,
+            "IF": 0.6875
+          },
+          "domains": {
+            "access": 0.828125,
+            "devices": 0.8640625,
+            "lights": 0.8984375,
+            "stock": 0.88125
+          }
+        },
+        "alternate": {
+          "tables": 0.0796875,
+          "complete_tables": {
+            "A": 0.2,
+            "B": 0.2,
+            "NOT": 0,
+            "AND": 0.1375,
+            "OR": 0.05,
+            "AND NOT": 0.0125,
+            "XOR": 0,
+            "IF": 0.0375
+          },
+          "accuracy": 0.551171875,
+          "complete": 0.003125,
+          "ops": {
+            "A": 0.665625,
+            "B": 0.68125,
+            "NOT": 0.2875,
+            "AND": 0.565625,
+            "OR": 0.65625,
+            "AND NOT": 0.34375,
+            "XOR": 0.5375,
+            "IF": 0.671875
+          },
+          "domains": {
+            "banking": 0.55,
+            "booking": 0.55,
+            "calendar": 0.5109375,
+            "shipping": 0.59375
+          }
+        },
+        "domains": {
+          "tables": 0.128125,
+          "complete_tables": {
+            "A": 0.2,
+            "B": 0.2,
+            "NOT": 0.05,
+            "AND": 0.2375,
+            "OR": 0.2625,
+            "AND NOT": 0,
+            "XOR": 0.025,
+            "IF": 0.05
+          },
+          "accuracy": 0.63125,
+          "complete": 0.05,
+          "ops": {
+            "A": 0.665625,
+            "B": 0.68125,
+            "NOT": 0.584375,
+            "AND": 0.671875,
+            "OR": 0.790625,
+            "AND NOT": 0.359375,
+            "XOR": 0.6125,
+            "IF": 0.684375
+          },
+          "domains": {
+            "banking": 0.6046875,
+            "booking": 0.684375,
+            "calendar": 0.534375,
+            "shipping": 0.7015625
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.98,
+          "both": 0.96,
+          "complete": 0.96
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.46125,
+          "both": 0.19,
+          "complete": 0.19
+        },
+        "rooms": {
+          "atomic": 1,
+          "compound": 0.84,
+          "both": 0.7125,
+          "complete": 0.7125
+        },
+        "control": {
+          "accuracy": 0.98875,
+          "nll": 0.03776193017038492,
+          "brier": 0.018615671629415208,
+          "ece": 0.009250009879469862,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.9875,
+            "permission": 0.9625,
+            "availability": 1,
+            "delivery": 0.99375
+          },
+          "instruction": {
+            "change": 0.94,
+            "stable": 0.98,
+            "false_flip": 0.02,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.99,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.965,
+            "stable": 0.99,
+            "false_flip": 0.01,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.6725,
+          "nll": 2.5475841578445437,
+          "brier": 0.6082508917673556,
+          "ece": 0.2936381068825722,
+          "tasks": {
+            "refund": 0.6125,
+            "schedule": 0.625,
+            "permission": 0.65625,
+            "availability": 0.625,
+            "delivery": 0.84375
+          },
+          "instruction": {
+            "change": 0.32,
+            "stable": 0.72,
+            "false_flip": 0.28,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.26,
+            "stable": 0.51,
+            "false_flip": 0.39,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.29,
+            "stable": 0.615,
+            "false_flip": 0.335,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5541666666666667,
+          "nll": 2.9184534012075627,
+          "brier": 0.7497998310450585,
+          "ece": 0.34606443264832104,
+          "tasks": {
+            "spatial": 0.471875,
+            "membership": 0.68125,
+            "matching": 0.509375
+          },
+          "instruction": {
+            "change": 0.13333333333333333,
+            "stable": 0.36666666666666664,
+            "false_flip": 0.26666666666666666,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.35,
+            "stable": 0.43333333333333335,
+            "false_flip": 0.275,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.24166666666666667,
+            "stable": 0.4,
+            "false_flip": 0.2708333333333333,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.6266666666666667,
+          "nll": 2.4178885916590356,
+          "brier": 0.684658228572745,
+          "ece": 0.3369391024112701,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.96,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.8899999999999999,
+          "nll": 0.3074467825591844,
+          "brier": 0.16323581546258165,
+          "ece": 0.056619268159071576,
+          "tasks": {
+            "banking": 0.96,
+            "reviews": 0.82
+          }
+        },
+        "unseen": {
+          "accuracy": 0.7770833333333333,
+          "nll": 0.8298808825423296,
+          "brier": 0.3578530671631293,
+          "ece": 0.1544957797663907,
+          "tasks": {
+            "studio": 0.734375,
+            "kitchen": 0.94375,
+            "museum": 0.653125
+          },
+          "edits": {
+            "changed_correct": 0.55,
+            "stable_correct": 0.65625,
+            "joint": 0.3125,
+            "collateral": 0.24583333333333332
+          }
+        }
+      },
+      "43": {
+        "seen": {
+          "tables": 0.5859375,
+          "complete_tables": {
+            "A": 1,
+            "B": 0.9875,
+            "NOT": 0.8875,
+            "AND": 0.9375,
+            "OR": 0.4625,
+            "AND NOT": 0.1125,
+            "XOR": 0.1125,
+            "IF": 0.1875
+          },
+          "accuracy": 0.854296875,
+          "complete": 0.3,
+          "ops": {
+            "A": 1,
+            "B": 0.996875,
+            "NOT": 0.965625,
+            "AND": 0.984375,
+            "OR": 0.85625,
+            "AND NOT": 0.646875,
+            "XOR": 0.675,
+            "IF": 0.709375
+          },
+          "domains": {
+            "access": 0.809375,
+            "devices": 0.8359375,
+            "lights": 0.896875,
+            "stock": 0.875
+          }
+        },
+        "alternate": {
+          "tables": 0.046875,
+          "complete_tables": {
+            "A": 0.1,
+            "B": 0.125,
+            "NOT": 0,
+            "AND": 0,
+            "OR": 0.1375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0.0125
+          },
+          "accuracy": 0.528515625,
+          "complete": 0,
+          "ops": {
+            "A": 0.628125,
+            "B": 0.621875,
+            "NOT": 0.4,
+            "AND": 0.371875,
+            "OR": 0.703125,
+            "AND NOT": 0.2625,
+            "XOR": 0.5,
+            "IF": 0.740625
+          },
+          "domains": {
+            "banking": 0.5328125,
+            "booking": 0.503125,
+            "calendar": 0.5015625,
+            "shipping": 0.5765625
+          }
+        },
+        "domains": {
+          "tables": 0.0640625,
+          "complete_tables": {
+            "A": 0.1,
+            "B": 0.125,
+            "NOT": 0.05,
+            "AND": 0.1,
+            "OR": 0.1375,
+            "AND NOT": 0,
+            "XOR": 0,
+            "IF": 0
+          },
+          "accuracy": 0.576953125,
+          "complete": 0,
+          "ops": {
+            "A": 0.628125,
+            "B": 0.621875,
+            "NOT": 0.540625,
+            "AND": 0.4875,
+            "OR": 0.784375,
+            "AND NOT": 0.2625,
+            "XOR": 0.55625,
+            "IF": 0.734375
+          },
+          "domains": {
+            "banking": 0.571875,
+            "booking": 0.5578125,
+            "calendar": 0.5140625,
+            "shipping": 0.6640625
+          }
+        },
+        "pairs": {
+          "atomic": 1,
+          "compound": 0.9775,
+          "both": 0.955,
+          "complete": 0.955
+        },
+        "nested": {
+          "atomic": 1,
+          "compound": 0.48125,
+          "both": 0.2175,
+          "complete": 0.2175
+        },
+        "rooms": {
+          "atomic": 0.9775,
+          "compound": 0.81375,
+          "both": 0.655,
+          "complete": 0.6475
+        },
+        "control": {
+          "accuracy": 0.9775,
+          "nll": 0.054888821450397675,
+          "brier": 0.03327926367307251,
+          "ece": 0.01801254548132419,
+          "tasks": {
+            "refund": 1,
+            "schedule": 0.98125,
+            "permission": 0.90625,
+            "availability": 1,
+            "delivery": 1
+          },
+          "instruction": {
+            "change": 0.86,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.96,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.91,
+            "stable": 1,
+            "false_flip": 0,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "reword": {
+          "accuracy": 0.65,
+          "nll": 1.5761767491932805,
+          "brier": 0.5625781200316926,
+          "ece": 0.2747525319457054,
+          "tasks": {
+            "refund": 0.71875,
+            "schedule": 0.71875,
+            "permission": 0.675,
+            "availability": 0.46875,
+            "delivery": 0.66875
+          },
+          "instruction": {
+            "change": 0.09,
+            "stable": 0.85,
+            "false_flip": 0.14,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "definition": {
+            "change": 0.14,
+            "stable": 0.65,
+            "false_flip": 0.35,
+            "n_change": 100,
+            "n_stable": 100
+          },
+          "all": {
+            "change": 0.115,
+            "stable": 0.75,
+            "false_flip": 0.245,
+            "n_change": 200,
+            "n_stable": 200
+          }
+        },
+        "transfer": {
+          "accuracy": 0.5760416666666667,
+          "nll": 1.4732105071183248,
+          "brier": 0.6982063331442933,
+          "ece": 0.30616198206941286,
+          "tasks": {
+            "spatial": 0.521875,
+            "membership": 0.696875,
+            "matching": 0.509375
+          },
+          "instruction": {
+            "change": 0.275,
+            "stable": 0.36666666666666664,
+            "false_flip": 0.375,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "definition": {
+            "change": 0.24166666666666667,
+            "stable": 0.48333333333333334,
+            "false_flip": 0.2916666666666667,
+            "n_change": 120,
+            "n_stable": 120
+          },
+          "all": {
+            "change": 0.25833333333333336,
+            "stable": 0.425,
+            "false_flip": 0.3333333333333333,
+            "n_change": 240,
+            "n_stable": 240
+          }
+        },
+        "legacy": {
+          "accuracy": 0.5966666666666667,
+          "nll": 2.5832549492842554,
+          "brier": 0.7387907363343326,
+          "ece": 0.3612690792481104,
+          "tasks": {
+            "chronology": 0.41,
+            "coreference": 0.87,
+            "consistency": 0.51
+          }
+        },
+        "real": {
+          "accuracy": 0.9033333333333333,
+          "nll": 0.262054112749776,
+          "brier": 0.14325789558817115,
+          "ece": 0.04592207318544393,
+          "tasks": {
+            "banking": 0.97,
+            "reviews": 0.8366666666666667
+          }
+        },
+        "unseen": {
+          "accuracy": 0.6447916666666667,
+          "nll": 1.4938308429084095,
+          "brier": 0.5871106650993828,
+          "ece": 0.285032631115367,
+          "tasks": {
+            "studio": 0.5765625,
+            "kitchen": 0.6546875,
+            "museum": 0.703125
+          },
+          "edits": {
+            "changed_correct": 0.3,
+            "stable_correct": 0.49166666666666664,
+            "joint": 0.09375,
+            "collateral": 0.3145833333333333
+          }
+        }
+      }
+    }
+  }
+}

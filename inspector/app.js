@@ -183,9 +183,9 @@ async function init(){
     const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
     const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
-    const version = location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
+    const version = location.hash==='#v62' ? (i?'v6.2':'v6.1') : location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
     const v6 = version+' · Joint · 17'
-    choices(select.id,models,models.indexOf(['#v6','#v61'].includes(location.hash) && models.includes(v6) ? v6 : initial))
+    choices(select.id,models,models.indexOf(['#v6','#v61','#v62'].includes(location.hash) && models.includes(v6) ? v6 : initial))
     select.onchange=run
   })
   choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n))
@@ -196,7 +196,7 @@ async function init(){
   document.querySelector('form').onsubmit=e=>{e.preventDefault();run()}
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
-  if(location.hash==='#v61')$('example').selectedIndex=6
+  if(['#v61','#v62'].includes(location.hash))$('example').selectedIndex=6
   preset()
   run()
 }

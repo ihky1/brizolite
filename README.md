@@ -104,15 +104,18 @@ questions, so two atomic checks stay identical.
 | Nano v6.1 control | 17.0M | 57.76% | 10.73% | 54.39% | 0% |
 | **Nano v6.1 Joint** | **17.0M** | **61.05%** | **10.05%** | **54.24%** | **2.50%** |
 | Nano v6.1 Reader | 17.0M | 53.54% | 3.85% | 51.93% | 0.62% |
+| Nano v6.2 Mixed Joint | 17.0M | 61.60% | 11.04% | 54.67% | 3.85% |
+| **Nano v6.2 Joint** | **17.0M** | **61.11%** | **10.89%** | **54.45%** | **2.71%** |
+| Nano v6.2 Reader | 17.0M | 53.84% | 3.59% | 52.08% | 0.42% |
 | [DistilBERT MNLI](https://huggingface.co/typeform/distilbert-base-uncased-mnli) | 67.0M | 59.84% | 3.75% | 60.08% | 7.50% |
 | [MiniLM2 NLI](https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768) | 82.1M | 61.25% | 5.31% | 59.69% | 0% |
 
-**What we learned.** Joint v6.1 got close to MiniLM2 on the original wording
-with about one fifth as many parameters. It lost 6.81 percentage points when
-we rephrased the rules. Even the best Nano configuration solved only about
-one in ten full tables. The next priorities are binding each state to the
-correct object, handling negation and keeping decisions stable across equivalent
-questions. Parameter count alone does not establish a speed advantage.
+**What we learned.** Joint v6.2 solved 10.89% of full tables, up from
+10.05% in v6.1. The simpler Mixed control solved 11.04%. All three still
+fall below the per-operator majority baseline on individual answers.
+Rephrasing questions costs Joint v6.2 about 6.7 percentage points.
+MiniLM2 and DistilBERT handle these wording changes better, while Joint
+solves more complete tables on the original wording.
 
 Nano results average three seeds. Nano saw related synthetic examples during
 training. The two public NLI checkpoints were evaluated zero-shot. We supplied
@@ -124,6 +127,30 @@ design references only. No scores are inferred for them.
 
 [Protocol and breakdown](docs/NANO_V61.md) · [NLI evaluation](experiments/nli61.py) · [Pinned revisions and scores](checkpoints/nano-v61/nli.json)
 
+### Response time
+
+Warm CPU inference on Apple M1 with two PyTorch threads. Each cell gives
+**median / p95 in milliseconds** over 120 requests after 10 warmups.
+We used the same short held-out texts, with one or eight binary questions
+per request. Timings include tokenization and score conversion. They exclude
+loading weights, network calls and Inspector traces. Nano uses seed 17.
+
+| Model | One question | Eight questions together |
+|---|---:|---:|
+| Nano v6.1 Reader | 4.25 / 4.79 | 12.42 / 13.52 |
+| Nano v6.2 Reader | 4.15 / 4.33 | 12.28 / 12.45 |
+| Nano v6.1 Joint | 4.51 / 4.89 | 18.02 / 19.24 |
+| Nano v6.2 Joint | 4.45 / 4.83 | 18.61 / 19.86 |
+| DistilBERT MNLI | 15.23 / 15.95 | 44.09 / 45.92 |
+| MiniLM2 NLI | 15.24 / 16.80 | 45.42 / 48.65 |
+
+The architectures stayed the same across Nano versions. Small differences
+between versions can reflect timing noise. [TypeSafe’s Jev announcement](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
+reports **70–500 ms** end to end for its service. That includes network
+latency and uses a different workload, so a direct speed ratio would mislead.
+
+[Benchmark code](experiments/latency62.py) · [Measurements](checkpoints/nano-v6.2/latency.json)
+
 ## Versioning
 
 A **major** version changes the capability under investigation or how Nano
@@ -134,9 +161,13 @@ at inference would be v7. [Decision rules and examples](docs/VERSIONING.md)
 
 ## Experiments
 
+**Nano v6.2** brought Joint back to 97.50% on held-out light pairs.
+Full tables rose from 43.12% to 59.53% on familiar topics and from
+10.05% to 10.89% on unfamiliar ones. [See the controls and per-rule results](docs/NANO_V62.md).
+
 **Nano v6.1** improved Joint accuracy on held-out vocabularies from 55.08% to
 61.05%. Accuracy on v6’s held-out light pairs fell from 96.25% to 80.12%.
-The original v6 remains the stronger checkpoint for that task. [Read the full report](docs/NANO_V61.md).
+[Read the full report](docs/NANO_V61.md).
 
 ![Nano v5 compared with v4.1 and a matched NLL-only control](docs/nano-v5.svg)
 
@@ -144,6 +175,7 @@ The original v6 remains the stronger checkpoint for that task. [Read the full re
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.2** | Do balanced truth tables and mixed replay improve transfer? | [Report](docs/NANO_V62.md) · [Weights](checkpoints/nano-v6.2/) · [Inspector](http://127.0.0.1:8765/#v62) |
 | **Nano v6.1** | Do new operators transfer across domains? | [Report](docs/NANO_V61.md) · [Weights](checkpoints/nano-v61/) · [Inspector](http://127.0.0.1:8765/#v61) |
 | **Nano v6** | Can the same model combine known facts in unseen pairs? | [Report](docs/NANO_V6.md) · [Weights](checkpoints/nano-v6/) · [Inspector](http://127.0.0.1:8765/#v6) |
 | **Nano v5.1** | Which negation penalties help transfer? | [Report](docs/NANO_V51.md) · [Weights](checkpoints/nano-v51/) · [Kaggle pilot](docs/nano-v51-kaggle.ipynb) |

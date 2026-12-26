@@ -1,0 +1,28 @@
+{
+  "reader": {
+    "parity": {
+      "max_delta": 4.798173904418945e-06,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "structural": {
+      "max_delta": 1.8477439880371094e-06,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "trainable": 1297154
+  },
+  "joint": {
+    "parity": {
+      "max_delta": 1.2078089639544487e-09,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "structural": {
+      "max_delta": 3.42504472385238e-25,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "trainable": 1297345
+  }
+}

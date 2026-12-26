@@ -7,7 +7,7 @@ with v6.1 and keeps the existing release names intact.
 | Change | Version | Example |
 |---|---|---|
 | New capability with its own primary success criterion, or a change to the input/output contract or inference mechanism | Next major | v7 if Nano starts inducing a task from demonstrations at inference |
-| Same research question and inference contract, with a new training or evaluation experiment | Next minor | v6.1 extends composition to new operators and domains. v6.2 could test scope and nested rules |
+| Same research question and inference contract, with a new training or evaluation experiment | Next minor | v6.1 extends composition to new operators and domains. v6.2 tests balanced training on full truth tables |
 | Correction to code or labels that affects reproducibility within the same experiment | Patch | v6.1.1 with the change documented and affected metrics rerun |
 | Another seed, hardware backend, control, model size, documentation or Inspector update | Same version | v6.1 Joint 17M · control · seed 29 |
 

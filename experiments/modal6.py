@@ -26,16 +26,17 @@ def remote(version):
 
 
 def main():
-    version = "61" if sys.argv[1:] == ["61"] else "6"
-    if sys.argv[1:] not in ([],["61"]):
-        raise SystemExit("Expected no arguments or 61")
+    version = sys.argv[1] if len(sys.argv)>1 else "6"
+    if sys.argv[1:] not in ([],["61"],["62"]):
+        raise SystemExit("Expected no arguments, 61 or 62")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
     with ZipFile(bundle,"w",ZIP_DEFLATED,compresslevel=1) as archive:
         for pattern in FILES:
             if pattern.startswith("checkpoints/"):
-                pattern = ("checkpoints/nano-v6/composition/*.safetensors" if version=="61"
+                pattern = ("checkpoints/nano-v61/logic/*.safetensors" if version=="62"
+                           else "checkpoints/nano-v6/composition/*.safetensors" if version=="61"
                            else "checkpoints/nano-v51/both/*.safetensors")
             for file in ROOT.glob(pattern):
                 archive.write(file,file.relative_to(ROOT))
@@ -48,7 +49,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == 13 and z.testzip() is None
+        assert len(z.namelist()) == (19 if version=="62" else 13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 
