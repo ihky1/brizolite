@@ -19,6 +19,7 @@ ETTIN = {
 MODELS = {
     "6.3":("95db7f966a818d1b5715bf60354864a58ae30c64","nano","68c7dc46b7f4daca0dd20b32384265afbf8f5bab069fbfb0d4ef03c8473a7f78"),
     "6.4":("e0249f4c2769705a0b2437b47f5dab44c92d683f","binding","90228cb13d2f00fb8766949726929070b3e05d3755b584c004ffd25ce0388598"),
+    "6.5":("e2f694484bd340f6a462f49a7196778086663081","semantic","80ff748e5db2ec0314fce002494843b4a0c555aebc0ca3365e2369971c786365"),
 }
 
 
@@ -91,10 +92,11 @@ def show(result,as_json):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__,prog="brizolite")
+    parser.add_argument("--version",action="version",version="brizolite 6.5.0")
     parser.add_argument("text",nargs="?")
     parser.add_argument("question",nargs="?")
     parser.add_argument("answers",nargs="*",help="Optional choices, default Yes No")
-    parser.add_argument("--model",choices=MODELS,default="6.4")
+    parser.add_argument("--model",choices=MODELS,default="6.5",help="Nano version (default 6.5)")
     parser.add_argument("--type",choices=("noul","choice","score"))
     parser.add_argument("--json",action="store_true",help="Machine-readable output for a single question")
     parser.add_argument("--offline",action="store_true",help="Require local weights")

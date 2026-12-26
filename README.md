@@ -29,7 +29,7 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 Install with [uv](https://docs.astral.sh/uv/) without cloning the repository.
 
 ```sh
-uv tool install --python 3.12 https://raw.githubusercontent.com/ihky1/brizolite/main/releases/brizolite-6.4.0-py3-none-any.whl
+uv tool install --python 3.12 https://raw.githubusercontent.com/ihky1/brizolite/main/releases/brizolite-6.5.0-py3-none-any.whl
 brizolite
 ```
 
@@ -43,14 +43,14 @@ brizolite "The lamp is on." "What is the lamp status?" On Off
 brizolite --json --model 6.3 "The soup is hot." "Is the soup cold?"
 ```
 
-The default is Nano v6.4 Joint 17M, seed 17. On first use, the CLI downloads
+The default is Nano v6.5 Semantic Joint 17M, seed 17. Yes/No scores use the checkpoint’s calibrated temperature. On first use, the CLI downloads
 the pinned Ettin base from Hugging Face and the tuned parameters from GitHub,
 checks SHA-256 and caches them under `~/.cache/brizolite`. Set `BRIZOLITE_HOME`
 to change this directory. Input stays on your machine. Use `brizolite --download`
 to prepare the cache and `brizolite --offline` to require local inference assets.
 The model scores 2–8 answers. Use `--type score` for ordinal options. Each
 text + question + candidate must fit within 128 tokens. Scores can be confidently
-wrong. [Review the v6.4 tests and limitations](docs/NANO_V64.md).
+wrong. [Review the v6.5 tests and limitations](docs/NANO_V65.md).
 
 ## Nano Inspector
 
@@ -211,13 +211,6 @@ from 57.45% to 59.58%. Answers changed across paraphrases more often
 (24.06% → 27.08%). New task accuracy fell from 54.65% to 51.08%.
 Temperature scaling reduced the new model’s calibration error on the
 phrasing test from 33.61% to 18.92%. [Audit and controls](docs/NANO_V65.md).
-
-Run the local v6.5 checkpoint from this checkout. The published 6.4.0
-wheel still defaults to v6.4.
-
-```sh
-python -m brizolite.cli --model 6.5
-```
 
 **Nano v6.4** improved accuracy on held-out objects from 54.97% to 58.88%.
 A matched control reached 59.04%. New task types fell from 56.04% to 54.65%
