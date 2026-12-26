@@ -88,6 +88,10 @@ async function run(){
 function focusSide(i){
   side=i
   const r=rows[i]
+  const depth=r.paths[0].attention.length,heads=r.paths[0].attention[0].length,width=r.paths[0].vectors[0][0].length
+  if(layer>depth+1)layer=depth
+  choices('head',Array.from({length:heads},(_,j)=>t('Head ','Голова ')+(j+1)),Math.max(0,Math.min(heads-1,$('head').selectedIndex)))
+  document.querySelector('footer').textContent='brizolite Nano · Ettin Encoder · '+depth+t(' layers · ',' шарів · ')+heads+t(' heads · ',' голів · ')+width+t(' dimensions',' вимірів')
   buttons('tabs',['A','B'],i,focusSide)
   $('focus').textContent=request.models[i]
   $('method').textContent={
@@ -97,7 +101,7 @@ function focusSide(i){
   }[r.kind]
   choices('path',r.kind==='joint'?request.options.map(s=>t('Text + question + ','Текст + питання + ')+s):[t('Text','Текст'),...request.options.map(s=>t('Question + ','Питання + ')+s)])
   $('formula').textContent={
-    joint:t('First token + mean vector → 512 dimensions → 352 → one logit.','Перший токен + середній вектор → 512 чисел → 352 → одна оцінка.'),
+    joint:t('First token + mean vector → '+(width*2)+' dimensions → 352 → one logit.','Перший токен + середній вектор → '+(width*2)+' чисел → 352 → одна оцінка.'),
     reader:t('Two queries → two scores → their difference gives the logit.','Два запити → дві оцінки → їхня різниця дає оцінку кандидата.'),
     pooled:t('Two mean vectors, their product and absolute difference → 1024 dimensions → 176 → one logit.','Два середні вектори, їхній добуток та абсолютна різниця → 1024 числа → 176 → одна оцінка.')
   }[r.kind]+t(' Softmax converts logits into probabilities across the given answers. A high probability does not guarantee a correct answer.',' Softmax перетворює оцінки (logits) на частки серед заданих варіантів. Висока частка не гарантує правильності.')
@@ -116,11 +120,12 @@ function draw(){
   const p=rows[side].paths[path]
   buttons('tokens',p.tokens,token,i=>{token=i;draw()})
   ;[...$('tokens').children].forEach((el,i)=>el.append(node('b',p.ids[i])))
-  const layers=['Embedding',1,2,3,4,5,6,7,'Final norm']
+  const layers=['Embedding',...p.attention.map((_,i)=>i+1),'Final norm']
   buttons('layers',layers,layer,i=>{layer=i;draw()})
   const v=p.vectors[layer][token],max=Math.max(...v.map(Math.abs))||1
-  $('vectorName').textContent=p.tokens[token]+' · '+layers[layer]+t(' · 256 dimensions',' · 256 координат')
+  $('vectorName').textContent=p.tokens[token]+' · '+layers[layer]+ ' · '+v.length+t(' dimensions',' координат')
   const c=$('wave'),ctx=c.getContext('2d')
+  c.width=v.length*5
   ctx.clearRect(0,0,c.width,c.height)
   v.forEach((n,j)=>{
     ctx.fillStyle=n>=0?'#cdff32':'#a48aff'
@@ -128,14 +133,14 @@ function draw(){
   })
   $('coord').textContent=t('Scale ±','Шкала ±')+max.toFixed(3)+t(' · green + / violet − · hover over a bar',' · зелений + / фіолетовий − · наведіть на стовпчик')
   c.onpointermove=e=>{
-    const j=Math.min(255,Math.max(0,Math.floor(e.offsetX/c.clientWidth*256)))
+    const j=Math.min(v.length-1,Math.max(0,Math.floor(e.offsetX/c.clientWidth*v.length)))
     $('coord').textContent=t('Dimension ','Координата ')+j+' = '+v[j]
   }
   attention()
 }
 function attention(){
   const r=rows[side],p=r.paths[path],cross=$('mode').selectedIndex-1,h=$('head').selectedIndex
-  const l=Math.max(1,Math.min(7,layer))
+  const l=Math.max(1,Math.min(p.attention.length,layer))
   const names=cross<0?p.tokens:[...r.paths[0].tokens,'∅']
   const values=cross<0?p.attention[l-1][h][token]:r.cross[h][cross]
   $('source').textContent=cross<0?t('Layer ','Шар ')+l+t(' · from token ',' · від токена ')+p.tokens[token]+t(' to every token in this block',' до всіх токенів блоку'):t('Reader · query over the text after final normalization. ∅ is a learned empty vector.','Reader · запит до тексту після Final norm. ∅ — навчений порожній вектор.')
@@ -183,12 +188,11 @@ async function init(){
     const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
     const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
-    const version = location.hash==='#v62' ? (i?'v6.2':'v6.1') : location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
+    const version = location.hash==='#v63' ? (i?'v6.3 68M':'v6.3 17M') : location.hash==='#v62' ? (i?'v6.2':'v6.1') : location.hash==='#v61' ? (i?'v6.1':'v6') : (i?'v6':'v5.1')
     const v6 = version+' · Joint · 17'
-    choices(select.id,models,models.indexOf(['#v6','#v61','#v62'].includes(location.hash) && models.includes(v6) ? v6 : initial))
+    choices(select.id,models,models.indexOf(['#v6','#v61','#v62','#v63'].includes(location.hash) && models.includes(v6) ? v6 : initial))
     select.onchange=run
   })
-  choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n))
   $('head').onchange=$('mode').onchange=attention
   $('path').onchange=choosePath
   $('example').onchange=()=>{preset();run()}
@@ -196,7 +200,7 @@ async function init(){
   document.querySelector('form').onsubmit=e=>{e.preventDefault();run()}
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
-  if(['#v61','#v62'].includes(location.hash))$('example').selectedIndex=6
+  if(['#v61','#v62','#v63'].includes(location.hash))$('example').selectedIndex=6
   preset()
   run()
 }
@@ -251,7 +255,6 @@ function translate(){
   for(const button of $('language').children)button.setAttribute('aria-pressed',button.lang===lang)
   $('add').setAttribute('aria-label',t('Add answer','Додати варіант'))
   for(let i=0;i<2;i++)$('m'+i).setAttribute('aria-label',t('Model ','Модель ')+(i?'B':'A'))
-  choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n),$('head').selectedIndex)
   renderTags()
 }
 function setupControls(){

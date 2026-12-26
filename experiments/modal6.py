@@ -27,14 +27,19 @@ def remote(version):
 
 def main():
     version = sys.argv[1] if len(sys.argv)>1 else "6"
-    if sys.argv[1:] not in ([],["61"],["62"]):
-        raise SystemExit("Expected no arguments, 61 or 62")
+    if sys.argv[1:] not in ([],["61"],["62"],["63"]):
+        raise SystemExit("Expected no arguments, 61, 62 or 63")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
     with ZipFile(bundle,"w",ZIP_DEFLATED,compresslevel=1) as archive:
-        for pattern in FILES:
-            if pattern.startswith("checkpoints/"):
+        patterns = FILES
+        if version=="63":
+            patterns = [f for f in FILES if not f.startswith("checkpoints/")] + [
+                "runs/ettin68/*.json","runs/ettin68/pytorch_model.bin",
+                "checkpoints/nano-v6.2/training.json","checkpoints/nano-v6.2/mixed/joint-*.safetensors"]
+        for pattern in patterns:
+            if version!="63" and pattern.startswith("checkpoints/"):
                 pattern = ("checkpoints/nano-v61/logic/*.safetensors" if version=="62"
                            else "checkpoints/nano-v6/composition/*.safetensors" if version=="61"
                            else "checkpoints/nano-v51/both/*.safetensors")
@@ -49,7 +54,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == (19 if version=="62" else 13) and z.testzip() is None
+        assert len(z.namelist()) == {"63":10,"62":19}.get(version,13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 

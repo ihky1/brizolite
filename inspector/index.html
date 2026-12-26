@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>brizolite · Nano Inspector</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css">
 <main>
-<header><img src="/logo.svg" width="146" alt="brizolite"><small>● &nbsp; LOCAL / 17M</small><div id="language"><button lang="en">EN</button><button lang="uk">UA</button></div></header>
+<header><img src="/logo.svg" width="146" alt="brizolite"><small>● &nbsp; LOCAL / CPU</small><div id="language"><button lang="en">EN</button><button lang="uk">UA</button></div></header>
 <div class="line"><h1>Nano <span>Inspector</span></h1><select id="example" aria-label="Example" data-uk-label="Приклад"><option data-uk="Заперечення">Negation</option><option data-uk="Інше формулювання">Alternative wording</option><option data-uk="Банківський запит">Banking request</option><option data-uk="Тональність">Sentiment</option><option data-uk="Обидві лампи">Both lights</option><option data-uk="Хоча б одна">At least one</option><option data-uk="Банк · XOR">Banking · XOR</option><option data-uk="Банк · IF">Banking · IF</option></select></div>
 <p class="hint" data-uk="Вводьте англійською. Число після назви моделі позначає запуск навчання (seed). NLL — контрольна версія без контрастивних штрафів.">Use English inputs. The number after each model is its training seed. NLL is the control trained without contrastive penalties.</p>
 <form>
@@ -23,7 +23,7 @@
 <p id="raw"></p><div id="tokens"></div>
 <p class="hint" data-uk="Виберіть токен, щоб простежити його вектор і зв’язки. Під токеном вказано ID у словнику. Ġ позначає пробіл.">Select a token to explore its vector and connections. The number below it is its vocabulary ID. Ġ marks a space.</p>
 <h3 data-uk="02 &nbsp; Вектор токена">02 &nbsp; Token vector</h3>
-<p class="hint" data-uk="Embedding — початковий вектор. Кнопки 1–7 показують вихід кожного шару Ettin. Final norm — вектор після нормалізації, який отримує модуль оцінювання.">Start with the embedding, then select layers 1–7 to see how Ettin updates the vector. Final norm shows the normalized vector passed to the scoring head.</p>
+<p class="hint" data-uk="Embedding — початковий вектор. Пронумеровані кнопки показують вихід кожного шару Ettin. Final norm — вектор після нормалізації, який отримує модуль оцінювання.">Start with the embedding, then select each layer to see how Ettin updates the vector. Final norm shows the normalized vector passed to the scoring head.</p>
 <div id="layers"></div><p id="vectorName"></p>
 <canvas id="wave" width="1280" height="180"></canvas><p class="hint" id="coord"></p>
 <h3 data-uk="03 &nbsp; Увага">03 &nbsp; Attention</h3>
@@ -37,5 +37,5 @@
 <article><p data-uk="Натисніть слово, щоб вилучити його й повторити прогноз обох моделей. Зміна у відсоткових пунктах відносно початкового тексту.">Select a word to remove it and run both models again. Changes are shown in percentage points relative to the original text.</p>
 <div id="words"></div><p id="edited"></p><div id="delta" class="grid"></div></article>
 </section>
-<footer data-uk="brizolite Nano &nbsp; / &nbsp; Ettin Encoder · 7 шарів · 4 голови · 256 вимірів">brizolite Nano &nbsp; / &nbsp; Ettin Encoder · 7 layers · 4 heads · 256 dimensions</footer>
+<footer>brizolite Nano · Ettin Encoder</footer>
 </main><script src="/app.js"></script></html>

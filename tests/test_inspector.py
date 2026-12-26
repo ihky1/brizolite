@@ -20,10 +20,12 @@ class InspectorTests(unittest.TestCase):
                     self.assertAlmostEqual(row["probs"][0], ref, places=4)
                 self.assertAlmostEqual(sum(row["probs"]),1,places=5)
                 self.assertEqual(len(row["paths"]),2 if kind=="joint" else 3)
+                layers,heads,width = (19,8,512) if version=="6.3 68M" else (7,4,256)
                 for block in row["paths"]:
-                    self.assertEqual(len(block["vectors"]),9)
-                    self.assertEqual(len(block["vectors"][0][0]),256)
-                    self.assertEqual(len(block["attention"]),7)
+                    self.assertEqual(len(block["vectors"]),layers+2)
+                    self.assertEqual(len(block["vectors"][0][0]),width)
+                    self.assertEqual(len(block["attention"]),layers)
+                    self.assertEqual(len(block["attention"][0]),heads)
                     for head in block["attention"][0]:
                         self.assertAlmostEqual(sum(head[0]),1,places=4)
                 if kind=="reader":

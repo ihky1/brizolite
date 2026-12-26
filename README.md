@@ -151,6 +151,22 @@ latency and uses a different workload, so a direct speed ratio would mislead.
 
 [Benchmark code](experiments/latency62.py) · [Measurements](checkpoints/nano-v6.2/latency.json)
 
+### Scaling Joint from 17M to 68M
+
+Both runs start from pretrained Ettin with a fresh Joint head. They share
+the same examples, order, 600 updates and three seeds. The separate Nano
+continuation starts from v6.2 Mixed and has substantially more prior training.
+
+| Joint | New domains | Full tables | Negation 4/4 | M1 median / p95 | FP32 weights | Peak process RSS |
+|---|---:|---:|---:|---:|---:|---:|
+| 17M | 66.47% | 4.27% | 1.94% | 4.69 / 5.62 ms | 64.8 MiB | 393.6 MiB |
+| 68M | 64.02% | 1.67% | 13.61% | 29.17 / 32.81 ms | 261.3 MiB | 541.2 MiB |
+| Nano continuation 17M | 62.81% | 11.88% | 26.32% | 4.76 / 5.72 ms | 64.8 MiB | 389.5 MiB |
+
+68M improved negation but lost ground on full tables at this budget.
+The Nano continuation reached 68.14% on two facts and 54.77% after adding
+two irrelevant facts. [Protocol, paired intervals and memory measurements](docs/NANO_V63.md)
+
 ## Versioning
 
 A **major** version changes the capability under investigation or how Nano
@@ -175,6 +191,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.3** | Does a larger Joint encoder generalize better? | [Report](docs/NANO_V63.md) · [Weights](checkpoints/nano-v6.3/) · [Inspector](http://127.0.0.1:8765/#v63) |
 | **Nano v6.2** | Do balanced truth tables and mixed replay improve transfer? | [Report](docs/NANO_V62.md) · [Weights](checkpoints/nano-v6.2/) · [Inspector](http://127.0.0.1:8765/#v62) |
 | **Nano v6.1** | Do new operators transfer across domains? | [Report](docs/NANO_V61.md) · [Weights](checkpoints/nano-v61/) · [Inspector](http://127.0.0.1:8765/#v61) |
 | **Nano v6** | Can the same model combine known facts in unseen pairs? | [Report](docs/NANO_V6.md) · [Weights](checkpoints/nano-v6/) · [Inspector](http://127.0.0.1:8765/#v6) |

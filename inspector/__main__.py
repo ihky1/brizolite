@@ -20,7 +20,8 @@ FILES = {"/": HERE/"index.html", "/app.js": HERE/"app.js",
          "/style.css": HERE/"style.css", "/logo.svg": ROOT/"brand/ray/logo.svg",
          "/mark.svg": ROOT/"brand/ray/mark.svg"}
 MODELS = {}
-FOLDERS = {"6.2": "6.2/tables", "6.2 Mixed": "6.2/mixed", "6.2 Balanced": "6.2/balanced",
+FOLDERS = {"6.3 Nano": "6.3/nano", "6.3 17M": "6.3/17m", "6.3 68M": "6.3/68m",
+           "6.2": "6.2/tables", "6.2 Mixed": "6.2/mixed", "6.2 Balanced": "6.2/balanced",
            "6.1": "61/logic", "6.1 Control": "61/control",
            "6": "6/composition", "6 Atomic": "6/atomic",
            "5.1 CPU": "51/cpu", "5.1 MPS": "51/mps", "5.1 Modal": "51/modal",
@@ -31,6 +32,8 @@ FOLDERS = {"6.2": "6.2/tables", "6.2 Mixed": "6.2/mixed", "6.2 Balanced": "6.2/b
 
 def discover():
     for version in (*FOLDERS, "4.1", "4", "3", "2", "1"):
+        if version=="6.3 68M" and not (ROOT/"runs/ettin68/pytorch_model.bin").exists():
+            continue
         folder = FOLDERS.get(version, version.replace(".", ""))
         for path in sorted((ROOT/"checkpoints"/f"nano-v{folder}").glob("*.safetensors")):
             kind, _, seed = path.stem.partition("-")
@@ -44,6 +47,8 @@ discover()
 def load(key):
     version, kind, path = MODELS[key]
     base = str(ROOT/".ettin") if (ROOT/".ettin/config.json").exists() else BASE
+    if version=="6.3 68M":
+        base = str(ROOT/"runs/ettin68")
     if version in ("1", "2"):
         model = Variant(kind, base)
         model.reader.load_state_dict(load_file(path))
