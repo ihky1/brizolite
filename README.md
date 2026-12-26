@@ -22,6 +22,25 @@
 
 The hard part is changing the answer when the **criterion** changes. Our benchmark scores both questions in a pair together, so a model cannot pass by recognizing the topic alone.
 
+## Nano Inspector
+
+From the repository root, after installing the dependencies below, run
+`python -m inspector` and open [localhost:8765](http://127.0.0.1:8765).
+The interface defaults to English. Select UA for Ukrainian. Add answers with Enter or + and remove them with ×. Use English examples for these checkpoints.
+The app uses local `.ettin` weights if present, otherwise the pinned Hugging Face model.
+
+Compare two checkpoints on the same closed set of 2–8 answers. The last
+number in each selector is the training seed. v5 NLL is the matched control.
+Switch A/B to inspect the actual token IDs, 256-dimensional vectors, attention
+rows, logits and probabilities. For Reader, Cross A/B are its two learned
+queries per candidate. Attention alone cannot establish why a decision changed.
+Click a word to rerun both predictions without it.
+
+The time shown covers one CPU `predict()` call, including tokenization.
+It excludes model loading and the separate diagnostic forward pass.
+Treat it as a single observation. Joint has a 128-token limit per combined
+candidate, Reader and Pooled apply the limit separately to each input block.
+
 ## Quickstart
 
 Run from the repository root with Python 3.12 and [uv](https://docs.astral.sh/uv/).
