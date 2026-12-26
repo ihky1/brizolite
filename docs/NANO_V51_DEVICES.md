@@ -10,6 +10,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | [M1 CPU](../checkpoints/nano-v51/cpu/pilot.json) | 0.71 с | 25.76 с | 45.33 с | 71.80 с | 91.8% | 98% |
 | [M1 MPS](../checkpoints/nano-v51/mps/pilot.json) | 0.71 с | 35.09 с | 48.23 с | 84.02 с | 91.8% | 98% |
+| [Kaggle Tesla T4](../checkpoints/nano-v51/kaggle-gpu/pilot.json) | 1.48 с | 16.75 с | 12.94 с | 31.16 с | 91.8% | 98% |
 | [Modal NVIDIA A10](../checkpoints/nano-v51/modal/pilot.json) | 1.10 с | 10.14 с | 8.31 с | 19.55 с | 91.8% | 98% |
 
 [Успішний запуск](https://modal.com/apps/ihky1/main/ap-nM9leOeYblinadycqZ5jwo)

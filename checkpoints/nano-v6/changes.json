@@ -1,0 +1,870 @@
+{
+  "reader": {
+    "pairs": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 752,
+          "lost": 244,
+          "delta": 0.21166666666666664,
+          "ci95": [
+            0.1875,
+            0.2358333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 0,
+          "lost": 243,
+          "delta": -0.405,
+          "ci95": [
+            -0.43166666666666664,
+            -0.37833333333333335
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 500,
+          "lost": 0,
+          "delta": 0.8333333333333335,
+          "ci95": [
+            0.8,
+            0.865
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 1091,
+          "lost": 357,
+          "delta": 0.30583333333333335,
+          "ci95": [
+            0.2729166666666667,
+            0.3395833333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 0,
+          "lost": 218,
+          "delta": -0.36333333333333334,
+          "ci95": [
+            -0.39,
+            -0.33666666666666667
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 579,
+          "lost": 0,
+          "delta": 0.965,
+          "ci95": [
+            0.95,
+            0.9783333333333334
+          ]
+        }
+      }
+    },
+    "wording": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 320,
+          "lost": 297,
+          "delta": 0.009583333333333338,
+          "ci95": [
+            -0.009583333333333333,
+            0.02916666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 74,
+          "lost": 66,
+          "delta": 0.01333333333333333,
+          "ci95": [
+            -0.024999999999999994,
+            0.05166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 4,
+          "lost": 0,
+          "delta": 0.006666666666666666,
+          "ci95": [
+            0.0016666666666666666,
+            0.013333333333333332
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 321,
+          "lost": 477,
+          "delta": -0.06499999999999999,
+          "ci95": [
+            -0.08458333333333332,
+            -0.04623958333333349
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 54,
+          "lost": 128,
+          "delta": -0.12333333333333332,
+          "ci95": [
+            -0.15666666666666665,
+            -0.08833333333333332
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 4,
+          "lost": 9,
+          "delta": -0.008333333333333333,
+          "ci95": [
+            -0.02,
+            0.003333333333333333
+          ]
+        }
+      }
+    },
+    "rooms": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 671,
+          "lost": 230,
+          "delta": 0.18375,
+          "ci95": [
+            0.16083333333333333,
+            0.20791666666666664
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 0,
+          "lost": 201,
+          "delta": -0.335,
+          "ci95": [
+            -0.36,
+            -0.31
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 427,
+          "lost": 0,
+          "delta": 0.7116666666666667,
+          "ci95": [
+            0.6866666666666668,
+            0.7366666666666667
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 811,
+          "lost": 274,
+          "delta": 0.22374999999999998,
+          "ci95": [
+            0.19375,
+            0.25375
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 0,
+          "lost": 193,
+          "delta": -0.32166666666666666,
+          "ci95": [
+            -0.3633333333333333,
+            -0.28162500000000057
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 476,
+          "lost": 0,
+          "delta": 0.7933333333333334,
+          "ci95": [
+            0.7666666666666667,
+            0.8183333333333335
+          ]
+        }
+      }
+    },
+    "nested": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 705,
+          "lost": 562,
+          "delta": 0.05958333333333333,
+          "ci95": [
+            0.04583333333333333,
+            0.07291666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 146,
+          "lost": 1,
+          "delta": 0.24166666666666664,
+          "ci95": [
+            0.22,
+            0.2633333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 121,
+          "lost": 196,
+          "delta": -0.125,
+          "ci95": [
+            -0.15,
+            -0.10166666666666664
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 609,
+          "lost": 475,
+          "delta": 0.05583333333333332,
+          "ci95": [
+            0.02791666666666667,
+            0.08333333333333334
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 139,
+          "lost": 84,
+          "delta": 0.09166666666666666,
+          "ci95": [
+            0.06,
+            0.12333333333333332
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 120,
+          "lost": 113,
+          "delta": 0.011666666666666674,
+          "ci95": [
+            -0.04333333333333333,
+            0.06504166666666607
+          ]
+        }
+      }
+    },
+    "reword": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 115,
+          "lost": 81,
+          "delta": 0.014166666666666666,
+          "ci95": [
+            0.0037499999999999994,
+            0.024583333333333332
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 42,
+          "lost": 40,
+          "delta": 0.0033333333333333335,
+          "ci95": [
+            -0.021666666666666664,
+            0.03
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 47,
+          "lost": 17,
+          "delta": 0.05,
+          "ci95": [
+            0.026666666666666665,
+            0.0733749999999994
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 76,
+          "lost": 70,
+          "delta": 0.002500000000000001,
+          "ci95": [
+            -0.007083333333333333,
+            0.012083333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 20,
+          "lost": 19,
+          "delta": 0.0016666666666666674,
+          "ci95": [
+            -0.016666666666666666,
+            0.018333333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 38,
+          "lost": 25,
+          "delta": 0.02166666666666666,
+          "ci95": [
+            -0.0016666666666666653,
+            0.045
+          ]
+        }
+      }
+    },
+    "transfer": {
+      "v51": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 183,
+          "lost": 183,
+          "delta": -9.251858538542971e-19,
+          "ci95": [
+            -0.013888888888888888,
+            0.014583333333333334
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 48,
+          "lost": 49,
+          "delta": -0.0013888888888888896,
+          "ci95": [
+            -0.029166666666666667,
+            0.027777777777777776
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 22,
+          "lost": 32,
+          "delta": -0.013888888888888888,
+          "ci95": [
+            -0.03333333333333333,
+            0.005555555555555556
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 109,
+          "lost": 101,
+          "delta": 0.002777777777777777,
+          "ci95": [
+            -0.007291666666666667,
+            0.012847222222222222
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 25,
+          "lost": 34,
+          "delta": -0.0125,
+          "ci95": [
+            -0.03472222222222222,
+            0.00972222222222222
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 29,
+          "lost": 13,
+          "delta": 0.02222222222222222,
+          "ci95": [
+            0.005555555555555555,
+            0.03888888888888888
+          ]
+        }
+      }
+    }
+  },
+  "joint": {
+    "pairs": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 1417,
+          "lost": 71,
+          "delta": 0.5608333333333334,
+          "ci95": [
+            0.5345833333333334,
+            0.5875
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 395,
+          "lost": 0,
+          "delta": 0.6583333333333333,
+          "ci95": [
+            0.6116666666666667,
+            0.7033333333333335
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 531,
+          "lost": 0,
+          "delta": 0.885,
+          "ci95": [
+            0.8483333333333333,
+            0.9183333333333333
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 855,
+          "lost": 32,
+          "delta": 0.34291666666666665,
+          "ci95": [
+            0.3183333333333333,
+            0.36708333333333326
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 138,
+          "lost": 6,
+          "delta": 0.22,
+          "ci95": [
+            0.185,
+            0.255
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 504,
+          "lost": 0,
+          "delta": 0.84,
+          "ci95": [
+            0.7983333333333335,
+            0.8783333333333332
+          ]
+        }
+      }
+    },
+    "wording": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 1185,
+          "lost": 537,
+          "delta": 0.27,
+          "ci95": [
+            0.22748958333333336,
+            0.3133333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 300,
+          "lost": 43,
+          "delta": 0.42833333333333334,
+          "ci95": [
+            0.34333333333333343,
+            0.5083333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 97,
+          "lost": 0,
+          "delta": 0.16166666666666668,
+          "ci95": [
+            0.12833333333333333,
+            0.19666666666666666
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 235,
+          "lost": 377,
+          "delta": -0.05916666666666666,
+          "ci95": [
+            -0.08041666666666666,
+            -0.03791666666666667
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 123,
+          "lost": 40,
+          "delta": 0.1383333333333333,
+          "ci95": [
+            0.08666666666666668,
+            0.18833333333333332
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 32,
+          "lost": 255,
+          "delta": -0.37166666666666665,
+          "ci95": [
+            -0.41666666666666663,
+            -0.325
+          ]
+        }
+      }
+    },
+    "rooms": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 1353,
+          "lost": 175,
+          "delta": 0.4908333333333333,
+          "ci95": [
+            0.4629062499999999,
+            0.5208333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 316,
+          "lost": 12,
+          "delta": 0.5066666666666666,
+          "ci95": [
+            0.45,
+            0.5616666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 363,
+          "lost": 0,
+          "delta": 0.605,
+          "ci95": [
+            0.5566666666666668,
+            0.6516666666666666
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 777,
+          "lost": 90,
+          "delta": 0.28625,
+          "ci95": [
+            0.26458333333333334,
+            0.30791666666666667
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 89,
+          "lost": 48,
+          "delta": 0.06833333333333333,
+          "ci95": [
+            0.028333333333333332,
+            0.10833333333333332
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 356,
+          "lost": 0,
+          "delta": 0.5933333333333333,
+          "ci95": [
+            0.545,
+            0.6383333333333333
+          ]
+        }
+      }
+    },
+    "nested": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 782,
+          "lost": 747,
+          "delta": 0.014583333333333328,
+          "ci95": [
+            -0.03291666666666667,
+            0.06166666666666666
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 2,
+          "lost": 0,
+          "delta": 0.003333333333333333,
+          "ci95": [
+            0.0,
+            0.008333333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 196,
+          "lost": 241,
+          "delta": -0.075,
+          "ci95": [
+            -0.16999999999999996,
+            0.016666666666666677
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 229,
+          "lost": 174,
+          "delta": 0.02291666666666666,
+          "ci95": [
+            -0.0008333333333333326,
+            0.04626041666666651
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 2,
+          "lost": 6,
+          "delta": -0.006666666666666666,
+          "ci95": [
+            -0.016666666666666666,
+            0.0016666666666666666
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 82,
+          "lost": 65,
+          "delta": 0.02833333333333332,
+          "ci95": [
+            -0.018333333333333326,
+            0.07333333333333332
+          ]
+        }
+      }
+    },
+    "reword": {
+      "v51": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 161,
+          "lost": 107,
+          "delta": 0.022499999999999996,
+          "ci95": [
+            0.009583333333333334,
+            0.03625
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 47,
+          "lost": 40,
+          "delta": 0.01166666666666666,
+          "ci95": [
+            -0.013333333333333332,
+            0.03833333333333333
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 58,
+          "lost": 31,
+          "delta": 0.045,
+          "ci95": [
+            0.013333333333333334,
+            0.07666666666666666
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 400,
+          "observations": 2400,
+          "corrected": 68,
+          "lost": 57,
+          "delta": 0.004583333333333332,
+          "ci95": [
+            -0.005416666666666668,
+            0.01458333333333333
+          ]
+        },
+        "stable": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 17,
+          "lost": 10,
+          "delta": 0.011666666666666665,
+          "ci95": [
+            -0.005,
+            0.028333333333333332
+          ]
+        },
+        "change": {
+          "sources": 200,
+          "observations": 600,
+          "corrected": 29,
+          "lost": 21,
+          "delta": 0.013333333333333332,
+          "ci95": [
+            -0.008333333333333335,
+            0.03666666666666666
+          ]
+        }
+      }
+    },
+    "transfer": {
+      "v51": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 325,
+          "lost": 268,
+          "delta": 0.019791666666666666,
+          "ci95": [
+            0.0006857638888888885,
+            0.03958333333333333
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 66,
+          "lost": 72,
+          "delta": -0.008333333333333326,
+          "ci95": [
+            -0.043055555555555555,
+            0.02638888888888889
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 85,
+          "lost": 48,
+          "delta": 0.05138888888888888,
+          "ci95": [
+            0.018055555555555557,
+            0.08472222222222221
+          ]
+        }
+      },
+      "atomic": {
+        "accuracy": {
+          "sources": 480,
+          "observations": 2880,
+          "corrected": 224,
+          "lost": 239,
+          "delta": -0.0052083333333333304,
+          "ci95": [
+            -0.022222222222222223,
+            0.012152777777777778
+          ]
+        },
+        "stable": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 87,
+          "lost": 51,
+          "delta": 0.049999999999999996,
+          "ci95": [
+            0.0125,
+            0.0875
+          ]
+        },
+        "change": {
+          "sources": 240,
+          "observations": 720,
+          "corrected": 25,
+          "lost": 68,
+          "delta": -0.05972222222222222,
+          "ci95": [
+            -0.0861111111111111,
+            -0.03472222222222222
+          ]
+        }
+      }
+    }
+  }
+}

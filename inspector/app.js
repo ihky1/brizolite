@@ -20,7 +20,11 @@ const examples=[
   ['Please do not refund me. Send me a replacement.','Does the author ask for a refund?','Yes|No','noul'],
   ['No refund, please. Send me a replacement.','Does the author ask for a refund?','Yes|No','noul'],
   ['I lost my card yesterday. Can you block it?','What is the customer reporting?','Lost card|Failed transfer|Delayed refund','choice'],
-  ['The service was wonderful, but the food was cold.','How does the author feel about the food?','Negative|Neutral|Positive','score']
+  ['The service was wonderful, but the food was cold.','How does the author feel about the food?','Negative|Neutral|Positive','score'],
+  ['The red light is on. The orange light is off. The blue light is off. The pink light is on.',
+   'Are both the red light and the blue light on?','Yes|No','noul'],
+  ['The red light is on. The orange light is off. The blue light is off. The pink light is on.',
+   'Is at least one of the two lights (red, blue) on?','Yes|No','noul']
 ]
 const inputs=['state','question','options','type']
 function preset(){
@@ -175,7 +179,8 @@ async function init(){
     const compare = {'#mps51':'MPS','#modal51':'Modal'}[location.hash]
     const device = 'v5.1 '+(i?compare:'CPU')+' · Joint · 17'
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
-    choices(select.id,models,models.indexOf(initial))
+    const v6 = (i?'v6':'v5.1')+' · Joint · 17'
+    choices(select.id,models,models.indexOf(location.hash==='#v6' && models.includes(v6) ? v6 : initial))
     select.onchange=run
   })
   choices('head',[1,2,3,4].map(n=>t('Head ','Голова ')+n))
@@ -185,6 +190,7 @@ async function init(){
   document.querySelector('form').oninput=clear
   document.querySelector('form').onsubmit=e=>{e.preventDefault();run()}
   setupControls()
+  if(location.hash==='#v6')$('example').selectedIndex=4
   preset()
   run()
 }

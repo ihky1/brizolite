@@ -83,6 +83,7 @@ Each answer is a distribution over caller-defined IDs. For an open choice, `__nu
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6** | Can the same model combine known facts in unseen pairs? | [Report](docs/NANO_V6.md) · [Weights](checkpoints/nano-v6/) · [Inspector](http://127.0.0.1:8765/#v6) |
 | **Nano v5.1** | Which negation penalties help transfer? | [Report](docs/NANO_V51.md) · [Weights](checkpoints/nano-v51/) · [Kaggle pilot](docs/nano-v51-kaggle.ipynb) |
 | **Nano v5** | Can a model respond to negation without changing unrelated answers? | [Report](docs/NANO_V5.md) · [Weights](checkpoints/nano-v5/) |
 | Nano v4.1 | Do six epochs improve generalization? | [Report](docs/NANO_V41.md) · [Weights](checkpoints/nano-v41/) |
