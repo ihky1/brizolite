@@ -30,7 +30,9 @@ const examples=[
   ['The payment is approved. The refund is declined. The transfer is approved. The deposit is declined.',
    'Is this true? if the payment is approved, then the refund is approved.','Yes|No','noul'],
   ['The bridge is open. The path is closed. The tunnel is closed. The road is open.',
-   'Is this true? the tunnel is open.','Yes|No','noul']
+   'Is this true? the tunnel is open.','Yes|No','noul'],
+  ["I asked about the bus and was told it's late. The train is on time.",
+   'Have I understood correctly that the train is late?','Yes|No','noul']
 ]
 const inputs=['state','question','options','type']
 function preset(){
@@ -107,6 +109,7 @@ function focusSide(i){
     reader:t('Two queries → two scores → their difference gives the logit.','Два запити → дві оцінки → їхня різниця дає оцінку кандидата.'),
     pooled:t('Two mean vectors, their product and absolute difference → 1024 dimensions → 176 → one logit.','Два середні вектори, їхній добуток та абсолютна різниця → 1024 числа → 176 → одна оцінка.')
   }[r.kind]+t(' Softmax converts logits into probabilities across the given answers. A high probability does not guarantee a correct answer.',' Softmax перетворює оцінки (logits) на частки серед заданих варіантів. Висока частка не гарантує правильності.')
+  if(r.temperature!==1)$('formula').textContent+=t(' For calibration, divide logits before softmax by ',' Для калібрування перед softmax ділимо логіти на ')+r.temperature.toFixed(2)+'.'
   $('final').replaceChildren(bars(r))
   choosePath()
 }
@@ -192,7 +195,7 @@ async function init(){
     const initial = compare && models.includes(device) ? device : location.hash==='#pilot51' && models.includes(pilot) ? pilot : 'v5 · '+kind+' · 17'
     const versions = {
       '#v6':['v5.1','v6'], '#v61':['v6','v6.1'], '#v62':['v6.1','v6.2'],
-      '#v63':['v6.3 17M','v6.3 68M'], '#v64':['v6.3 Nano','v6.4']
+      '#v63':['v6.3 17M','v6.3 68M'], '#v64':['v6.3 Nano','v6.4'], '#v65':['v6.4','v6.5']
     }[location.hash]
     const joint = versions && versions[i]+' · Joint · 17'
     choices(select.id,models,models.indexOf(models.includes(joint) ? joint : initial))
@@ -206,6 +209,7 @@ async function init(){
   setupControls()
   if(location.hash==='#v6')$('example').selectedIndex=4
   if(['#v61','#v62','#v63'].includes(location.hash))$('example').selectedIndex=6
+  if(location.hash==='#v65')$('example').selectedIndex=9
   if(location.hash==='#v64')$('example').selectedIndex=8
   preset()
   run()
@@ -295,7 +299,7 @@ function renderResults(){
     rows.forEach((r,i)=>{
       const best=Math.max(...r.probs)
       $('out'+i).replaceChildren(node('div',request.options[r.probs.indexOf(best)]+' · '+pct(best),'winner'),bars(r),
-        node('small',r.ms+t(' ms · predict() · ',' мс · predict() · ')+r.texts.length+t(' blocks',' блоків')))
+        node('small',(r.temperature!==1?'T = '+r.temperature.toFixed(2)+' · ':'')+r.ms+t(' ms · predict() · ',' мс · predict() · ')+r.texts.length+t(' blocks',' блоків')))
     })
     $('status').textContent=rows[0].probs.indexOf(Math.max(...rows[0].probs))===rows[1].probs.indexOf(Math.max(...rows[1].probs))?t('Both models selected the same answer.','Моделі вибрали однакову відповідь.'):t('The models selected different answers.','Моделі вибрали різні відповіді.')
     $('detail').hidden=false

@@ -36,6 +36,11 @@ class Variant(Nano):
         if kind != "reader":
             self.reader = {"joint": Joint, "pooled": Pooled}[kind](self.encoder.config.hidden_size)
 
+    def temperature(self,q):
+        if not q["open_set"] and len(q["criteria"])==2 and set(q["criteria"].values())=={"Yes","No"}:
+            return getattr(self,"yes_no_temperature",1.)
+        return 1.
+
     def paths(self, state, questions):
         return [state + self.tokenizer.sep_token + s for q in questions.values() for s in render(q)]
 
@@ -49,7 +54,7 @@ class Variant(Nano):
         result = {}
         for key, q in questions.items():
             n = len(q["criteria"])
-            result[key] = dict(zip(labels(q), distribution(scores[:n], q).exp().tolist()))
+            result[key] = dict(zip(labels(q), distribution(scores[:n]/self.temperature(q), q).exp().tolist()))
             scores = scores[n:]
         return result
 

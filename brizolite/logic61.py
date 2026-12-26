@@ -42,7 +42,11 @@ def generate(split="train",control=False):
     if split not in ("train","seen","transfer","alternate"):
         raise ValueError(split)
     held = split in ("transfer","alternate")
-    for topic,(words,yes,no) in (HELD if held else TRAIN).items():
+    yield from worlds(HELD if held else TRAIN,split,control,held)
+
+
+def worlds(topics,split,control=False,held=True):
+    for topic,(words,yes,no) in topics.items():
         rng = Random("nano61/"+topic)
         nouns = [w.replace("-"," ") for w in words.split()]
         # Keep the distractors independent and the same across all four truth assignments.
@@ -69,7 +73,7 @@ def generate(split="train",control=False):
                     row = dict(id=f"{source}/{j}",source=source,version=1,state=text,
                                questions={"logic":q},gold={"logic":str(truth).lower()},
                                template="logic",edit="base" if j==0 else str(j),
-                               novel=held,split="train" if split=="train" else "test",
+                               novel=held,split=split if split in ("train","cal") else "test",
                                domain=topic,op=(("A","B","B","AND","OR","AND","A","OR") if control else OPS)[j],
                                annotator="logic-v61",licence="Apache-2.0",evidence={},null_reason=None)
                     validate(row)

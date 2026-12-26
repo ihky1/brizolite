@@ -1,0 +1,15 @@
+{
+  "joint": {
+    "parity": {
+      "max_delta": 4.092726157978177e-11,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "structural": {
+      "max_delta": 0.0,
+      "above_tolerance": 0,
+      "flips": 0
+    },
+    "trainable": 1297345
+  }
+}

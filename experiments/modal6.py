@@ -27,8 +27,8 @@ def remote(version):
 
 def main():
     version = sys.argv[1] if len(sys.argv)>1 else "6"
-    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"]):
-        raise SystemExit("Expected no arguments, 61, 62, 63 or 64")
+    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"]):
+        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65 or 65r")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
@@ -40,7 +40,8 @@ def main():
                 "checkpoints/nano-v6.2/training.json","checkpoints/nano-v6.2/mixed/joint-*.safetensors"]
         for pattern in patterns:
             if version!="63" and pattern.startswith("checkpoints/"):
-                pattern = ("checkpoints/nano-v6.3/nano/joint-*.safetensors" if version=="64"
+                pattern = ("checkpoints/nano-v6.4/binding/joint-*.safetensors" if version in ("65","65r")
+                           else "checkpoints/nano-v6.3/nano/joint-*.safetensors" if version=="64"
                            else "checkpoints/nano-v61/logic/*.safetensors" if version=="62"
                            else "checkpoints/nano-v6/composition/*.safetensors" if version=="61"
                            else "checkpoints/nano-v51/both/*.safetensors")
@@ -55,7 +56,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == {"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
+        assert len(z.namelist()) == {"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 

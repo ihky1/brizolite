@@ -1,4 +1,6 @@
 """Partial fine-tuning of Ettin. Cache the input to block six, never its output."""
+import math
+from safetensors import safe_open
 import torch
 from torch.nn.utils.rnn import pad_sequence
 from safetensors.torch import load_file
@@ -19,10 +21,15 @@ class NanoV3(Variant):
         return {k: v.detach() for k, v in self.named_parameters() if v.requires_grad}
 
     def restore(self, path):
+        with safe_open(path,framework="pt") as f:
+            temperature = float((f.metadata() or {}).get("yes_no_temperature",1))
+        if not math.isfinite(temperature) or temperature<=0:
+            raise ValueError("Invalid yes/no temperature")
         weights = load_file(path)
         if weights.keys() != self.tuning_state().keys():
             raise ValueError("Expected matched head, final norm and two upper layers")
         self.load_state_dict(weights, strict=False)
+        self.yes_no_temperature = temperature
         return self.eval()
 
     @torch.no_grad()

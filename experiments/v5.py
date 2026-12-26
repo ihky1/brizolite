@@ -63,10 +63,10 @@ def batches(bank, seed, step):
         yield batch + [bank[i] for i in other[k*32:(k+1)*32]]
 
 
-def fit(model, bank, seed, use_contrast, weights=(.25, .1), *, batch_fn=batches, objective=None, arm=None):
+def fit(model, bank, seed, use_contrast, weights=(.25, .1), *, batch_fn=batches, objective=None, arm=None, lr_scale=1.):
     opt = torch.optim.AdamW([
-        dict(params=model.reader.parameters(), lr=1e-4),
-        dict(params=[v for v in model.encoder.parameters() if v.requires_grad], lr=1e-5)
+        dict(params=model.reader.parameters(), lr=1e-4*lr_scale),
+        dict(params=[v for v in model.encoder.parameters() if v.requires_grad], lr=1e-5*lr_scale)
     ])
     history = []
     for step in (1,2):

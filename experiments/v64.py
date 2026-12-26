@@ -75,19 +75,33 @@ def scores(rows,choices):
 
 
 @torch.no_grad()
-def benchmark(model):
+def benchmark(model,paths=None,extra=()):
     results = {}
-    paths = dict(v63=BASE,nll=OUT/"nll",binding=OUT/"binding")
+    paths = paths or dict(v63=BASE,nll=OUT/"nll",binding=OUT/"binding")
     for arm,folder in paths.items():
         results[arm] = {}
         for seed in SEEDS:
             results[arm][seed] = {}
-    for split,rows in [("objects",[r for g in groups(True) for r in g]),("probe",list(probes())),*tests()]:
+    for split,rows in [("objects",[r for g in groups(True) for r in g]),("probe",list(probes())),*tests(),*extra]:
         bank = model.prepare(rows)
         for arm,folder in paths.items():
             for seed in SEEDS:
                 model.restore(folder/f"joint-{seed}.safetensors")
-                pred = epoch(model,bank)
+                margins = []
+                if extra and split in ("cal","natural","objects","domains","alternate"):
+                    def collect(module,inputs,out):
+                        margins.extend((out[:,0]-out[:,1]).tolist())
+                    hook = model.reader.register_forward_hook(collect)
+                    try:
+                        pred = epoch(model,bank)
+                    finally:
+                        hook.remove()
+                    assert len(margins)==len(rows)
+                    results[arm][seed].setdefault("margins",{})[split] = margins
+                    if split in ("cal","natural"):
+                        continue
+                else:
+                    pred = epoch(model,bank)
                 if split in ("objects","probe"):
                     choices = [winner(pred[r["id"]]["logic"])=="true" for r in rows]
                     if split=="objects":

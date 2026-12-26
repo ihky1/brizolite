@@ -20,7 +20,8 @@ FILES = {"/": HERE/"index.html", "/app.js": HERE/"app.js",
          "/style.css": HERE/"style.css", "/logo.svg": ROOT/"brand/ray/logo.svg",
          "/mark.svg": ROOT/"brand/ray/mark.svg"}
 MODELS = {}
-FOLDERS = {"6.4": "6.4/binding", "6.4 NLL": "6.4/nll",
+FOLDERS = {"6.5": "6.5/semantic", "6.5 Plain": "6.5/plain", "6.5 Retain": "6.5/retain",
+           "6.4": "6.4/binding", "6.4 NLL": "6.4/nll",
            "6.3 Nano": "6.3/nano", "6.3 17M": "6.3/17m", "6.3 68M": "6.3/68m",
            "6.2": "6.2/tables", "6.2 Mixed": "6.2/mixed", "6.2 Balanced": "6.2/balanced",
            "6.1": "61/logic", "6.1 Control": "61/control",
@@ -86,7 +87,7 @@ def inspect(data):
         ms = (perf_counter()-start)*1000
     finally:
         hook.remove()
-    result = dict(kind=model.kind, probs=list(probs.values()), logits=rounded(scores[0]),
+    result = dict(kind=model.kind, temperature=model.temperature(q), probs=list(probs.values()), logits=rounded(scores[0]),
                   ms=round(ms, 2), texts=texts)
     if data.get("quick"):
         return result

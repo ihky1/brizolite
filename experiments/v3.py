@@ -27,7 +27,7 @@ def epoch(model, data, opt=None):
         for row, scores in zip(rows, logits):
             (key, q), = row["questions"].items()
             keys = labels(q)
-            p = distribution(scores[:len(q["criteria"])], q)
+            p = distribution(scores[:len(q["criteria"])] / (1. if opt else model.temperature(q)), q)
             if opt:
                 losses.append(-p[keys.index(row["gold"][key])])
             else:

@@ -206,6 +206,19 @@ at inference would be v7. [Decision rules and examples](docs/VERSIONING.md)
 
 ## Experiments
 
+**Nano v6.5** improved accuracy on held-out English phrasing and topics
+from 57.45% to 59.58%. Answers changed across paraphrases more often
+(24.06% → 27.08%). New task accuracy fell from 54.65% to 51.08%.
+Temperature scaling reduced the new model’s calibration error on the
+phrasing test from 33.61% to 18.92%. [Audit and controls](docs/NANO_V65.md).
+
+Run the local v6.5 checkpoint from this checkout. The published 6.4.0
+wheel still defaults to v6.4.
+
+```sh
+python -m brizolite.cli --model 6.5
+```
+
 **Nano v6.4** improved accuracy on held-out objects from 54.97% to 58.88%.
 A matched control reached 59.04%. New task types fell from 56.04% to 54.65%
 and negation quartets from 26.32% to 21.81%. [See the paired tests](docs/NANO_V64.md).
@@ -224,6 +237,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v6.5** | How do paraphrasing and replay affect transfer and confidence? | [Report](docs/NANO_V65.md) · [Weights](checkpoints/nano-v6.5/) · [Inspector](http://127.0.0.1:8765/#v65) |
 | **Nano v6.4** | Can Joint track the right object when other facts change? | [Report](docs/NANO_V64.md) · [Weights](checkpoints/nano-v6.4/) · [Inspector](http://127.0.0.1:8765/#v64) |
 | **Nano v6.3** | Does a larger Joint encoder generalize better? | [Report](docs/NANO_V63.md) · [Weights](checkpoints/nano-v6.3/) · [Inspector](http://127.0.0.1:8765/#v63) |
 | **Nano v6.2** | Do balanced truth tables and mixed replay improve transfer? | [Report](docs/NANO_V62.md) · [Weights](checkpoints/nano-v6.2/) · [Inspector](http://127.0.0.1:8765/#v62) |
