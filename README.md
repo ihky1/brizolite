@@ -24,6 +24,12 @@
 
 The hard part is changing the answer when the **criterion** changes. Our benchmark scores both questions in a pair together, so a model cannot pass by recognizing the topic alone.
 
+## Ray and Prism
+
+**Ray** is the Nano family for decisions. **Prism** is the JEPA family for predicting what changes after an action. [Ray + Prism](docs/RAY_PRISM.md) trains Nano with both objectives and keeps the same 17M model at inference.
+
+On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
+
 ## Nano v7 · Learning from demonstrations
 
 The experimental 17M model learns a temporary Yes/No rule from labeled

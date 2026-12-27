@@ -1,0 +1,326 @@
+{
+  "gpu": "NVIDIA A10",
+  "steps": 480,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "base",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.38944223523139954,
+          "pair": 0.04581673443317413
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.41434264183044434,
+          "pair": 0.06274900585412979
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.3541666865348816,
+          "pair": 0.0182291679084301
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.38671875,
+          "pair": 0.046875
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.5953125357627869
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.503125011920929
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "ray",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.7828685641288757,
+          "pair": 0.6175298690795898
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7509960532188416,
+          "pair": 0.5786852836608887
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.66796875,
+          "pair": 0.4401041865348816
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.697265625,
+          "pair": 0.5
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.7046875357627869
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5
+        }
+      },
+      "seconds": 5.984309492000001
+    },
+    {
+      "seed": 17,
+      "arm": "prism",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.7749004364013672,
+          "pair": 0.6155378818511963
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7514940500259399,
+          "pair": 0.580677330493927
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.6627604365348816,
+          "pair": 0.4375
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.701171875,
+          "pair": 0.4921875
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.7054687738418579
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5015625357627869
+        }
+      },
+      "seconds": 6.279912082999999,
+      "first50": 1.558947205543518,
+      "last50": 0.735207736492157
+    },
+    {
+      "seed": 29,
+      "arm": "base",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.4342629611492157,
+          "pair": 0.0219123512506485
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.4148406386375427,
+          "pair": 0.044820718467235565
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.4036458432674408,
+          "pair": 0.0052083334885537624
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.361328125,
+          "pair": 0.0546875
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.608593761920929
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5023437738418579
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "prism",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.791832685470581,
+          "pair": 0.6314741373062134
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7524900436401367,
+          "pair": 0.5756972432136536
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.63671875,
+          "pair": 0.4244791865348816
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.669921875,
+          "pair": 0.46484375
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.7328125238418579
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5093750357627869
+        }
+      },
+      "seconds": 6.255923203999998,
+      "first50": 1.5473592281341553,
+      "last50": 0.7743189334869385
+    },
+    {
+      "seed": 29,
+      "arm": "ray",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.7808765172958374,
+          "pair": 0.6314741373062134
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7609561681747437,
+          "pair": 0.5956175327301025
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.6510416865348816,
+          "pair": 0.4453125
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.677734375,
+          "pair": 0.47265625
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.7328125238418579
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.51171875
+        }
+      },
+      "seconds": 5.984945995000004
+    },
+    {
+      "seed": 43,
+      "arm": "base",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.4402390718460083,
+          "pair": 0.049800798296928406
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.42629483342170715,
+          "pair": 0.09561753273010254
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.4088541865348816,
+          "pair": 0.015625
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.4609375,
+          "pair": 0.10546875
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.598437488079071
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5101562738418579
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "ray",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.7838645577430725,
+          "pair": 0.6235060095787048
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7549800872802734,
+          "pair": 0.5886454582214355
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.6354166865348816,
+          "pair": 0.4296875
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.66015625,
+          "pair": 0.46484375
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.741406261920929
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.510937511920929
+        }
+      },
+      "seconds": 5.965525423999999
+    },
+    {
+      "seed": 43,
+      "arm": "prism",
+      "scores": {
+        "known": {
+          "count": 1004,
+          "accuracy": 0.775896430015564,
+          "pair": 0.5996016263961792
+        },
+        "reword": {
+          "count": 2008,
+          "accuracy": 0.7569721341133118,
+          "pair": 0.5896414518356323
+        },
+        "unseen": {
+          "count": 768,
+          "accuracy": 0.640625,
+          "pair": 0.4401041865348816
+        },
+        "both": {
+          "count": 512,
+          "accuracy": 0.66796875,
+          "pair": 0.46875
+        },
+        "retention": {
+          "count": 1280,
+          "accuracy": 0.745312511920929
+        },
+        "rules": {
+          "count": 1280,
+          "accuracy": 0.5140625238418579
+        }
+      },
+      "seconds": 6.27439346100001,
+      "first50": 1.5754339694976807,
+      "last50": 0.7535678148269653
+    }
+  ],
+  "parameters": 16979393,
+  "auxiliary": 163296
+}
