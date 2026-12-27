@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.5 · World modeling
+
+After four actions with familiar names, step-by-step classification predicted all four final counts correctly in **61.72%** of cases. JEPA reached **6.84%**. With new names, accuracy fell to 0.39% and 0.00%. Paired interventions test whether changing the first action affects the last destination. [Results and demo](docs/PRISM_V05.md) · [Data](data/prism-v05/) · [Weights](checkpoints/prism-v0.5/)
+
 ### Prism v0.4 · Replay and distillation
 
 Both methods trained on the same 2,097,152 transitions with mixed replay and a frozen Ray teacher. With 512 labels per task, direct classification reached **68.74%** transfer accuracy and JEPA reached **66.78%**. Both retained familiar order skills. JEPA led on previously learned logical rules (81.95% vs 77.66%). [Study](docs/PRISM_V04.md) · [Weights and results](checkpoints/prism-v0.4/)

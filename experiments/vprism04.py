@@ -45,7 +45,7 @@ def replay_cache(model):
     return [(x,m,y,forward(model,x,m)[0]) for x,m,y in batches(model, rows, 32)]
 
 
-def fit(model, arm, gather, order, bank, replay):
+def fit(model, arm, gather, order, bank, replay, output=OUT):
     model.restore(BASE)
     torch.manual_seed(17)
     head = make_head(arm).cuda()
@@ -77,11 +77,11 @@ def fit(model, arm, gather, order, bank, replay):
             print(arm,step*BATCH,torch.stack(losses[-100:]).mean().item(),perf_counter()-start)
     torch.cuda.synchronize()
     seconds = perf_counter()-start
-    save_file(model.tuning_state(),OUT/f"{arm}-17.safetensors")
+    save_file(model.tuning_state(),output/f"{arm}-17.safetensors")
     weights = head.state_dict()
     if arm == "jepa":
         weights["bank"] = bank
-    save_file(weights,OUT/f"{arm}-head.safetensors")
+    save_file(weights,output/f"{arm}-head.safetensors")
     return dict(seconds=seconds,count=TOTAL,head=sum(p.numel() for p in head.parameters()),
                 first100=torch.stack(losses[:100]).mean().item(),
                 last100=torch.stack(losses[-100:]).mean().item())

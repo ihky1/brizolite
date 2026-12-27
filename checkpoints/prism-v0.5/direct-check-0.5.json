@@ -1,0 +1,10 @@
+{
+  "jepa": {
+    "count": 512,
+    "correct": 1
+  },
+  "ce": {
+    "count": 512,
+    "correct": 6
+  }
+}

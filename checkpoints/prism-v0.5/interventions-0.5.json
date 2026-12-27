@@ -1,0 +1,114 @@
+{
+  "jepa": {
+    "2": {
+      "direct": {
+        "count": 512,
+        "effect": 0.494140625,
+        "sensitivity": 0.26953125,
+        "specificity": 0.71875,
+        "downstream": 0.109375,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.50390625,
+        "sensitivity": 0.12109375,
+        "specificity": 0.88671875,
+        "downstream": 0.134765625,
+        "exact": 0.0
+      }
+    },
+    "3": {
+      "direct": {
+        "count": 512,
+        "effect": 0.501953125,
+        "sensitivity": 0.22265625,
+        "specificity": 0.78125,
+        "downstream": 0.126953125,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.494140625,
+        "sensitivity": 0.109375,
+        "specificity": 0.87890625,
+        "downstream": 0.12109375,
+        "exact": 0.0
+      }
+    },
+    "4": {
+      "direct": {
+        "count": 512,
+        "effect": 0.52734375,
+        "sensitivity": 0.21484375,
+        "specificity": 0.83984375,
+        "downstream": 0.12890625,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.51953125,
+        "sensitivity": 0.171875,
+        "specificity": 0.8671875,
+        "downstream": 0.111328125,
+        "exact": 0.0
+      }
+    }
+  },
+  "ce": {
+    "2": {
+      "direct": {
+        "count": 512,
+        "effect": 0.49609375,
+        "sensitivity": 0.4453125,
+        "specificity": 0.546875,
+        "downstream": 0.091796875,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.484375,
+        "sensitivity": 0.44921875,
+        "specificity": 0.51953125,
+        "downstream": 0.103515625,
+        "exact": 0.0
+      }
+    },
+    "3": {
+      "direct": {
+        "count": 512,
+        "effect": 0.451171875,
+        "sensitivity": 0.46875,
+        "specificity": 0.43359375,
+        "downstream": 0.10546875,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.517578125,
+        "sensitivity": 0.421875,
+        "specificity": 0.61328125,
+        "downstream": 0.140625,
+        "exact": 0.00390625
+      }
+    },
+    "4": {
+      "direct": {
+        "count": 512,
+        "effect": 0.498046875,
+        "sensitivity": 0.47265625,
+        "specificity": 0.5234375,
+        "downstream": 0.1171875,
+        "exact": 0.0
+      },
+      "rollout": {
+        "count": 512,
+        "effect": 0.53515625,
+        "sensitivity": 0.4609375,
+        "specificity": 0.609375,
+        "downstream": 0.16015625,
+        "exact": 0.0
+      }
+    }
+  }
+}
