@@ -24,6 +24,31 @@
 
 The hard part is changing the answer when the **criterion** changes. Our benchmark scores both questions in a pair together, so a model cannot pass by recognizing the topic alone.
 
+## Nano v7 · Learning from demonstrations
+
+The experimental 17M model learns a temporary Yes/No rule from labeled
+integer triples. Its frozen v6.6 encoder and 51,872-parameter rule head
+use both text embeddings and explicit numeric features. The published CLI
+still defaults to v6.5. Run v7 from this checkout after [setup](#quickstart).
+
+```sh
+python -m brizolite.cli --model 7 --demo 8,2,4=Yes --demo 1,7,5=No --demo 6,3,2=Yes --demo 2,8,1=No 7,1,3
+```
+
+Use 2–12 distinct examples with both labels and a fresh query. Each
+record contains three integers from 1 to 12. The optional JSON margin
+is an uncalibrated decision score. Ordinary text predictions are unchanged.
+
+| Accuracy | v6.6 text, 8 examples | Numeric ridge, 8 | Untrained head, 8 | v7, 2 | v7, 4 | v7, 8 |
+|---|---:|---:|---:|---:|---:|---:|
+| Held-out operations | 50.00% | 69.06% | 67.71% | 61.88% | 68.33% | 72.50% |
+| Familiar operations | 50.03% | 73.54% | 72.43% | 68.40% | 77.50% | 84.44% |
+
+Shuffling demonstration labels reduced held-out accuracy to 50.94%.
+The gain over numeric ridge was inconclusive (95% interval −1.04 to
++7.81 pp). Parity remained near chance. This numeric benchmark differs
+from the v6.6 verbal task suite. [Protocol and rule-switch tests](docs/NANO_V7.md).
+
 ## CLI
 
 Install with [uv](https://docs.astral.sh/uv/) without cloning the repository.
@@ -255,6 +280,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Nano v7** | Can labeled examples specify a temporary rule? | [Report](docs/NANO_V7.md) · [Rule heads](checkpoints/nano-v7/) · [Usage](#nano-v7--learning-from-demonstrations) |
 | **Nano v6.6** | Can a model apply unseen rules? | [Report](docs/NANO_V66.md) · [Weights](checkpoints/nano-v6.6/) · [Inspector](http://127.0.0.1:8765/#v66) |
 | **Nano v6.5** | How do paraphrasing and replay affect transfer and confidence? | [Report](docs/NANO_V65.md) · [Weights](checkpoints/nano-v6.5/) · [Inspector](http://127.0.0.1:8765/#v65) |
 | **Nano v6.4** | Can Joint track the right object when other facts change? | [Report](docs/NANO_V64.md) · [Weights](checkpoints/nano-v6.4/) · [Inspector](http://127.0.0.1:8765/#v64) |

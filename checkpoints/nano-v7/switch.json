@@ -1,0 +1,71 @@
+{
+  "17": {
+    "threshold/compare": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.5,
+      "both": 0.8875,
+      "accuracy": 0.94375,
+      "changes": 0.8875
+    },
+    "between/sum": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.5,
+      "both": 0.65,
+      "accuracy": 0.825,
+      "changes": 0.65
+    },
+    "parity/ascending": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.5,
+      "both": 0.4125,
+      "accuracy": 0.66875,
+      "changes": 0.4875
+    }
+  },
+  "29": {
+    "threshold/compare": {
+      "v66_both": 0.025,
+      "v66_accuracy": 0.50625,
+      "both": 0.8375,
+      "accuracy": 0.9,
+      "changes": 0.875
+    },
+    "between/sum": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.475,
+      "both": 0.6625,
+      "accuracy": 0.8125,
+      "changes": 0.7
+    },
+    "parity/ascending": {
+      "v66_both": 0.0125,
+      "v66_accuracy": 0.50625,
+      "both": 0.45,
+      "accuracy": 0.70625,
+      "changes": 0.4875
+    }
+  },
+  "43": {
+    "threshold/compare": {
+      "v66_both": 0.0125,
+      "v66_accuracy": 0.5,
+      "both": 0.85,
+      "accuracy": 0.9125,
+      "changes": 0.875
+    },
+    "between/sum": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.5,
+      "both": 0.6625,
+      "accuracy": 0.8125,
+      "changes": 0.7
+    },
+    "parity/ascending": {
+      "v66_both": 0.0,
+      "v66_accuracy": 0.5,
+      "both": 0.4125,
+      "accuracy": 0.68125,
+      "changes": 0.4625
+    }
+  }
+}

@@ -95,18 +95,48 @@ def show(result,as_json):
         print("  ·  ".join(f"{k} {p:.2%}" for k,p in sorted(result["scores"].items(),key=lambda x:-x[1])))
 
 
+def demonstrate(args):
+    from .v7 import Nano7
+    if not args.text or args.question or args.answers or args.type or args.download:
+        raise ValueError('Use --model 7 --demo "1,2,3=Yes" --demo "3,2,1=No" "2,3,1"')
+    def triple(text):
+        return tuple(int(x) for x in text.split(","))
+    rows = []
+    for item in args.demo or []:
+        values,_,label = item.partition("=")
+        if label.lower() not in ("yes","no"):
+            raise ValueError("Each --demo is a,b,c=Yes or a,b,c=No")
+        rows.append((triple(values),label.lower()=="yes"))
+    base,_ = assets("6.6",args.offline)
+    result = Nano7(Path(__file__).resolve().parents[1],base=base).demonstrate(rows,triple(args.text))
+    print(json.dumps(result) if args.json else result["answer"])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,prog="brizolite")
     parser.add_argument("--version",action="version",version="brizolite 6.5.0")
     parser.add_argument("text",nargs="?")
     parser.add_argument("question",nargs="?")
     parser.add_argument("answers",nargs="*",help="Optional choices, default Yes No")
-    parser.add_argument("--model",choices=[*MODELS,"6.6"] if LOCAL66.is_file() else MODELS,default="6.5",help="Nano version (default 6.5)")
+    versions = [*MODELS,"6.6"] if LOCAL66.is_file() else list(MODELS)
+    if LOCAL66.is_file() and (LOCAL66.parents[2]/"nano-v7/rule-17.safetensors").exists():
+        versions.append("7")
+    parser.add_argument("--demo",action="append",help="v7 example a,b,c=Yes or a,b,c=No (repeat)")
+    parser.add_argument("--model",choices=versions,default="6.5",help="Nano version (default 6.5)")
     parser.add_argument("--type",choices=("noul","choice","score"))
     parser.add_argument("--json",action="store_true",help="Machine-readable output for a single question")
     parser.add_argument("--offline",action="store_true",help="Require local weights")
     parser.add_argument("--download",action="store_true",help="Fetch and verify weights, then exit")
     args = parser.parse_args()
+    if args.demo and args.model!="7":
+        parser.error("--demo requires --model 7")
+    if args.model=="7":
+        try:
+            import torch
+            torch.set_num_threads(2)
+            return demonstrate(args)
+        except (OSError,ValueError) as exc:
+            parser.error(str(exc))
     if (args.text is None)!=(args.question is None) or (args.json and args.text is None):
         parser.error('Use brizolite "text" "question" [answers ...]')
     try:
