@@ -29,8 +29,8 @@ def remote(version):
 
 def main():
     version = sys.argv[1] if len(sys.argv)>1 else "6"
-    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"],["jepa02"],["jepa02x"],["prism"],["prism03"]):
-        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66, 7, jepa02, jepa02x, prism or prism03")
+    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"],["jepa02"],["jepa02x"],["prism"],["prism03"],["prism04"]):
+        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66, 7, jepa02, jepa02x, prism, prism03 or prism04")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
@@ -43,7 +43,7 @@ def main():
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/vprism.py",
                         "experiments/prism_data.py","experiments/jepa/*.py",".ettin/*.json",
                         ".ettin/pytorch_model.bin","checkpoints/nano-v6.6/full/joint-*.safetensors"]
-        if version=="prism03":
+        if version in ("prism03","prism04"):
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/vprism*.py",
                         "experiments/prism*data.py","experiments/jepa/*.py",".ettin/*.json",
                         ".ettin/pytorch_model.bin","checkpoints/ray-prism/ray-17.safetensors"]
@@ -55,7 +55,7 @@ def main():
                 "runs/ettin68/*.json","runs/ettin68/pytorch_model.bin",
                 "checkpoints/nano-v6.2/training.json","checkpoints/nano-v6.2/mixed/joint-*.safetensors"]
         for pattern in patterns:
-            if version not in ("63","7","prism","prism03") and pattern.startswith("checkpoints/"):
+            if version not in ("63","7","prism","prism03","prism04") and pattern.startswith("checkpoints/"):
                 pattern = ("checkpoints/nano-v6.5/semantic/joint-*.safetensors" if version=="66"
                            else "checkpoints/nano-v6.4/binding/joint-*.safetensors" if version in ("65","65r")
                            else "checkpoints/nano-v6.3/nano/joint-*.safetensors" if version=="64"
@@ -73,7 +73,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == {"prism03":3,"prism":3,"jepa02x":4,"jepa02":13,"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
+        assert len(z.namelist()) == {"prism04":5,"prism03":3,"prism":3,"jepa02x":4,"jepa02":13,"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 

@@ -1,0 +1,1073 @@
+{
+  "gpu": "NVIDIA A10",
+  "parameters": 16979393,
+  "replay": 32768,
+  "pretrain": {
+    "jepa": {
+      "seconds": 94.801902071,
+      "count": 2097152,
+      "head": 173696,
+      "first100": 1.4425504207611084,
+      "last100": 0.24467280507087708
+    },
+    "ce": {
+      "seconds": 95.22838796999999,
+      "count": 2097152,
+      "head": 165512,
+      "first100": 1.8144910335540771,
+      "last100": 0.05768582224845886
+    }
+  },
+  "runs": [
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 0,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5224609375,
+        "pair": 0.1171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5576171875,
+        "pair": 0.158203125
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 0,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.529296875,
+        "pair": 0.119140625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5556640625,
+        "pair": 0.15234375
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.59375,
+        "pair": 0.328125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5869140625,
+        "pair": 0.294921875
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6337890625,
+        "pair": 0.39453125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5537109375,
+        "pair": 0.169921875
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.609375,
+        "pair": 0.30078125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5703125,
+        "pair": 0.2578125
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.658203125,
+        "pair": 0.419921875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6611328125,
+        "pair": 0.40625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.654296875,
+        "pair": 0.392578125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.630859375,
+        "pair": 0.341796875
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 17,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6962890625,
+        "pair": 0.5
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.646484375,
+        "pair": 0.388671875
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.61328125,
+        "pair": 0.345703125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5546875,
+        "pair": 0.26171875
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.65625,
+        "pair": 0.421875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.58203125,
+        "pair": 0.28125
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5830078125,
+        "pair": 0.28515625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5732421875,
+        "pair": 0.25390625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.650390625,
+        "pair": 0.416015625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6083984375,
+        "pair": 0.31640625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.642578125,
+        "pair": 0.3515625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5966796875,
+        "pair": 0.2890625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 29,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6982421875,
+        "pair": 0.48046875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.650390625,
+        "pair": 0.3984375
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5205078125,
+        "pair": 0.23828125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5400390625,
+        "pair": 0.240234375
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.52734375,
+        "pair": 0.24609375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.52734375,
+        "pair": 0.193359375
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5234375,
+        "pair": 0.185546875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.51953125,
+        "pair": 0.12890625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5771484375,
+        "pair": 0.3203125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6181640625,
+        "pair": 0.353515625
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.642578125,
+        "pair": 0.3359375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6083984375,
+        "pair": 0.283203125
+      }
+    },
+    {
+      "kind": "stock",
+      "seed": 43,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.7158203125,
+        "pair": 0.498046875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6728515625,
+        "pair": 0.4375
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 0,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.560546875,
+        "pair": 0.189453125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5478515625,
+        "pair": 0.125
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 0,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5302734375,
+        "pair": 0.0859375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.619140625,
+        "pair": 0.28515625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6884765625,
+        "pair": 0.447265625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5703125,
+        "pair": 0.26953125
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.685546875,
+        "pair": 0.451171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.66796875,
+        "pair": 0.43359375
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6865234375,
+        "pair": 0.451171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.4833984375,
+        "pair": 0.078125
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.671875,
+        "pair": 0.408203125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5849609375,
+        "pair": 0.212890625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.740234375,
+        "pair": 0.53515625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6474609375,
+        "pair": 0.359375
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 17,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.7685546875,
+        "pair": 0.576171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.7177734375,
+        "pair": 0.494140625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.689453125,
+        "pair": 0.455078125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.533203125,
+        "pair": 0.2265625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.689453125,
+        "pair": 0.455078125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6552734375,
+        "pair": 0.3984375
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.703125,
+        "pair": 0.470703125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.505859375,
+        "pair": 0.158203125
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.66015625,
+        "pair": 0.4296875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6083984375,
+        "pair": 0.29296875
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.7216796875,
+        "pair": 0.517578125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5400390625,
+        "pair": 0.171875
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 29,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.7353515625,
+        "pair": 0.533203125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.669921875,
+        "pair": 0.40625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.681640625,
+        "pair": 0.451171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5087890625,
+        "pair": 0.19140625
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.65625,
+        "pair": 0.41015625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6669921875,
+        "pair": 0.42578125
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.720703125,
+        "pair": 0.51171875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.4736328125,
+        "pair": 0.146484375
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.708984375,
+        "pair": 0.50390625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6318359375,
+        "pair": 0.32421875
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.7255859375,
+        "pair": 0.52734375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5546875,
+        "pair": 0.296875
+      }
+    },
+    {
+      "kind": "control",
+      "seed": 43,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.734375,
+        "pair": 0.513671875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6494140625,
+        "pair": 0.390625
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 0,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.4560546875,
+        "pair": 0.07421875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.4619140625,
+        "pair": 0.111328125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 0,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.478515625,
+        "pair": 0.046875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.4677734375,
+        "pair": 0.0625
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.53125,
+        "pair": 0.294921875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.53125,
+        "pair": 0.23828125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5400390625,
+        "pair": 0.283203125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5703125,
+        "pair": 0.263671875
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5703125,
+        "pair": 0.27734375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5869140625,
+        "pair": 0.2734375
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.564453125,
+        "pair": 0.271484375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5712890625,
+        "pair": 0.265625
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.654296875,
+        "pair": 0.40234375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6455078125,
+        "pair": 0.380859375
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 17,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.619140625,
+        "pair": 0.3125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5869140625,
+        "pair": 0.23046875
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.546875,
+        "pair": 0.27734375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.548828125,
+        "pair": 0.271484375
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.556640625,
+        "pair": 0.271484375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5673828125,
+        "pair": 0.236328125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.619140625,
+        "pair": 0.3359375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.59765625,
+        "pair": 0.271484375
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.623046875,
+        "pair": 0.318359375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.591796875,
+        "pair": 0.251953125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.630859375,
+        "pair": 0.328125
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.615234375,
+        "pair": 0.302734375
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 29,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.623046875,
+        "pair": 0.322265625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.576171875,
+        "pair": 0.236328125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 32,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.5546875,
+        "pair": 0.287109375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5283203125,
+        "pair": 0.181640625
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 32,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.568359375,
+        "pair": 0.302734375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5634765625,
+        "pair": 0.28125
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 128,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6044921875,
+        "pair": 0.296875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6181640625,
+        "pair": 0.296875
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 128,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.6015625,
+        "pair": 0.31640625
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.5703125,
+        "pair": 0.25
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 512,
+      "arm": "jepa",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.59765625,
+        "pair": 0.2421875
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.6005859375,
+        "pair": 0.263671875
+      }
+    },
+    {
+      "kind": "novel",
+      "seed": 43,
+      "n": 512,
+      "arm": "ce",
+      "normal": {
+        "count": 1024,
+        "accuracy": 0.595703125,
+        "pair": 0.24609375
+      },
+      "alternate": {
+        "count": 1024,
+        "accuracy": 0.572265625,
+        "pair": 0.1953125
+      }
+    }
+  ],
+  "ray": {
+    "known": {
+      "count": 1004,
+      "accuracy": 0.7828685641288757,
+      "pair": 0.6175298690795898
+    },
+    "reword": {
+      "count": 2008,
+      "accuracy": 0.7504980564117432,
+      "pair": 0.5756972432136536
+    },
+    "unseen": {
+      "count": 768,
+      "accuracy": 0.66796875,
+      "pair": 0.4375
+    },
+    "both": {
+      "count": 512,
+      "accuracy": 0.697265625,
+      "pair": 0.49609375
+    },
+    "retention": {
+      "count": 1280,
+      "accuracy": 0.7015625238418579
+    },
+    "rules": {
+      "count": 1280,
+      "accuracy": 0.5023437738418579
+    }
+  },
+  "jepa": {
+    "known": {
+      "count": 1004,
+      "accuracy": 0.8157370686531067,
+      "pair": 0.6653386354446411
+    },
+    "reword": {
+      "count": 2008,
+      "accuracy": 0.780378520488739,
+      "pair": 0.6125498414039612
+    },
+    "unseen": {
+      "count": 768,
+      "accuracy": 0.6380208730697632,
+      "pair": 0.3932291865348816
+    },
+    "both": {
+      "count": 512,
+      "accuracy": 0.6875,
+      "pair": 0.47265625
+    },
+    "retention": {
+      "count": 1280,
+      "accuracy": 0.819531261920929
+    },
+    "rules": {
+      "count": 1280,
+      "accuracy": 0.51171875
+    }
+  },
+  "ce": {
+    "known": {
+      "count": 1004,
+      "accuracy": 0.8117530345916748,
+      "pair": 0.6613546013832092
+    },
+    "reword": {
+      "count": 2008,
+      "accuracy": 0.7788844704627991,
+      "pair": 0.6155378818511963
+    },
+    "unseen": {
+      "count": 768,
+      "accuracy": 0.63671875,
+      "pair": 0.3958333432674408
+    },
+    "both": {
+      "count": 512,
+      "accuracy": 0.69921875,
+      "pair": 0.48828125
+    },
+    "retention": {
+      "count": 1280,
+      "accuracy": 0.776562511920929
+    },
+    "rules": {
+      "count": 1280,
+      "accuracy": 0.516406238079071
+    }
+  }
+}
