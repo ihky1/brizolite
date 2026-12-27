@@ -15,7 +15,9 @@ def remote(version):
     with tempfile.TemporaryDirectory() as work:
         with ZipFile("/pilot.zip") as archive:
             archive.extractall(work)
-        subprocess.run([sys.executable,"-u","-m",f"experiments.v{version}"],cwd=work,check=True)
+        module = "experiments.jepa.train02" if version.startswith("jepa02") else f"experiments.v{version}"
+        args = ["--expanded-only"] if version == "jepa02x" else []
+        subprocess.run([sys.executable, "-u", "-m", module, *args], cwd=work, check=True)
         output = Path(work)/f"runs/v{version}"
         result = BytesIO()
         with ZipFile(result,"w") as archive:
@@ -27,13 +29,16 @@ def remote(version):
 
 def main():
     version = sys.argv[1] if len(sys.argv)>1 else "6"
-    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"]):
-        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66 or 7")
+    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"],["jepa02"],["jepa02x"]):
+        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66, 7, jepa02 or jepa02x")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
     with ZipFile(bundle,"w",ZIP_DEFLATED,compresslevel=1) as archive:
         patterns = FILES
+        if version.startswith("jepa02"):
+            patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/jepa/*.py",
+                        ".ettin/*.json",".ettin/pytorch_model.bin"]
         if version=="7":
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/v7.py",
                         ".ettin/*.json",".ettin/pytorch_model.bin","checkpoints/nano-v6.6/full/joint-*.safetensors"]
@@ -60,7 +65,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == {"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
+        assert len(z.namelist()) == {"jepa02x":4,"jepa02":13,"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 

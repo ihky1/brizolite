@@ -280,6 +280,8 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
+| **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
 | **Nano v7** | Can labeled examples specify a temporary rule? | [Report](docs/NANO_V7.md) · [Rule heads](checkpoints/nano-v7/) · [Usage](#nano-v7--learning-from-demonstrations) |
 | **Nano v6.6** | Can a model apply unseen rules? | [Report](docs/NANO_V66.md) · [Weights](checkpoints/nano-v6.6/) · [Inspector](http://127.0.0.1:8765/#v66) |
 | **Nano v6.5** | How do paraphrasing and replay affect transfer and confidence? | [Report](docs/NANO_V65.md) · [Weights](checkpoints/nano-v6.5/) · [Inspector](http://127.0.0.1:8765/#v65) |

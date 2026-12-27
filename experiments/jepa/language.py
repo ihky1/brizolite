@@ -1,0 +1,26 @@
+"""Six additional training stems and two follow-up probes per operation."""
+EXTRA = {
+    "pay": "bill me now|collect what I owe|run my card|finish paying for this|clear the outstanding payment|take the funds now|go ahead with the charge|the total is due so please collect it",
+    "pack": "get this boxed up|put the items in a package|bundle up my order|make the package ready|close up the carton|pack everything together|please box these things together|prepare my goods for mailing",
+    "ship": "get this moving|pass it to the delivery service|mail my package|send the order on its way|let the driver take it|dispatch the parcel now|please get my box shipped|the driver can take my order now",
+    "deliver": "mark the shipment received|record that it arrived|mark delivery complete|confirm the handoff to the buyer|mark it dropped off|note successful delivery|please confirm my package arrived|the customer has it so finish delivery",
+    "return": "take this item back|let me return it|organize a return shipment|start sending this back|arrange a return for me|create a return request|please begin the return process|how about taking this purchase back",
+    "receive": "mark the return received|check the goods back in|book in a returned item|record an incoming return|register the return at the warehouse|mark the return complete|please check in my returned package|the item came back so log it",
+    "cancel": "drop this purchase|stop processing my order|forget the whole order|cancel this transaction|terminate my order|undo the purchase|please cancel everything I ordered|I changed my mind so void it",
+    "refund": "pay me back|release the refund|reverse the charge|return my payment|send a reimbursement|transfer the funds back|please approve my refund|the customer needs their payment reversed",
+    "standard": "pick the cheapest shipping|select the slow option|use ordinary delivery|set regular postage|ship at the usual rate|use the basic service|please stick with standard delivery|normal transit time works for me",
+    "express": "speed up shipping|use priority shipping|pick the quicker delivery|expedite the shipment|switch to express postage|choose the fast option|please use express service|could we speed things up a bit",
+    "overnight": "ship for arrival tomorrow|select one day delivery|use the overnight service|choose delivery by tomorrow|send it overnight|pick next day service|please send by next day courier|I need this within a day",
+    "home": "select my residential address|use my apartment address|send it where I live|deliver at home|bring it to my house|use my personal address|please deliver to my home address|leave the package at my front door",
+    "office": "use my business address|deliver where I work|choose my office|ship to my workplace|send to my work address|bring it to the office|please use the office for delivery|take my parcel to work",
+    "locker": "pick a parcel station|use the pickup point|choose a secure locker|send to a collection point|route to the nearest locker|use automated pickup|please reserve a delivery locker|I want to collect it from a pickup station",
+    "wrapped": "decorate my package|add a ribbon|use festive wrapping|wrap it up for someone|put gift paper on it|make this a gift|please gift wrap this order|can you decorate it for a birthday",
+    "plain": "do not wrap it|use a plain box|take off the gift paper|skip the decorations|remove the wrapping|disable the gift option|please keep the packaging plain|no need to dress it up",
+    "on": "let me get updates|start sending alerts|opt me into messages|keep me informed|switch on status messages|send me notifications|please enable shipping notifications|I would like news about my order",
+    "off": "opt me out of messages|block all alerts|stop notifying me|switch off updates|skip status messages|do not send notifications|please disable order updates|I would rather hear nothing more",
+    "paper": "include a paper bill|print my receipt|provide a physical invoice|select printed billing|send me a paper copy|use a printed bill|please give me a paper invoice|put the bill in the package",
+    "digital": "send an email receipt|use electronic billing|make my receipt digital|use email for billing|choose an online invoice|send my invoice electronically|please switch to digital receipts|send my proof of payment by email",
+}
+FRAMES = ("{}", "Please {}", "Can you {}", "I need you to {}", "Could you {} for me",
+          "For my order, {}", "I'd like you to {}", "Hey, please {}", "Go ahead and {}",
+          "Would you mind helping me to {}", "My request is to {}", "Just {} now")
