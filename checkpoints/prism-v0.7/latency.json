@@ -1,0 +1,38 @@
+{
+  "linear-ce": {
+    "valid": 76,
+    "total": 256,
+    "p50_ms": 0.133604,
+    "p95_ms": 0.14122875000000001,
+    "common": 65,
+    "common_p50_ms": 0.133541,
+    "common_p95_ms": 0.1412744
+  },
+  "linear-jepa": {
+    "valid": 76,
+    "total": 256,
+    "p50_ms": 0.1458335,
+    "p95_ms": 0.15088525,
+    "common": 65,
+    "common_p50_ms": 0.145917,
+    "common_p95_ms": 0.1503914
+  },
+  "ettin-ce": {
+    "valid": 208,
+    "total": 256,
+    "p50_ms": 2.736063,
+    "p95_ms": 4.14256075,
+    "common": 65,
+    "common_p50_ms": 2.679667,
+    "common_p95_ms": 4.230891200000001
+  },
+  "ettin-jepa": {
+    "valid": 208,
+    "total": 256,
+    "p50_ms": 2.859083,
+    "p95_ms": 4.11145975,
+    "common": 65,
+    "common_p50_ms": 2.760875,
+    "common_p95_ms": 3.92025
+  }
+}

@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.7 · Neural object binding
+
+With 2–16 objects, both transition heads tracked all 100 steps when given correct actions. For four held-out English instructions, exact final accuracy fell to 17.38% with Ettin and 0% with a linear reader. Restricting pointers to known inventory names raised this to 44.53% and 18.16% in an exploratory rerun. [Study and demo](docs/PRISM_V07.md) · [Data roadmap](docs/PRISM_DATA.md) · [Weights](checkpoints/prism-v0.7/)
+
 ### Prism v0.6 · Abstract world modeling
 
 Both CE and JEPA predicted every step correctly on 3,072 held-out inventory trajectories with new names. On four-step cases, v0.5 reached 0.59% and 0% final accuracy respectively in the matched CPU rerun. A parser now binds exact names to fields and a shared neural update predicts counts. This result covers four objects, values 0–7 and eight fixed command templates. [Controls and demo](docs/PRISM_V06.md) · [Weights and results](checkpoints/prism-v0.6/)
@@ -302,6 +306,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
 | **Nano v7** | Can labeled examples specify a temporary rule? | [Report](docs/NANO_V7.md) · [Rule heads](checkpoints/nano-v7/) · [Usage](#nano-v7--learning-from-demonstrations) |
