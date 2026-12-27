@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.3 · Predictive pretraining
+
+After 2,097,152 synthetic transitions, Prism scored 65.53% versus Ray’s 63.73% on three transfer tasks with 512 labels per task. The gain came from one new operation. With 32 labels Ray led by 0.65 points. Before adaptation, prior order accuracy fell from 78.29% to 50.80%, so Prism remains experimental. [Study](docs/PRISM_V03.md) · [Data](data/prism-v03/) · [Weights](checkpoints/prism-v0.3/)
+
 ## Nano v7 · Learning from demonstrations
 
 The experimental 17M model learns a temporary Yes/No rule from labeled
