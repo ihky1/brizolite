@@ -1,0 +1,109 @@
+{
+  "gpu": "NVIDIA A10",
+  "parameters": 16979393,
+  "ray": {
+    "known": {
+      "count": 1004,
+      "accuracy": 0.7828685641288757,
+      "pair": 0.6175298690795898
+    },
+    "reword": {
+      "count": 2008,
+      "accuracy": 0.7504980564117432,
+      "pair": 0.5756972432136536
+    },
+    "unseen": {
+      "count": 768,
+      "accuracy": 0.66796875,
+      "pair": 0.4375
+    },
+    "both": {
+      "count": 512,
+      "accuracy": 0.697265625,
+      "pair": 0.49609375
+    },
+    "retention": {
+      "count": 1280,
+      "accuracy": 0.7015625238418579
+    },
+    "rules": {
+      "count": 1280,
+      "accuracy": 0.5023437738418579
+    }
+  },
+  "passes": 4,
+  "steps": 4096,
+  "batch": 512,
+  "jepa": {
+    "seconds": 57.457459239,
+    "head": 106592,
+    "first100": 0.9551551342010498,
+    "last100": 0.05436169356107712,
+    "retention": {
+      "known": {
+        "count": 1004,
+        "accuracy": 0.8456175327301025,
+        "pair": 0.717131495475769
+      },
+      "reword": {
+        "count": 2008,
+        "accuracy": 0.7903386950492859,
+        "pair": 0.6314741373062134
+      },
+      "unseen": {
+        "count": 768,
+        "accuracy": 0.6197916865348816,
+        "pair": 0.3828125
+      },
+      "both": {
+        "count": 512,
+        "accuracy": 0.69140625,
+        "pair": 0.484375
+      },
+      "retention": {
+        "count": 1280,
+        "accuracy": 0.8226562738418579
+      },
+      "rules": {
+        "count": 1280,
+        "accuracy": 0.503125011920929
+      }
+    }
+  },
+  "ce": {
+    "seconds": 55.79683296200001,
+    "head": 58728,
+    "first100": 1.5939077138900757,
+    "last100": 0.054171256721019745,
+    "retention": {
+      "known": {
+        "count": 1004,
+        "accuracy": 0.8486056327819824,
+        "pair": 0.7191235423088074
+      },
+      "reword": {
+        "count": 2008,
+        "accuracy": 0.7913346886634827,
+        "pair": 0.6324701309204102
+      },
+      "unseen": {
+        "count": 768,
+        "accuracy": 0.62109375,
+        "pair": 0.3854166865348816
+      },
+      "both": {
+        "count": 512,
+        "accuracy": 0.69140625,
+        "pair": 0.484375
+      },
+      "retention": {
+        "count": 1280,
+        "accuracy": 0.824999988079071
+      },
+      "rules": {
+        "count": 1280,
+        "accuracy": 0.50390625
+      }
+    }
+  }
+}

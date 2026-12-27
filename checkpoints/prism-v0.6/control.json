@@ -1,0 +1,26 @@
+{
+  "jepa": {
+    "normal": {
+      "final": 512,
+      "path": 512,
+      "count": 512
+    },
+    "rotated": {
+      "final": 42,
+      "path": 12,
+      "count": 512
+    }
+  },
+  "ce": {
+    "normal": {
+      "final": 512,
+      "path": 512,
+      "count": 512
+    },
+    "rotated": {
+      "final": 24,
+      "path": 10,
+      "count": 512
+    }
+  }
+}

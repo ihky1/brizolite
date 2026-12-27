@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.6 · Abstract world modeling
+
+Both CE and JEPA predicted every step correctly on 3,072 held-out inventory trajectories with new names. On four-step cases, v0.5 reached 0.59% and 0% final accuracy respectively in the matched CPU rerun. A parser now binds exact names to fields and a shared neural update predicts counts. This result covers four objects, values 0–7 and eight fixed command templates. [Controls and demo](docs/PRISM_V06.md) · [Weights and results](checkpoints/prism-v0.6/)
+
 ### Prism v0.5 · World modeling
 
 After four actions with familiar names, step-by-step classification predicted all four final counts correctly in **61.72%** of cases. JEPA reached **6.84%**. With new names, accuracy fell to 0.39% and 0.00%. Paired interventions test whether changing the first action affects the last destination. [Results and demo](docs/PRISM_V05.md) · [Data](data/prism-v05/) · [Weights](checkpoints/prism-v0.5/)

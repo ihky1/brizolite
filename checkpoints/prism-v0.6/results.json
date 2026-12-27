@@ -1,0 +1,268 @@
+{
+  "jepa": {
+    "paths": {
+      "1": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.453125
+      },
+      "2": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.21484375
+      },
+      "3": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.109375
+      },
+      "4": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.07421875
+      },
+      "6": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0234375
+      },
+      "8": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0078125
+      }
+    },
+    "control": {
+      "1": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.453125
+      },
+      "2": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.21484375
+      },
+      "3": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.109375
+      },
+      "4": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.07421875
+      },
+      "6": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0234375
+      },
+      "8": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0078125
+      }
+    },
+    "causal": {
+      "2": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      },
+      "3": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      },
+      "4": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      }
+    },
+    "invariance": {
+      "total": 12288,
+      "permutation_matches": 12288,
+      "rename_agreement": 1.0
+    }
+  },
+  "ce": {
+    "paths": {
+      "1": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.453125
+      },
+      "2": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.21484375
+      },
+      "3": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.109375
+      },
+      "4": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.07421875
+      },
+      "6": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0234375
+      },
+      "8": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0078125
+      }
+    },
+    "control": {
+      "1": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.453125
+      },
+      "2": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.21484375
+      },
+      "3": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.109375
+      },
+      "4": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.07421875
+      },
+      "6": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0234375
+      },
+      "8": {
+        "count": 512,
+        "path": 1.0,
+        "exact": 1.0,
+        "changed": 1.0,
+        "slot": 1.0,
+        "copy": 0.0078125
+      }
+    },
+    "causal": {
+      "2": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      },
+      "3": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      },
+      "4": {
+        "count": 512,
+        "effect": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "downstream": 1.0,
+        "exact": 1.0
+      }
+    },
+    "invariance": {
+      "total": 12288,
+      "permutation_matches": 12288,
+      "rename_agreement": 1.0
+    }
+  }
+}
