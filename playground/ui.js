@@ -155,8 +155,6 @@ $("undo").onclick=()=>{
 $("lang").onclick=()=>{ua=!ua;localStorage.setItem("playLang",ua?"uk":"en");render()}
 $("more").onclick=()=>{expanded=!expanded;render()}
 $("goal").onsubmit=e=>{e.preventDefault();if(!$("rule").value.trim())return;rule=$("rule").value.trim()
- const aliases={"finish first":"rank first","finish in the top two":"finish first or second","finish in the bottom two":"finish third or fourth"}
- rule=Object.hasOwn(aliases,rule.toLowerCase())?aliases[rule.toLowerCase()]:rule
  $("rule").value=rule;result=null;analyze()}
 $("rule").oninput=()=>{result=null;render()}
 document.addEventListener("click",e=>{
@@ -201,13 +199,13 @@ const runner=["Nova","Echo","Vega","Orion"]
 const fields=examples.map(x=>[x[2],...x[3]])
 function drawModes(){
  text("help",mode>2?t("Help","Довідка"):t("How to play","Як грати"));label("help",$("help").textContent)
- const titles=ua?["Колби","Перегони","Детектив","Свій текст","Перевірка"]:["Vials","Race","Detective","Your text","Checkup"]
+ const titles=ua?["Колби","Перегони","Детектив","Свій текст","Перевірка","Фрази"]:["Vials","Race","Detective","Your text","Checkup","Phrases"]
  $("modes").innerHTML=titles.map((n,i)=>'<button data-mode="'+i+'" aria-pressed="'+(mode===i)+'">'+n+'</button>').join("")
  $("labMode").hidden=mode!==0
  $("simple").hidden=!mode
  for(const b of $("presets").children)b.setAttribute("aria-pressed",b.dataset.rule===rule)
  if(!mode)return
- const content=mode<=2?duel():mode===3?workbench():checkup()
+ const content=mode<=2?duel():mode===3?workbench():mode===4?checkup():phrases()
  $("simple").innerHTML=content+'<div role="status">'+(pending?t("Running locally…","Модель обчислює…"):failure?t("Could not run the model. Check local weights and retry.","Не вдалося запустити модель. Перевір локальні ваги та повтори спробу."):"")+'</div>'
 }
 function duel(){
@@ -225,7 +223,7 @@ function duel(){
   return button('data-pick="'+j+'" '+(r?'disabled':''),title,cls)
  }).join("")
  const show=x=>x===null?t("No single pick","Немає однозначного вибору"):race?runner[x]:yesNo(x)
- return '<div class="scoreline"><small>RAY '+(race?'v9.2':'v8.3')+' · '+(i+1)+'/5</small><b>'+t("You","Ти")+' '+g.human+'　·　Ray '+g.ray+'</b></div>'+intro+prompt+
+ return '<div class="scoreline"><small>RAY '+(race?'v9.3':'v8.3')+' · '+(i+1)+'/5</small><b>'+t("You","Ти")+' '+g.human+'　·　Ray '+g.ray+'</b></div>'+intro+prompt+
  '<div class="'+(race?'lanes':'binary')+'">'+choices+'</div>'+
  (r?'<div class="feedback" role="status">'+t("You","Ти")+' · '+show(r.pick)+'　 Ray · '+show(r.ai)+'　 '+timeLabel(r.ms)+'<strong>'+t("Answer","Відповідь")+' · '+show(expected)+'</strong>'+(race?'':reason)+
  (i===4?'<h3>'+ (g.human===g.ray?t("Draw","Нічия"):g.human>g.ray?t("You win","Твоя перемога"):t("Ray wins","Перемога Ray"))+'</h3>':'')+'</div>'+
@@ -248,13 +246,25 @@ function workbench(){
  return '<small>RAY v8.3 · 17M</small>'+copy(t("Try your own text","Перевір свій текст"),t("Edit the English question and text. Ask a yes/no question or find the most relevant passage.","Редагуй текст і питання англійською. Постав питання з відповіддю так або ні чи знайди найдоречніший уривок."))+
  '<div class="samples">'+examples.map((x,j)=>button('data-example="'+j+'" aria-pressed="'+(sample===j)+'"',x[ua?1:0])).join("")+'</div><div class="workspace"><form id="ask">'+inputs+'<div>'+button('type="submit"',t("Run Ray →","Запустити Ray →"),"primary")+button('type="button" id="restore"',t("Reset","Скинути"))+'</div></form><aside aria-live="polite">'+output+'</aside></div>'
 }
+const pair=["rank first","finish first"]
+let comparison=null
+function phrases(){
+ const inputs=pair.map((q,i)=>'<label>'+t("Phrase ","Фраза ")+(i+1)+'<textarea required maxlength="120" data-phrase="'+i+'" rows="2" '+(pending?'disabled':'')+'>'+escapeHtml(q)+'</textarea></label>').join("")
+ const result=comparison?Object.entries(comparison).map(([v,rows])=>{
+  const same=equal(rows[0].places,rows[1].places)
+  return '<section><strong>Ray v'+v+'</strong>'+rows.map(({places,program},i)=>'<p>'+(i+1)+' → '+(places.join(", ")||"∅")+'<br><small>'+program.join(" ")+'</small></p>').join("")+
+   '<b class="'+(same?'green':'')+'">'+(same?t("Same places","Однакові місця"):t("Different places","Різні місця"))+'</b></section>'
+ }).join(""):t("Compare both versions on your own phrases.","Порівняй обидві версії на своїх формулюваннях.")
+ return copy(t("Same rule, different words?","Одне правило різними словами?"),t("Enter two English rules for four places. ∅ means no place matched. Agreement alone does not guarantee correctness.","Введи два англійські правила для чотирьох місць. ∅ означає, що жодне місце не підходить. Однакові відповіді теж можуть бути хибними."))+
+ '<div class="workspace"><form id="pair">'+inputs+button('type="submit"',t("Compare","Порівняти"),"primary")+'</form><aside aria-live="polite">'+result+'</aside></div>'
+}
 function checkup(){
  const hits=report.filter(x=>x.ok).length
  const rows=[...examples,...rules].map((x,i)=>{
   const r=report[i], expected=i<4?(i===3?"ABC"[x[4]]:yesNo(x[4])):x[1].join(", ")
   return '<div class="check"><b>'+(i<4?x[ua?1:0]:x[0])+'</b><span>'+t("Expected ","Очікуємо ")+expected+'</span><span class="'+(r?.ok?"green":"")+'">'+(r?(r.ok?'✓ ':'✕ ')+'Ray · '+(typeof r.answer==="boolean"?yesNo(r.answer):r.answer||'∅')+' · '+timeLabel(r.ms):'—')+'</span></div>'
  }).join("")
- return copy(t("What can Ray do?","Що вміє Ray?"),t("Four original text examples with v8.3 and four rules with v9.2. Times exclude model loading. This small demo cannot estimate general accuracy. ∅ means no accepted place.","Чотири початкові приклади зі «Свого тексту» для v8.3 і чотири правила для v9.2. Час без завантаження ваг. Ці приклади не вимірюють загальну точність. ∅ означає, що жодне місце не підійшло."))+
+ return copy(t("What can Ray do?","Що вміє Ray?"),t("Four original text examples with v8.3 and four rules with v9.3. Times exclude model loading. This small demo cannot estimate general accuracy. ∅ means no accepted place.","Чотири початкові приклади зі «Свого тексту» для v8.3 і чотири правила для v9.3. Час без завантаження ваг. Ці приклади не вимірюють загальну точність. ∅ означає, що жодне місце не підійшло."))+
  button('id="check"',t("Run 8 checks","Запустити 8 перевірок"),"primary")+
  (report.length?'<h3>'+t("Correct ","Правильно ")+hits+'/'+report.length+' · '+t("Average ","У середньому ")+timeLabel(report.reduce((a,x)=>a+x.ms,0)/report.length)+'</h3>':'')+rows
 }
@@ -305,6 +315,12 @@ $("modes").onclick=e=>{
  if(e.target.dataset.mode!==undefined){mode=+e.target.dataset.mode;failure=false;drawModes()}
 }
 $("simple").oninput=e=>{
+ if(e.target.dataset.phrase!==undefined){
+  pair[e.target.dataset.phrase]=e.target.value
+  comparison=null
+  $("simple").querySelector("aside").textContent=t("Compare again","Порівняй ще раз")
+  return
+ }
  const i=e.target.dataset.field
  if(i===undefined)return
  fields[sample][i]=e.target.value
@@ -314,6 +330,12 @@ $("simple").oninput=e=>{
 }
 $("simple").onsubmit=e=>{
  e.preventDefault()
+ if(e.target.id==="pair")return run(async()=>{
+  const response=await fetch("/decide",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({task:"compare",question:pair[0],other:pair[1]}),signal:AbortSignal.timeout(60000)})
+  if(!response.ok)throw Error()
+  comparison=await response.json()
+ })
  const values=fields[sample].slice()
  run(async()=>{probe=await decide(...values)})
 }

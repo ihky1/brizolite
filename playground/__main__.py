@@ -18,7 +18,7 @@ LOCK = Lock()
 @lru_cache(maxsize=1)
 def models():
     import torch
-    from experiments.ray_v92 import Decomposer
+    from experiments.ray_v93 import Decomposer
     from experiments.prism10_demo import Search
     torch.set_num_threads(3)
     return Decomposer("parser",17).restore(17),Search()

@@ -11,11 +11,29 @@ def semantic():
     return Semantic().restore(17)
 
 
+@lru_cache(maxsize=1)
+def previous():
+    from experiments.ray_v92 import Decomposer
+    return Decomposer("parser",17).restore(17)
+
+
 def decide(data, load_rules):
     task = data["task"]
     question = data["question"]
     if not isinstance(question, str) or not 1 <= len(question.strip()) <= 120:
         raise ValueError()
+    if task == "compare":
+        other = data["other"]
+        if not isinstance(other,str) or not 1 <= len(other.strip()) <= 120:
+            raise ValueError()
+        result = {}
+        for version,net in (("9.2",previous()),("9.3",load_rules()[0])):
+            result[version] = []
+            for phrase in [question,other]:
+                mask,program = net.infer([phrase.strip()])[0]
+                result[version].append(dict(places=[i+1 for i in range(4) if (mask or 0)&(1<<i)],
+                                            program=program))
+        return result
     if task == "rank":
         ray, _ = load_rules()
         start = perf_counter()

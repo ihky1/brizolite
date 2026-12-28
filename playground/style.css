@@ -140,3 +140,5 @@ summary{cursor:pointer;color:var(--violet)}
 #simple [role=status]:not(:empty){padding:12px;color:var(--violet)}
 @media(max-width:980px){#modes{width:100%}#modes button{flex:1;padding:10px 5px;white-space:nowrap}.intro{gap:16px}}
 @media(max-width:620px){#modes,.samples{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}#modes button,.samples button{grid-column:span 2;font-size:13px}#modes button:nth-child(n+4),.samples button{grid-column:span 3}.workspace{grid-template-columns:1fr}.check{grid-template-columns:1fr 1.4fr}.check b{grid-column:1/-1}.prompt{font-size:17px}.lanes button{grid-template-columns:48px 1fr 24px}.workspace form{padding:10px}}
+.workspace aside section+section{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+@media(max-width:620px){#modes button:nth-child(n+4){grid-column:span 2}}

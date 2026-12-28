@@ -1,0 +1,33 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "sha256": "4cefbf5b7c24e44b283cedcc1283378a5225a8ed4b055c94c9f392f21c9665c6",
+  "seeds": {
+    "17": {
+      "parser": {
+        "seconds": 21.149529056,
+        "steps": 2500,
+        "peak": 507397632,
+        "total": 16833686,
+        "trainable": 2266774
+      }
+    },
+    "29": {
+      "parser": {
+        "seconds": 20.749880847,
+        "steps": 2500,
+        "peak": 507921920,
+        "total": 16833686,
+        "trainable": 2266774
+      }
+    },
+    "43": {
+      "parser": {
+        "seconds": 20.531641592,
+        "steps": 2500,
+        "peak": 507921920,
+        "total": 16833686,
+        "trainable": 2266774
+      }
+    }
+  }
+}

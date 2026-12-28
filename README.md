@@ -26,19 +26,25 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 ## Playground
 
-Run `.venv/bin/python -m playground` from the repository root and open [Playground](http://127.0.0.1:8766/). Use `--port 8767` for another local port. Requires local Ettin, Ray v9 Executor and v9.2 Parser seed 17, and the Prism v0.7–0.10 inference checkpoints. The first request loads the models.
+Run `.venv/bin/python -m playground` from the repository root and open [Playground](http://127.0.0.1:8766/). Use `--port 8767` for another local port. Requires local Ettin, Ray v9 Executor and v9.2 and v9.3 Parsers seed 17, and the Prism v0.7–0.10 inference checkpoints. The first request loads the models.
 
-Race uses Ray v9.2 to parse the finish rule. The game maps predicted places to racers. Detective and Your text use local `checkpoints/ray-v8.3/ray-17.safetensors` for binary questions and passage ranking. Checkup runs eight fixed examples without the game aliases. Scores are illustrative. Timings exclude loading and HTTP. User text stays on localhost.
+Race uses Ray v9.3 to parse the finish rule. The game maps predicted places to racers. Detective and Your text use local `checkpoints/ray-v8.3/ray-17.safetensors` for binary questions and passage ranking. Checkup runs eight fixed examples without the game aliases. Scores are illustrative. Timings exclude loading and HTTP. User text stays on localhost.
 
 Pick a vial and a volume rank. Try `finish first or third`. Prism predicts each legal pour or drain. Ray decodes the English rule, and the app checks it against predicted ranks. The first matching action is highlighted, preferring pours. Ties in volume favor earlier letters. The simulator executes your choice independently. Compare the result, undo, or try another chamber. Best move counts for the six original goals stay in your browser.
 
-The English and Ukrainian interfaces share the same English rule input. The app normalizes three common phrases (first, top two and bottom two) to visible alternatives before inference. Inspect the decoded ranks before playing. This is a one-step ranking game, and both models can make mistakes.
+The English and Ukrainian interfaces share the same English rule input. Phrases compares v9.2 and v9.3 directly on two English rules. Vials uses v9.3 without phrase substitution. Inspect the decoded ranks before playing. This is a one-step ranking game, and both models can make mistakes.
 
 ## Ray and Prism
 
 **Ray** continues Nano’s decision models. **Prism** explores state prediction with JEPA, supervised action models and learned verification. [Ray + Prism](docs/RAY_PRISM.md) trains Nano with both objectives and keeps the same 17M model at inference.
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
+
+### Ray v9.3 · Rule paraphrases
+
+Ettin 17M, three seeds, 48 new synthetic pairs. Both phrasings must yield the correct set of ranks. Macro paired accuracy rose from 21.30% to 49.07% (+27.78 pp). Atomic commands reached 100% paired, while unfamiliar two-place constructions stayed at 0%. The CLI and Inspector defaults are unchanged.
+
+[Study and sizing strategy](docs/RAY_V93.md) · [Weights](checkpoints/ray-v9.3/) · [Results](checkpoints/ray-v9.3/summary.json) · [Playground](#playground)
 
 ### Ray v9.2 · Compositional Reasoning
 
