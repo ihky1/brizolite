@@ -1,4 +1,5 @@
 """One process per release. Offline model load, full request time and peak resident memory."""
+import argparse
 import json
 from pathlib import Path
 import resource
@@ -13,21 +14,41 @@ from experiments.ray8_eval import DATA
 from experiments.v8 import CKPT, Ray
 
 
-def main(old):
-    if "--v81" in sys.argv:
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--v82",choices=("control","prism"))
+    modes.add_argument("--v81",action="store_true")
+    modes.add_argument("--baseline",action="store_true")
+    modes.add_argument("--v8-control",action="store_true")
+    parser.add_argument("--v82-control",action="store_true",help="Save the v8.1 baseline in the v8.2 directory")
+    args = parser.parse_args()
+    if args.v82_control and not args.v81:
+        parser.error("--v82-control requires --v81")
+    old = args.baseline
+    if args.v82:
+        from experiments.v82 import Preserved as version, CKPT as dest
+        output = f"speed-{args.v82}.json"
+    elif args.v81:
         from experiments.v81 import Generalist as version, CKPT as dest
         output = "speed-v81.json"
+        if args.v82_control:
+            from experiments.v82 import CKPT as dest
     else:
         version,dest = Ray,CKPT
         output = "speed-v65.json" if old else "speed-v8.json"
-    if "--v8-control" in sys.argv:
-        from experiments.v81 import CKPT as dest
+        if args.v8_control:
+            from experiments.v81 import CKPT as dest
 
     torch.set_num_threads(1)
     rows = [json.loads(line) for line in (DATA/"boolq.jsonl").read_text().splitlines()[:276]]
     start = perf_counter_ns()
-    model = (NanoV3("joint",".ettin").restore(Path("checkpoints/nano-v6.5/semantic/joint-17.safetensors"))
-             if old else version().restore())
+    if old:
+        model = NanoV3("joint",".ettin").restore(Path("checkpoints/nano-v6.5/semantic/joint-17.safetensors"))
+    elif args.v82:
+        model = version().restore(arm=args.v82)
+    else:
+        model = version().restore()
     result = dict(load_ms=(perf_counter_ns()-start)/1e6)
     for count in (1,8):
         elapsed = []
@@ -53,4 +74,4 @@ def main(old):
 
 
 if __name__=="__main__":
-    main("--baseline" in sys.argv)
+    main()

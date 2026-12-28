@@ -1,0 +1,33 @@
+{
+  "eval_pairs": {
+    "boolq": 3270,
+    "calibration": 800,
+    "scifact": 3000,
+    "rte": 277,
+    "copa": 200,
+    "transfer": 960,
+    "reword": 800,
+    "negation": 1920,
+    "lamps": 1600,
+    "domains": 2560,
+    "objects": 1280,
+    "language": 1280,
+    "new_rules": 1280,
+    "alchemy": 23563
+  },
+  "checked": 10000000,
+  "matches": {
+    "train.bin": {},
+    "extra.bin": {}
+  },
+  "actions": {
+    "train_collisions": 9,
+    "test_collisions": 0,
+    "random_accuracy": 0.04062217038114477,
+    "first_legal": 0.10011123470522804,
+    "scone_sha256": {
+      "train": "dabf923a1c5390e2a0e5ea5a869cd687bad0ccb10a0e4bd12739c3c47a678976",
+      "test": "376d894b925316248c4dc164be56489830cacfb4c4483b0f62ac4731b488d693"
+    }
+  }
+}

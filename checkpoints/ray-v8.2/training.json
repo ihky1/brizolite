@@ -1,0 +1,106 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "data": {
+    "replay_sha256": "a02a052b61fe127ef707675959b6668bbd3d9bcd39683eb8899b899d6a691874",
+    "sizes": {
+      "negation": 1500000,
+      "tables": 1500000,
+      "updates": 1500000,
+      "actions": 500000
+    },
+    "additional": {
+      "negation": {
+        "new": 1499940,
+        "positive": 751452
+      },
+      "tables": {
+        "new": 1498150,
+        "positive": 750000
+      },
+      "updates": {
+        "new": 1449220,
+        "positive": 750102
+      },
+      "actions": {
+        "new": 499971,
+        "positive": 62500
+      }
+    },
+    "replay_unique": 4721909,
+    "unique": 9669190,
+    "sha256": "059536057d562b6ac5e71e1da330b096cc6669c5e5feb85bd676147922c3f148",
+    "actions_sha256": "686d951528905023f7c8ae3535d5da278e07de176379e2ed6d2a696f0fd68b26"
+  },
+  "seeds": {
+    "17": {
+      "prefix": {
+        "steps": 5625,
+        "examples": 9000000,
+        "seconds": 198.72238528399998,
+        "conflicts": 2739
+      },
+      "control": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.446182504999996,
+        "conflicts": 313,
+        "temperature": 5.0
+      },
+      "prism": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.52377464800003,
+        "conflicts": 315,
+        "temperature": 5.0
+      }
+    },
+    "29": {
+      "prefix": {
+        "steps": 5625,
+        "examples": 9000000,
+        "seconds": 198.630943763,
+        "conflicts": 2599
+      },
+      "control": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.40725682799996,
+        "conflicts": 306,
+        "temperature": 5.0
+      },
+      "prism": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.437087020000035,
+        "conflicts": 303,
+        "temperature": 5.0
+      }
+    },
+    "43": {
+      "prefix": {
+        "steps": 5625,
+        "examples": 9000000,
+        "seconds": 199.24153180500002,
+        "conflicts": 2669
+      },
+      "control": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.929541472000096,
+        "conflicts": 302,
+        "temperature": 5.0
+      },
+      "prism": {
+        "steps": 625,
+        "examples": 1000000,
+        "seconds": 24.29356099900008,
+        "conflicts": 294,
+        "temperature": 5.0
+      }
+    }
+  },
+  "teacher_seconds": 33.920251205,
+  "teacher_top1": 0.9419680237770081,
+  "teacher_groups": 62500,
+  "peak_bytes": 14867166720
+}
