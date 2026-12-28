@@ -1,0 +1,30 @@
+{
+  "human": {
+    "count": 4495,
+    "before": 3660,
+    "after": 3555,
+    "correct": 2817,
+    "lost_correct": 78
+  },
+  "ambiguous": {
+    "count": 256,
+    "before": 192,
+    "after": 0,
+    "correct": 0,
+    "lost_correct": 0
+  },
+  "resolved": {
+    "count": 256,
+    "before": 256,
+    "after": 256,
+    "correct": 256,
+    "lost_correct": 0
+  },
+  "unique": {
+    "count": 128,
+    "before": 128,
+    "after": 128,
+    "correct": 128,
+    "lost_correct": 0
+  }
+}

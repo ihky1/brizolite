@@ -1,0 +1,15 @@
+{
+  "scenarios": 899,
+  "steps": 4495,
+  "changed": 4495,
+  "copy": {
+    "correct_states": 0,
+    "final": 0,
+    "full_path": 0
+  },
+  "gold": {
+    "correct_states": 4495,
+    "final": 899,
+    "full_path": 899
+  }
+}

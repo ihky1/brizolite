@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.8 · Language grounding
+
+On 4,495 human-written SCONE Alchemy commands, tuning the top two Ettin 17M blocks and final normalization raised exact action accuracy from **50.28% to 68.52%** with the correct current state. On 3,423 compatible commands, v0.7 reached 15.37% and v0.8 reached 66.87% after task-specific training and added history. Using its own predictions, v0.8 got every step right in **127 of 899** five-command scenarios. [Study and demo](docs/PRISM_V08.md) · [Weights and results](checkpoints/prism-v0.8/)
+
 ### Prism v0.7 · Neural object binding
 
 With 2–16 objects, both transition heads tracked all 100 steps when given correct actions. For four held-out English instructions, exact final accuracy fell to 17.38% with Ettin and 0% with a linear reader. Restricting pointers to known inventory names raised this to 44.53% and 18.16% in an exploratory rerun. [Study and demo](docs/PRISM_V07.md) · [Data roadmap](docs/PRISM_DATA.md) · [Weights](checkpoints/prism-v0.7/)
@@ -306,6 +310,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Prism v0.8** | Can Ettin ground human instructions in objects and prior actions? | [Report](docs/PRISM_V08.md) · [Results](checkpoints/prism-v0.8/) |
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |

@@ -1,0 +1,66 @@
+{
+  "frozen": {
+    "count": 899,
+    "steps": [
+      {
+        "accepted": 809,
+        "exact": 527,
+        "full_path": 527
+      },
+      {
+        "accepted": 447,
+        "exact": 172,
+        "full_path": 171
+      },
+      {
+        "accepted": 266,
+        "exact": 69,
+        "full_path": 67
+      },
+      {
+        "accepted": 174,
+        "exact": 30,
+        "full_path": 29
+      },
+      {
+        "accepted": 113,
+        "exact": 17,
+        "full_path": 15
+      }
+    ],
+    "p50": 3.3449590000000002,
+    "p95": 4.02277025
+  },
+  "tuned": {
+    "count": 899,
+    "steps": [
+      {
+        "accepted": 791,
+        "exact": 637,
+        "full_path": 637
+      },
+      {
+        "accepted": 515,
+        "exact": 347,
+        "full_path": 342
+      },
+      {
+        "accepted": 391,
+        "exact": 232,
+        "full_path": 226
+      },
+      {
+        "accepted": 321,
+        "exact": 183,
+        "full_path": 171
+      },
+      {
+        "accepted": 269,
+        "exact": 144,
+        "full_path": 127
+      }
+    ],
+    "p50": 3.2965,
+    "p95": 3.8016455000000002
+  }
+}
