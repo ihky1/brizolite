@@ -1,0 +1,17 @@
+{
+  "examples": 500000,
+  "counts": {
+    "warehouse": 299096,
+    "correct": 28232,
+    "altered": 235168,
+    "human": 200904
+  },
+  "digest": "b2981df38120dc1211084a28a93a9e055bcf14cde5f6d307f96deaeef808a08b",
+  "contexts": 50533,
+  "preparation": 39.467167141,
+  "gpu": "NVIDIA A10",
+  "trainable": 3746,
+  "parameters": 16888502,
+  "seconds": 2.736902358000002,
+  "peak_bytes": 226992128
+}

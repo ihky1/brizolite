@@ -1,0 +1,480 @@
+{
+  "human": {
+    "n": 899,
+    "copy_final": 0,
+    "gold_perfect": 899,
+    "changed": 4495,
+    "v09": {
+      "complete": 897,
+      "final": 472,
+      "perfect": 416,
+      "issued": 4489,
+      "invalid": 333,
+      "binding": 0.8395995550611791,
+      "correct": [
+        807,
+        652,
+        566,
+        519,
+        472
+      ],
+      "revisions": 189,
+      "fixed": 39,
+      "spoiled": 36
+    },
+    "verify": {
+      "complete": 896,
+      "final": 476,
+      "perfect": 420,
+      "issued": 4488,
+      "invalid": 330,
+      "binding": 0.8416017797552836,
+      "correct": [
+        808,
+        660,
+        567,
+        525,
+        476
+      ],
+      "revisions": 193,
+      "fixed": 38,
+      "spoiled": 39
+    },
+    "full": {
+      "complete": 894,
+      "final": 479,
+      "perfect": 428,
+      "issued": 4481,
+      "invalid": 332,
+      "binding": 0.8420467185761957,
+      "correct": [
+        808,
+        661,
+        564,
+        522,
+        479
+      ],
+      "revisions": 96,
+      "fixed": 24,
+      "spoiled": 13
+    },
+    "path_delta": [
+      0.013348164627363738,
+      0.0055617352614015575,
+      0.02224694104560623
+    ],
+    "final_delta": [
+      0.00778642936596218,
+      -0.002224694104560623,
+      0.017797552836484983
+    ]
+  },
+  "warehouse10": {
+    "n": 100,
+    "copy_final": 0,
+    "gold_perfect": 100,
+    "changed": 1000,
+    "v09": {
+      "complete": 66,
+      "final": 0,
+      "perfect": 0,
+      "issued": 846,
+      "invalid": 274,
+      "binding": 0.422,
+      "correct": [
+        67,
+        46,
+        28,
+        22,
+        15,
+        9,
+        4,
+        1,
+        0,
+        0
+      ],
+      "revisions": 157,
+      "fixed": 14,
+      "spoiled": 11
+    },
+    "verify": {
+      "complete": 65,
+      "final": 2,
+      "perfect": 1,
+      "issued": 844,
+      "invalid": 270,
+      "binding": 0.544,
+      "correct": [
+        84,
+        69,
+        48,
+        37,
+        25,
+        16,
+        13,
+        7,
+        2,
+        2
+      ],
+      "revisions": 132,
+      "fixed": 16,
+      "spoiled": 18
+    },
+    "full": {
+      "complete": 64,
+      "final": 4,
+      "perfect": 2,
+      "issued": 841,
+      "invalid": 272,
+      "binding": 0.543,
+      "correct": [
+        84,
+        68,
+        48,
+        40,
+        25,
+        17,
+        16,
+        10,
+        3,
+        4
+      ],
+      "revisions": 49,
+      "fixed": 17,
+      "spoiled": 5
+    },
+    "path_delta": [
+      0.02,
+      0.0,
+      0.05
+    ],
+    "final_delta": [
+      0.04,
+      0.01,
+      0.08
+    ]
+  },
+  "game10": {
+    "n": 100,
+    "copy_final": 0,
+    "gold_perfect": 100,
+    "changed": 1000,
+    "v09": {
+      "complete": 99,
+      "final": 0,
+      "perfect": 0,
+      "issued": 997,
+      "invalid": 418,
+      "binding": 0.44,
+      "correct": [
+        43,
+        24,
+        15,
+        7,
+        3,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "revisions": 259,
+      "fixed": 17,
+      "spoiled": 14
+    },
+    "verify": {
+      "complete": 94,
+      "final": 0,
+      "perfect": 0,
+      "issued": 985,
+      "invalid": 406,
+      "binding": 0.569,
+      "correct": [
+        54,
+        42,
+        20,
+        15,
+        9,
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      "revisions": 262,
+      "fixed": 15,
+      "spoiled": 21
+    },
+    "full": {
+      "complete": 87,
+      "final": 0,
+      "perfect": 0,
+      "issued": 959,
+      "invalid": 393,
+      "binding": 0.537,
+      "correct": [
+        54,
+        43,
+        22,
+        16,
+        11,
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      "revisions": 63,
+      "fixed": 7,
+      "spoiled": 4
+    },
+    "path_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_delta": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "warehouse20": {
+    "n": 100,
+    "copy_final": 0,
+    "gold_perfect": 100,
+    "changed": 2000,
+    "v09": {
+      "complete": 19,
+      "final": 1,
+      "perfect": 0,
+      "issued": 1251,
+      "invalid": 505,
+      "binding": 0.2545,
+      "correct": [
+        75,
+        54,
+        26,
+        16,
+        7,
+        6,
+        3,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "revisions": 272,
+      "fixed": 10,
+      "spoiled": 17
+    },
+    "verify": {
+      "complete": 14,
+      "final": 1,
+      "perfect": 0,
+      "issued": 1228,
+      "invalid": 488,
+      "binding": 0.3395,
+      "correct": [
+        89,
+        77,
+        53,
+        36,
+        21,
+        14,
+        15,
+        9,
+        4,
+        3,
+        4,
+        5,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "revisions": 262,
+      "fixed": 29,
+      "spoiled": 37
+    },
+    "full": {
+      "complete": 10,
+      "final": 0,
+      "perfect": 0,
+      "issued": 1217,
+      "invalid": 493,
+      "binding": 0.3295,
+      "correct": [
+        89,
+        77,
+        56,
+        37,
+        22,
+        18,
+        16,
+        8,
+        4,
+        4,
+        5,
+        4,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "revisions": 74,
+      "fixed": 20,
+      "spoiled": 12
+    },
+    "path_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_delta": [
+      -0.01,
+      -0.03,
+      0.0
+    ]
+  },
+  "game20": {
+    "n": 100,
+    "copy_final": 0,
+    "gold_perfect": 100,
+    "changed": 2000,
+    "v09": {
+      "complete": 6,
+      "final": 1,
+      "perfect": 0,
+      "issued": 1524,
+      "invalid": 870,
+      "binding": 0.2675,
+      "correct": [
+        54,
+        36,
+        15,
+        6,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "revisions": 454,
+      "fixed": 9,
+      "spoiled": 15
+    },
+    "verify": {
+      "complete": 6,
+      "final": 1,
+      "perfect": 0,
+      "issued": 1502,
+      "invalid": 852,
+      "binding": 0.3425,
+      "correct": [
+        62,
+        48,
+        22,
+        14,
+        8,
+        4,
+        2,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "revisions": 468,
+      "fixed": 17,
+      "spoiled": 20
+    },
+    "full": {
+      "complete": 4,
+      "final": 0,
+      "perfect": 0,
+      "issued": 1368,
+      "invalid": 736,
+      "binding": 0.3275,
+      "correct": [
+        62,
+        49,
+        24,
+        15,
+        8,
+        5,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "revisions": 108,
+      "fixed": 14,
+      "spoiled": 9
+    },
+    "path_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_delta": [
+      -0.01,
+      -0.03,
+      0.0
+    ]
+  },
+  "v09_ms": [
+    7.584833,
+    9.254299999999999
+  ],
+  "full_ms": [
+    8.023875,
+    9.5418146
+  ]
+}

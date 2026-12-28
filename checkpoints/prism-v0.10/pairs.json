@@ -1,0 +1,32 @@
+{
+  "alchemy": {
+    "v09": {
+      "pairs": 256,
+      "both": 184
+    },
+    "full": {
+      "pairs": 256,
+      "both": 215
+    }
+  },
+  "warehouse": {
+    "v09": {
+      "pairs": 256,
+      "both": 160
+    },
+    "full": {
+      "pairs": 256,
+      "both": 199
+    }
+  },
+  "game": {
+    "v09": {
+      "pairs": 256,
+      "both": 83
+    },
+    "full": {
+      "pairs": 256,
+      "both": 108
+    }
+  }
+}

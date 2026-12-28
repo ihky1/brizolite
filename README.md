@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.10 · Learned verification
+
+A 3,746-parameter verifier on frozen Ettin 17M trained on **500,000 candidate checks** across 50,533 contexts. On 899 human Alchemy sequences, perfect five-step runs rose from 416 to **428** with the same search width. On 100 synthetic 20-step game sequences, neither version got every step right. [Study and demo](docs/PRISM_V010.md) · [Weights and results](checkpoints/prism-v0.10/)
+
 ### Prism v0.9 · Self-correcting world model
 
 With the same four-hypothesis search, Ettin 17M got all five states right in **416 of 899** human-written Alchemy scenarios, up from 211 with v0.8 weights. Repeating the original examples at the same training budget yielded 395. Revising earlier states improved final accuracy (472 vs 458 correct) but reduced perfect runs (416 vs 427) compared with choosing one legal action at each step. [Study and demo](docs/PRISM_V09.md) · [Weights and results](checkpoints/prism-v0.9/)
@@ -187,6 +191,10 @@ models. A listing below does not imply a measured comparison or a popularity ran
 | [GLiClass](https://github.com/knowledgator/gliclass) and [GLiNER2](https://github.com/fastino-ai/GLiNER2) | Adjacent zero-shot classification and schema extraction | Unmeasured |
 | DistilBERT MNLI and MiniLM2 NLI | Local entailment baselines for binary judgments | Measured below |
 
+### Practical checks · Ray v6.5 CLI
+
+With short input windows, the default CLI reached 47.31% on BoolQ validation (always Yes 62.17%). Sorting BM25’s top ten SciFact results by Ray’s relevance answer reduced nDCG@10 from 0.662 to 0.370. These zero-shot probes use a single prompt each. [Protocol](docs/PRISM_V010.md) · [Measurements](checkpoints/prism-v0.10/ray.json)
+
 ### Universal transfer · v6.6
 
 Four held-out operations, 640 scenarios, two questions per scenario.
@@ -314,6 +322,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Prism v0.10** | Can a learned verifier prevent harmful revisions? | [Report](docs/PRISM_V010.md) · [Results](checkpoints/prism-v0.10/) |
 | **Prism v0.9** | Can predicted histories, clarification and state revision improve five-step execution? | [Report](docs/PRISM_V09.md) · [Results](checkpoints/prism-v0.9/) |
 | **Prism v0.8** | Can Ettin ground human instructions in objects and prior actions? | [Report](docs/PRISM_V08.md) · [Results](checkpoints/prism-v0.8/) |
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |

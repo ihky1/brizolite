@@ -29,8 +29,8 @@ def remote(version):
 
 def main():
     version = sys.argv[1] if len(sys.argv)>1 else "6"
-    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"],["jepa02"],["jepa02x"],["prism"],["prism03"],["prism04"],["prism05"],["prism06"],["prism07"],["prism08"],["prism09"]):
-        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66, 7, jepa02, jepa02x, prism, prism03, prism04, prism05, prism06, prism07, prism08 or prism09")
+    if sys.argv[1:] not in ([],["61"],["62"],["63"],["64"],["65"],["65r"],["66"],["7"],["jepa02"],["jepa02x"],["prism"],["prism03"],["prism04"],["prism05"],["prism06"],["prism07"],["prism08"],["prism09"],["prism10"]):
+        raise SystemExit("Expected no arguments, 61, 62, 63, 64, 65, 65r, 66, 7, jepa02, jepa02x, prism, prism03, prism04, prism05, prism06, prism07, prism08, prism09 or prism10")
     if os.getenv("MODAL_ZERO_SPEND_CONFIRMED")!="yes":
         raise SystemExit("Verify available free credits and Workspace spend limit $0 first.")
     bundle = ROOT/f"runs/input{version}.zip"
@@ -51,15 +51,19 @@ def main():
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/vprism*.py",
                         "experiments/prism*data.py","experiments/prism07_model.py","experiments/jepa/*.py",
                         ".ettin/*.json",".ettin/pytorch_model.bin"]
-        if version in ("prism08","prism09"):
+        if version in ("prism08","prism09","prism10"):
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/vprism08.py",
                         "experiments/prism08_data.py","experiments/prism07_data.py","experiments/prism07_model.py",
                         ".ettin/*.json",".ettin/pytorch_model.bin","runs/prism08/ground.json",
                         "checkpoints/prism-v0.7/ettin.safetensors"]
-        if version=="prism09":
+        if version in ("prism09","prism10"):
             patterns += ["experiments/vprism09.py","experiments/prism09_data.py","experiments/prism08_demo.py",
                          "experiments/prism08_guard.py","runs/prism08/train.json",
                          "checkpoints/prism-v0.8/tuned.safetensors","checkpoints/prism-v0.8/results.json"]
+        if version=="prism10":
+            patterns.remove("runs/prism08/ground.json")
+            patterns += ["experiments/vprism10.py","experiments/prism10_data.py","experiments/prism09_demo.py",
+                         "checkpoints/prism-v0.9/expanded.safetensors","checkpoints/prism-v0.9/results.json"]
         if version=="7":
             patterns = ["LICENSE","brizolite/*.py","experiments/__init__.py","experiments/v7.py",
                         ".ettin/*.json",".ettin/pytorch_model.bin","checkpoints/nano-v6.6/full/joint-*.safetensors"]
@@ -68,7 +72,7 @@ def main():
                 "runs/ettin68/*.json","runs/ettin68/pytorch_model.bin",
                 "checkpoints/nano-v6.2/training.json","checkpoints/nano-v6.2/mixed/joint-*.safetensors"]
         for pattern in patterns:
-            if version not in ("63","7","prism","prism03","prism04","prism05","prism06","prism08","prism09") and pattern.startswith("checkpoints/"):
+            if version not in ("63","7","prism","prism03","prism04","prism05","prism06","prism08","prism09","prism10") and pattern.startswith("checkpoints/"):
                 pattern = ("checkpoints/nano-v6.5/semantic/joint-*.safetensors" if version=="66"
                            else "checkpoints/nano-v6.4/binding/joint-*.safetensors" if version in ("65","65r")
                            else "checkpoints/nano-v6.3/nano/joint-*.safetensors" if version=="64"
@@ -86,7 +90,7 @@ def main():
     with modal.enable_output(), app.run():
         result = job.remote(version)
     with ZipFile(BytesIO(result)) as z:
-        assert len(z.namelist()) == {"prism09":3,"prism08":5,"prism07":6,"prism06":5,"prism05":5,"prism04":5,"prism03":3,"prism":3,"jepa02x":4,"jepa02":13,"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
+        assert len(z.namelist()) == {"prism10":2,"prism09":3,"prism08":5,"prism07":6,"prism06":5,"prism05":5,"prism04":5,"prism03":3,"prism":3,"jepa02x":4,"jepa02":13,"7":4,"66":11,"65r":5,"65":8,"64":8,"63":10,"62":19}.get(version,13) and z.testzip() is None
         z.extractall(ROOT/f"runs/v{version}")
 
 
