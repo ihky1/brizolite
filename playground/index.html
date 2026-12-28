@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Playground · brizolite</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body><main>
+<header><img src="/logo.svg" width="147" alt="brizolite"><span class="spacer"></span><small id="live"></small><button id="lang"></button><button id="help">?</button></header>
+<div class="intro"><h1>Play<span>ground</span></h1><nav id="modes"></nav></div><section id="simple" hidden></section><div id="labMode"><div class="tools"><button id="undo">↶</button><button id="reset">↺</button><button id="next"></button></div>
+<section class="top">
+<div class="lab"><div class="line"><small id="round"></small><small id="turn"></small></div>
+<h2 id="mission"></h2><p id="tip"></p><div id="board"></div><div id="progress"></div><div id="hint"></div></div>
+<form id="goal">
+<div class="line"><h2 id="gt"></h2><img src="/mark.svg" width="36" alt=""></div>
+<label id="tl"></label><div id="targets"></div>
+<div id="presets"></div><details><summary id="custom"></summary><label id="rl" for="rule"></label>
+<div class="entry"><input id="rule" value="rank first" maxlength="120" required autocomplete="off"><button type="submit" id="run">→</button></div>
+<div id="trace"></div></details><p id="how"></p>
+</form>
+</section>
+<div id="notice" role="status"></div>
+<div class="line heading"><h2 id="ft"></h2><small id="time"></small></div>
+<div id="cards"></div>
+<button id="more"></button>
+<section id="history"></section>
+</div><footer>BRIZOLITE &nbsp; / &nbsp; RAY v8.3 · v9.2 &nbsp; + &nbsp; PRISM v0.10</footer>
+</main>
+<dialog id="guide"><button id="close">×</button><div id="guideBody"></div></dialog>
+</body></html>
