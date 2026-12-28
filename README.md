@@ -41,6 +41,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9.5 · Hybrid Semantic Reasoning
+
+One 17M encoder, two decision heads. On 56 fresh synthetic pairs the hybrid scored 12.27% vs 8.33% for the v9.4 parser (+3.94 pp, conditional interval −2.31 to +8.10). Legacy exact dropped 5.06 pp. On selected human SCONE commands it found affected positions in 96.25% of removals and 10.42% of swaps. A lexical control solves this filtered subset. No default changes.
+
+[Study](docs/RAY_V95.md) · [Weights](checkpoints/ray-v9.5/) · [Results](checkpoints/ray-v9.5/summary.json) · [Ray + Prism](checkpoints/ray-v9.5/planning.json) · [Roadmap](docs/ROADMAP.md)
+
 ### Ray v9.4 · Semantic Logic
 
 17M, three seeds. On 56 fresh synthetic pairs the parser improved from 2.08% to 6.25% macro paired exact. Removing the extra answer loss yielded 6.94%. Direct prediction reached 13.43% but lost 18.90 pp on legacy exact. On the earlier v9.3 transfer panel, paired exact rose from 49.07% to 83.33%. Playground keeps v9.3.
