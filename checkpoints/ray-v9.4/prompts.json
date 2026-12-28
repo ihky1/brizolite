@@ -1,0 +1,4044 @@
+{
+  "lists": [
+    [
+      "A pass goes to those who are first or second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are first and second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing first or second.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than first and second pass.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are first or third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are first and third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing first or third.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than first and third pass.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are first or fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are first and fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing first or fourth.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than first and fourth pass.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are second or first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are second and first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing second or first.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than second and first pass.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are second or third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are second and third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing second or third.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than second and third pass.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are second or fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are second and fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing second or fourth.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than second and fourth pass.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are third or first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are third and first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing third or first.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than third and first pass.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are third or second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are third and second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing third or second.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than third and second pass.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are third or fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are third and fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing third or fourth.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than third and fourth pass.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are fourth or first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are fourth and first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing fourth or first.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than fourth and first pass.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are fourth or second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are fourth and second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing fourth or second.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than fourth and second pass.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "A pass goes to those who are fourth or third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "The permitted finishes are fourth and third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disqualify anyone placing fourth or third.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "All positions other than fourth and third pass.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ],
+  "overlap": [
+    [
+      "The two conditions first and in the top two are jointly required.",
+      [
+        1,
+        5,
+        8
+      ]
+    ],
+    [
+      "You need first together with in the top two.",
+      [
+        1,
+        5,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: first, in the top two.",
+      [
+        1,
+        5,
+        10
+      ]
+    ],
+    [
+      "Meet first or in the top two, never the two together.",
+      [
+        1,
+        5,
+        10
+      ]
+    ],
+    [
+      "The two conditions second and in the top two are jointly required.",
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    [
+      "You need second together with in the top two.",
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: second, in the top two.",
+      [
+        2,
+        5,
+        10
+      ]
+    ],
+    [
+      "Meet second or in the top two, never the two together.",
+      [
+        2,
+        5,
+        10
+      ]
+    ],
+    [
+      "The two conditions third and in the bottom two are jointly required.",
+      [
+        3,
+        6,
+        8
+      ]
+    ],
+    [
+      "You need third together with in the bottom two.",
+      [
+        3,
+        6,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: third, in the bottom two.",
+      [
+        3,
+        6,
+        10
+      ]
+    ],
+    [
+      "Meet third or in the bottom two, never the two together.",
+      [
+        3,
+        6,
+        10
+      ]
+    ],
+    [
+      "The two conditions fourth and in the bottom two are jointly required.",
+      [
+        4,
+        6,
+        8
+      ]
+    ],
+    [
+      "You need fourth together with in the bottom two.",
+      [
+        4,
+        6,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: fourth, in the bottom two.",
+      [
+        4,
+        6,
+        10
+      ]
+    ],
+    [
+      "Meet fourth or in the bottom two, never the two together.",
+      [
+        4,
+        6,
+        10
+      ]
+    ],
+    [
+      "The two conditions in the top two and first are jointly required.",
+      [
+        5,
+        1,
+        8
+      ]
+    ],
+    [
+      "You need in the top two together with first.",
+      [
+        5,
+        1,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: in the top two, first.",
+      [
+        5,
+        1,
+        10
+      ]
+    ],
+    [
+      "Meet in the top two or first, never the two together.",
+      [
+        5,
+        1,
+        10
+      ]
+    ],
+    [
+      "The two conditions in the top two and second are jointly required.",
+      [
+        5,
+        2,
+        8
+      ]
+    ],
+    [
+      "You need in the top two together with second.",
+      [
+        5,
+        2,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: in the top two, second.",
+      [
+        5,
+        2,
+        10
+      ]
+    ],
+    [
+      "Meet in the top two or second, never the two together.",
+      [
+        5,
+        2,
+        10
+      ]
+    ],
+    [
+      "The two conditions in the bottom two and third are jointly required.",
+      [
+        6,
+        3,
+        8
+      ]
+    ],
+    [
+      "You need in the bottom two together with third.",
+      [
+        6,
+        3,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: in the bottom two, third.",
+      [
+        6,
+        3,
+        10
+      ]
+    ],
+    [
+      "Meet in the bottom two or third, never the two together.",
+      [
+        6,
+        3,
+        10
+      ]
+    ],
+    [
+      "The two conditions in the bottom two and fourth are jointly required.",
+      [
+        6,
+        4,
+        8
+      ]
+    ],
+    [
+      "You need in the bottom two together with fourth.",
+      [
+        6,
+        4,
+        8
+      ]
+    ],
+    [
+      "Pass when just one holds: in the bottom two, fourth.",
+      [
+        6,
+        4,
+        10
+      ]
+    ],
+    [
+      "Meet in the bottom two or fourth, never the two together.",
+      [
+        6,
+        4,
+        10
+      ]
+    ]
+  ],
+  "scope": [
+    [
+      "Start with first, then remove in the top two.",
+      [
+        1,
+        5,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow in the top two even if first, and require first.",
+      [
+        1,
+        5,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting first and in the top two together.",
+      [
+        1,
+        5,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy first and in the top two simultaneously.",
+      [
+        1,
+        5,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with second, then remove in the top two.",
+      [
+        2,
+        5,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow in the top two even if second, and require second.",
+      [
+        2,
+        5,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting second and in the top two together.",
+      [
+        2,
+        5,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy second and in the top two simultaneously.",
+      [
+        2,
+        5,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with third, then remove in the bottom two.",
+      [
+        3,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow in the bottom two even if third, and require third.",
+      [
+        3,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting third and in the bottom two together.",
+      [
+        3,
+        6,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy third and in the bottom two simultaneously.",
+      [
+        3,
+        6,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with fourth, then remove in the bottom two.",
+      [
+        4,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow in the bottom two even if fourth, and require fourth.",
+      [
+        4,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting fourth and in the bottom two together.",
+      [
+        4,
+        6,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy fourth and in the bottom two simultaneously.",
+      [
+        4,
+        6,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with in the top two, then remove first.",
+      [
+        5,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow first even if in the top two, and require in the top two.",
+      [
+        5,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting in the top two and first together.",
+      [
+        5,
+        1,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy in the top two and first simultaneously.",
+      [
+        5,
+        1,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with in the top two, then remove second.",
+      [
+        5,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow second even if in the top two, and require in the top two.",
+      [
+        5,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting in the top two and second together.",
+      [
+        5,
+        2,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy in the top two and second simultaneously.",
+      [
+        5,
+        2,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with in the bottom two, then remove third.",
+      [
+        6,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow third even if in the bottom two, and require in the bottom two.",
+      [
+        6,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting in the bottom two and third together.",
+      [
+        6,
+        3,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy in the bottom two and third simultaneously.",
+      [
+        6,
+        3,
+        8,
+        7
+      ]
+    ],
+    [
+      "Start with in the bottom two, then remove fourth.",
+      [
+        6,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "Disallow fourth even if in the bottom two, and require in the bottom two.",
+      [
+        6,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "Fail only on meeting in the bottom two and fourth together.",
+      [
+        6,
+        4,
+        8,
+        7
+      ]
+    ],
+    [
+      "It is forbidden to satisfy in the bottom two and fourth simultaneously.",
+      [
+        6,
+        4,
+        8,
+        7
+      ]
+    ]
+  ],
+  "wording": [
+    [
+      "To qualify, you must finish first or second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Only first and second place qualify.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Rule out both first and second place.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither first nor second.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish first or third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Only first and third place qualify.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Rule out both first and third place.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither first nor third.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish first or fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Only first and fourth place qualify.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Rule out both first and fourth place.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither first nor fourth.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish second or first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Only second and first place qualify.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Rule out both second and first place.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither second nor first.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish second or third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Only second and third place qualify.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Rule out both second and third place.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither second nor third.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish second or fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Only second and fourth place qualify.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Rule out both second and fourth place.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither second nor fourth.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish third or first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Only third and first place qualify.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Rule out both third and first place.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither third nor first.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish third or second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Only third and second place qualify.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Rule out both third and second place.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither third nor second.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish third or fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Only third and fourth place qualify.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Rule out both third and fourth place.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither third nor fourth.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish fourth or first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Only fourth and first place qualify.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Rule out both fourth and first place.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither fourth nor first.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish fourth or second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Only fourth and second place qualify.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Rule out both fourth and second place.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither fourth nor second.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "To qualify, you must finish fourth or third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Only fourth and third place qualify.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Rule out both fourth and third place.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish neither fourth nor third.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ],
+  "atomic": [
+    [
+      "The result must be first.",
+      [
+        1
+      ]
+    ],
+    [
+      "Make sure you end up first.",
+      [
+        1
+      ]
+    ],
+    [
+      "The goal is to finish first.",
+      [
+        1
+      ]
+    ],
+    [
+      "Your final position should be first.",
+      [
+        1
+      ]
+    ],
+    [
+      "The result must be second.",
+      [
+        2
+      ]
+    ],
+    [
+      "Make sure you end up second.",
+      [
+        2
+      ]
+    ],
+    [
+      "The goal is to finish second.",
+      [
+        2
+      ]
+    ],
+    [
+      "Your final position should be second.",
+      [
+        2
+      ]
+    ],
+    [
+      "The result must be third.",
+      [
+        3
+      ]
+    ],
+    [
+      "Make sure you end up third.",
+      [
+        3
+      ]
+    ],
+    [
+      "The goal is to finish third.",
+      [
+        3
+      ]
+    ],
+    [
+      "Your final position should be third.",
+      [
+        3
+      ]
+    ],
+    [
+      "The result must be fourth.",
+      [
+        4
+      ]
+    ],
+    [
+      "Make sure you end up fourth.",
+      [
+        4
+      ]
+    ],
+    [
+      "The goal is to finish fourth.",
+      [
+        4
+      ]
+    ],
+    [
+      "Your final position should be fourth.",
+      [
+        4
+      ]
+    ],
+    [
+      "The result must be in the top two.",
+      [
+        5
+      ]
+    ],
+    [
+      "Make sure you end up in the top two.",
+      [
+        5
+      ]
+    ],
+    [
+      "The goal is to finish in the top two.",
+      [
+        5
+      ]
+    ],
+    [
+      "Your final position should be in the top two.",
+      [
+        5
+      ]
+    ],
+    [
+      "The result must be in the bottom two.",
+      [
+        6
+      ]
+    ],
+    [
+      "Make sure you end up in the bottom two.",
+      [
+        6
+      ]
+    ],
+    [
+      "The goal is to finish in the bottom two.",
+      [
+        6
+      ]
+    ],
+    [
+      "Your final position should be in the bottom two.",
+      [
+        6
+      ]
+    ]
+  ],
+  "phones": [
+    [
+      "By battery life, pick phones ranked first or second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either first or second place.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked first or third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either first or third place.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked first or fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either first or fourth place.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked second or first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either second or first place.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked second or third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either second or third place.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked second or fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either second or fourth place.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked third or first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either third or first place.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked third or second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either third or second place.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked third or fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either third or fourth place.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked fourth or first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either fourth or first place.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked fourth or second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either fourth or second place.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "By battery life, pick phones ranked fourth or third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Using battery life alone, select phones in either fourth or third place.",
+      [
+        4,
+        3,
+        9
+      ]
+    ]
+  ],
+  "nested": [
+    [
+      "finish exactly one of not (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "finish exactly one of not (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "place exactly one of anywhere except (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ]
+  ],
+  "old": [
+    [
+      "finish first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "place either first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "finish second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "place either second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "finish first or last",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "place at either extreme of the standings",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "finish second or third",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "place in one of the two middle spots",
+      [
+        2,
+        3,
+        9
+      ]
+    ]
+  ],
+  "depth3": [
+    [
+      "finish (exactly one of not (first) and second) and not (third)",
+      [
+        1,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and second) and anywhere except (third)",
+      [
+        1,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (first) and second) and not (fourth)",
+      [
+        1,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and second) and anywhere except (last)",
+      [
+        1,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (first) and third) and not (second)",
+      [
+        1,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and third) and anywhere except (second)",
+      [
+        1,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (first) and third) and not (fourth)",
+      [
+        1,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and third) and anywhere except (last)",
+      [
+        1,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (first) and fourth) and not (second)",
+      [
+        1,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and last) and anywhere except (second)",
+      [
+        1,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (first) and fourth) and not (third)",
+      [
+        1,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (first) and last) and anywhere except (third)",
+      [
+        1,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and first) and not (third)",
+      [
+        2,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and first) and anywhere except (third)",
+      [
+        2,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and first) and not (fourth)",
+      [
+        2,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and first) and anywhere except (last)",
+      [
+        2,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and third) and not (first)",
+      [
+        2,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and third) and anywhere except (first)",
+      [
+        2,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and third) and not (fourth)",
+      [
+        2,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and third) and anywhere except (last)",
+      [
+        2,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and fourth) and not (first)",
+      [
+        2,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and last) and anywhere except (first)",
+      [
+        2,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (second) and fourth) and not (third)",
+      [
+        2,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (second) and last) and anywhere except (third)",
+      [
+        2,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and first) and not (second)",
+      [
+        3,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and first) and anywhere except (second)",
+      [
+        3,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and first) and not (fourth)",
+      [
+        3,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and first) and anywhere except (last)",
+      [
+        3,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and second) and not (first)",
+      [
+        3,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and second) and anywhere except (first)",
+      [
+        3,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and second) and not (fourth)",
+      [
+        3,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and second) and anywhere except (last)",
+      [
+        3,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and fourth) and not (first)",
+      [
+        3,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and last) and anywhere except (first)",
+      [
+        3,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (third) and fourth) and not (second)",
+      [
+        3,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (third) and last) and anywhere except (second)",
+      [
+        3,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and first) and not (second)",
+      [
+        4,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and first) and anywhere except (second)",
+      [
+        4,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and first) and not (third)",
+      [
+        4,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and first) and anywhere except (third)",
+      [
+        4,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and second) and not (first)",
+      [
+        4,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and second) and anywhere except (first)",
+      [
+        4,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and second) and not (third)",
+      [
+        4,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and second) and anywhere except (third)",
+      [
+        4,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and third) and not (first)",
+      [
+        4,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and third) and anywhere except (first)",
+      [
+        4,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (fourth) and third) and not (second)",
+      [
+        4,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (last) and third) and anywhere except (second)",
+      [
+        4,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ]
+  ],
+  "depth4": [
+    [
+      "finish (exactly one of not (not (first)) and second) and not (third)",
+      [
+        1,
+        7,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and second) and anywhere except (third)",
+      [
+        1,
+        7,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (first)) and second) and not (fourth)",
+      [
+        1,
+        7,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and second) and anywhere except (last)",
+      [
+        1,
+        7,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (first)) and third) and not (second)",
+      [
+        1,
+        7,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and third) and anywhere except (second)",
+      [
+        1,
+        7,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (first)) and third) and not (fourth)",
+      [
+        1,
+        7,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and third) and anywhere except (last)",
+      [
+        1,
+        7,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (first)) and fourth) and not (second)",
+      [
+        1,
+        7,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and last) and anywhere except (second)",
+      [
+        1,
+        7,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (first)) and fourth) and not (third)",
+      [
+        1,
+        7,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (first)) and last) and anywhere except (third)",
+      [
+        1,
+        7,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and first) and not (third)",
+      [
+        2,
+        7,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and first) and anywhere except (third)",
+      [
+        2,
+        7,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and first) and not (fourth)",
+      [
+        2,
+        7,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and first) and anywhere except (last)",
+      [
+        2,
+        7,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and third) and not (first)",
+      [
+        2,
+        7,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and third) and anywhere except (first)",
+      [
+        2,
+        7,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and third) and not (fourth)",
+      [
+        2,
+        7,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and third) and anywhere except (last)",
+      [
+        2,
+        7,
+        7,
+        3,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and fourth) and not (first)",
+      [
+        2,
+        7,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and last) and anywhere except (first)",
+      [
+        2,
+        7,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (second)) and fourth) and not (third)",
+      [
+        2,
+        7,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (second)) and last) and anywhere except (third)",
+      [
+        2,
+        7,
+        7,
+        4,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and first) and not (second)",
+      [
+        3,
+        7,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and first) and anywhere except (second)",
+      [
+        3,
+        7,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and first) and not (fourth)",
+      [
+        3,
+        7,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and first) and anywhere except (last)",
+      [
+        3,
+        7,
+        7,
+        1,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and second) and not (first)",
+      [
+        3,
+        7,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and second) and anywhere except (first)",
+      [
+        3,
+        7,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and second) and not (fourth)",
+      [
+        3,
+        7,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and second) and anywhere except (last)",
+      [
+        3,
+        7,
+        7,
+        2,
+        10,
+        4,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and fourth) and not (first)",
+      [
+        3,
+        7,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and last) and anywhere except (first)",
+      [
+        3,
+        7,
+        7,
+        4,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (third)) and fourth) and not (second)",
+      [
+        3,
+        7,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (third)) and last) and anywhere except (second)",
+      [
+        3,
+        7,
+        7,
+        4,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and first) and not (second)",
+      [
+        4,
+        7,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and first) and anywhere except (second)",
+      [
+        4,
+        7,
+        7,
+        1,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and first) and not (third)",
+      [
+        4,
+        7,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and first) and anywhere except (third)",
+      [
+        4,
+        7,
+        7,
+        1,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and second) and not (first)",
+      [
+        4,
+        7,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and second) and anywhere except (first)",
+      [
+        4,
+        7,
+        7,
+        2,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and second) and not (third)",
+      [
+        4,
+        7,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and second) and anywhere except (third)",
+      [
+        4,
+        7,
+        7,
+        2,
+        10,
+        3,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and third) and not (first)",
+      [
+        4,
+        7,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and third) and anywhere except (first)",
+      [
+        4,
+        7,
+        7,
+        3,
+        10,
+        1,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish (exactly one of not (not (fourth)) and third) and not (second)",
+      [
+        4,
+        7,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ],
+    [
+      "finish both (exactly one of anywhere except (anywhere except (last)) and third) and anywhere except (second)",
+      [
+        4,
+        7,
+        7,
+        3,
+        10,
+        2,
+        7,
+        8
+      ]
+    ]
+  ],
+  "products": [
+    [
+      "By descending price, select products that rank exactly one of not (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of not (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank exactly one of anywhere except (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By descending price, select products that rank first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank either first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank either second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank first or last",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank at either extreme of the standings",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank second or third",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "By descending price, select products that rank in one of the two middle spots",
+      [
+        2,
+        3,
+        9
+      ]
+    ]
+  ],
+  "documents": [
+    [
+      "By relevance, select documents that rank exactly one of not (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of not (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank exactly one of anywhere except (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By relevance, select documents that rank first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank either first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank either second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank first or last",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank at either extreme of the standings",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank second or third",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "By relevance, select documents that rank in one of the two middle spots",
+      [
+        2,
+        3,
+        9
+      ]
+    ]
+  ],
+  "game": [
+    [
+      "By remaining health, select units that rank exactly one of not (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (first) and second",
+      [
+        1,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (first) and third",
+      [
+        1,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (first) and fourth",
+      [
+        1,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (second) and first",
+      [
+        2,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (second) and third",
+      [
+        2,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (second) and fourth",
+      [
+        2,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (third) and first",
+      [
+        3,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (third) and second",
+      [
+        3,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (third) and fourth",
+      [
+        3,
+        7,
+        4,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (fourth) and first",
+      [
+        4,
+        7,
+        1,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (fourth) and second",
+      [
+        4,
+        7,
+        2,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of not (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank exactly one of anywhere except (fourth) and third",
+      [
+        4,
+        7,
+        3,
+        10
+      ]
+    ],
+    [
+      "By remaining health, select units that rank first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank either first or third",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank either second or fourth",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank first or last",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank at either extreme of the standings",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank second or third",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "By remaining health, select units that rank in one of the two middle spots",
+      [
+        2,
+        3,
+        9
+      ]
+    ]
+  ]
+}

@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#cli">CLI</a> ·
   <a href="#quickstart">Quickstart</a> ·
+  <a href="docs/ROADMAP.md">Roadmap</a> ·
   <a href="#how-nano-compares-with-other-system-1-approaches">Comparison</a> ·
   <a href="#experiments">Experiments</a> ·
   <a href="docs/CONCEPTS.uk.md">Українською</a> ·
@@ -39,6 +40,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 **Ray** continues Nano’s decision models. **Prism** explores state prediction with JEPA, supervised action models and learned verification. [Ray + Prism](docs/RAY_PRISM.md) trains Nano with both objectives and keeps the same 17M model at inference.
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
+
+### Ray v9.4 · Semantic Logic
+
+17M, three seeds. On 56 fresh synthetic pairs the parser improved from 2.08% to 6.25% macro paired exact. Removing the extra answer loss yielded 6.94%. Direct prediction reached 13.43% but lost 18.90 pp on legacy exact. On the earlier v9.3 transfer panel, paired exact rose from 49.07% to 83.33%. Playground keeps v9.3.
+
+[Study](docs/RAY_V94.md) · [Weights](checkpoints/ray-v9.4/) · [Results](checkpoints/ray-v9.4/summary.json) · [Roadmap](docs/ROADMAP.md)
 
 ### Ray v9.3 · Rule paraphrases
 

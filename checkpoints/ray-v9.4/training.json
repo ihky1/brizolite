@@ -1,0 +1,75 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "sha256": "d62983f20e7dabb04d452c87f63d43746e8716c98b3e1f1092723c617d40521e",
+  "seeds": {
+    "17": {
+      "parser": {
+        "seconds": 27.457731461,
+        "steps": 2500,
+        "peak": 505593856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "slots": {
+        "seconds": 25.104605848999995,
+        "steps": 2500,
+        "peak": 506553856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "direct": {
+        "seconds": 25.32244355200001,
+        "steps": 2500,
+        "peak": 506503168,
+        "total": 16832396,
+        "trainable": 2265484
+      }
+    },
+    "29": {
+      "parser": {
+        "seconds": 26.34894037800001,
+        "steps": 2500,
+        "peak": 506553856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "slots": {
+        "seconds": 25.014946949000006,
+        "steps": 2500,
+        "peak": 506553856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "direct": {
+        "seconds": 24.74097005500002,
+        "steps": 2500,
+        "peak": 506503168,
+        "total": 16832396,
+        "trainable": 2265484
+      }
+    },
+    "43": {
+      "parser": {
+        "seconds": 26.042135012999978,
+        "steps": 2500,
+        "peak": 506553856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "slots": {
+        "seconds": 24.743078636000007,
+        "steps": 2500,
+        "peak": 506553856,
+        "total": 16833686,
+        "trainable": 2266774
+      },
+      "direct": {
+        "seconds": 25.76717491399998,
+        "steps": 2500,
+        "peak": 506503168,
+        "total": 16832396,
+        "trainable": 2265484
+      }
+    }
+  }
+}
