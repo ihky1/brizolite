@@ -1,0 +1,500 @@
+{
+  "17": {
+    "prism": {
+      "scenes": 899,
+      "unhandled": 1,
+      "exact_state": 0.8987764182424917,
+      "changed": 1862,
+      "gold_ray": [
+        1.0,
+        1.0
+      ],
+      "prism_ray": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_ray": [
+        0.6548016314423434,
+        0.0
+      ],
+      "prism_oracle": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_oracle": [
+        0.6548016314423434,
+        0.0
+      ]
+    },
+    "outputs": [
+      [
+        14,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        15,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        15,
+        null
+      ]
+    ],
+    "nested_accuracy": 0.7604166666666666,
+    "nested_exact": 0.041666666666666664,
+    "nested_paired": 0.75,
+    "nested_flip": 0.020833333333333332,
+    "old_accuracy": 0.875,
+    "old_exact": 0.75,
+    "old_paired": 0.75,
+    "old_flip": 0.25
+  },
+  "29": {
+    "prism": {
+      "scenes": 899,
+      "unhandled": 1,
+      "exact_state": 0.8987764182424917,
+      "changed": 1862,
+      "gold_ray": [
+        1.0,
+        1.0
+      ],
+      "prism_ray": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_ray": [
+        0.6548016314423434,
+        0.0
+      ],
+      "prism_oracle": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_oracle": [
+        0.6548016314423434,
+        0.0
+      ]
+    },
+    "outputs": [
+      [
+        2,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        12,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        13,
+        null
+      ]
+    ],
+    "nested_accuracy": 0.5104166666666666,
+    "nested_exact": 0.0,
+    "nested_paired": 0.3541666666666667,
+    "nested_flip": 0.3125,
+    "old_accuracy": 0.84375,
+    "old_exact": 0.75,
+    "old_paired": 0.6875,
+    "old_flip": 0.3125
+  },
+  "43": {
+    "prism": {
+      "scenes": 899,
+      "unhandled": 1,
+      "exact_state": 0.8987764182424917,
+      "changed": 1862,
+      "gold_ray": [
+        1.0,
+        1.0
+      ],
+      "prism_ray": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_ray": [
+        0.6548016314423434,
+        0.0
+      ],
+      "prism_oracle": [
+        0.9517982944011865,
+        0.9065520945220193
+      ],
+      "copy_oracle": [
+        0.6548016314423434,
+        0.0
+      ]
+    },
+    "outputs": [
+      [
+        2,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        2,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        0,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        12,
+        null
+      ]
+    ],
+    "nested_accuracy": 0.3958333333333333,
+    "nested_exact": 0.0,
+    "nested_paired": 0.20833333333333334,
+    "nested_flip": 0.375,
+    "old_accuracy": 0.90625,
+    "old_exact": 0.75,
+    "old_paired": 0.8125,
+    "old_flip": 0.1875
+  }
+}

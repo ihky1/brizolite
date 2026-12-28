@@ -1,0 +1,32 @@
+{
+  "17": {
+    "nested_accuracy": 0.5054166666666667,
+    "nested_exact": 0.07812499999999999,
+    "nested_paired": 0.3904166666666667,
+    "nested_flip": 0.22999999999999998,
+    "old_accuracy": 0.53671875,
+    "old_exact": 0.114375,
+    "old_paired": 0.39375,
+    "old_flip": 0.28593749999999996
+  },
+  "29": {
+    "nested_accuracy": 0.43484375,
+    "nested_exact": 0.0,
+    "nested_paired": 0.3441666666666667,
+    "nested_flip": 0.18135416666666668,
+    "old_accuracy": 0.54984375,
+    "old_exact": 0.093125,
+    "old_paired": 0.40937500000000004,
+    "old_flip": 0.2809375
+  },
+  "43": {
+    "nested_accuracy": 0.45708333333333334,
+    "nested_exact": 0.0031249999999999997,
+    "nested_paired": 0.37729166666666675,
+    "nested_flip": 0.15958333333333333,
+    "old_accuracy": 0.5423437499999999,
+    "old_exact": 0.007500000000000001,
+    "old_paired": 0.426875,
+    "old_flip": 0.23093750000000002
+  }
+}

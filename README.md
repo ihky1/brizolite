@@ -30,6 +30,14 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9.1 · Learned Rule Decomposition
+
+A 17M model predicts a seven-slot program from text. A fixed stack interpreter applies it to four ranked objects. On held-out XOR with a negated left argument, all four decisions were correct in **48.61%** of groups, compared with 1.39% for a direct mask trained on the same examples and 0% for v9 Executor. Only 24 distinct instructions were tested. Individual runs ranged from 4.17% to 100%.
+
+Prism v0.10 predicted the next state for 899 Alchemy scenes. With those forecasts, Ray solved 95.18% of explicit OR groups and 46.61% of nested groups. The combined pipeline uses two separate models. Default CLI and [Inspector](inspector/) remain unchanged.
+
+[Study and demo](docs/RAY_V91.md) · [Weights](checkpoints/ray-v9.1/) · [Results](checkpoints/ray-v9.1/summary.json) · [Prism integration](checkpoints/ray-v9.1/cascade.json)
+
 ### Ray v9 · Neural Rule Executor
 
 Two matched 16.83M models judge four named scores at once. The Executor encodes the rule separately and binds objects to rank positions using explicit numeric comparisons. Joint reads the full table with each question.
@@ -414,6 +422,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v9.1** | Does program supervision improve nested rule transfer? | [Report](docs/RAY_V91.md) · [Results](checkpoints/ray-v9.1/) |
 | **Ray v9** | Does explicit object binding help transfer to unseen rank combinations? | [Report](docs/RAY_V9.md) · [Results](checkpoints/ray-v9/) |
 | **Ray v8.4** | Can Ray combine ranking rules it learned separately? | [Report](docs/RAY_V84.md) · [Results](checkpoints/ray-v8.4/) |
 | **Ray v8.3** | Do paired prompts improve transfer to unseen operations? | [Report](docs/RAY_V83.md) · [Results](checkpoints/ray-v8.3/) |
