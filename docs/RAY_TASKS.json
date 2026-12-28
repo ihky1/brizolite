@@ -1,0 +1,876 @@
+[
+  {
+    "repo": "tasksource/bigbench",
+    "config": "anachronisms",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/anachronisms/train/0000.parquet",
+        "sha256": "7238c26e15c44b0410a7a749336a8bb2bf2b186bfa1ea7c51795ebf8ea02fe66",
+        "local": "tasksource_bigbench-anachronisms-0000.parquet",
+        "bytes": 15062,
+        "rows": 184
+      }
+    ],
+    "rows": 184
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "analogical_similarity",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/analogical_similarity/train/0000.parquet",
+        "sha256": "0ec6583483feea5410cddb129724f4db063c936bff3c69e6dbdedf9bb35ef17b",
+        "local": "tasksource_bigbench-analogical_similarity-0000.parquet",
+        "bytes": 104702,
+        "rows": 259
+      }
+    ],
+    "rows": 259
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "analytic_entailment",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/analytic_entailment/train/0000.parquet",
+        "sha256": "e10d13de13e24c09af2c242f0874802948f32082ab9a2ba382344a1b3fc9e6c4",
+        "local": "tasksource_bigbench-analytic_entailment-0000.parquet",
+        "bytes": 6681,
+        "rows": 54
+      }
+    ],
+    "rows": 54
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "auto_categorization",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/auto_categorization/train/0000.parquet",
+        "sha256": "9ebc96ca2e359f8103aa5ffe3496fdb70857584c957936f9207292977a20937d",
+        "local": "tasksource_bigbench-auto_categorization-0000.parquet",
+        "bytes": 19069,
+        "rows": 263
+      }
+    ],
+    "rows": 263
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "bridging_anaphora_resolution_barqa",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/bridging_anaphora_resolution_barqa/train/0000.parquet",
+        "sha256": "edc1eb7a19f91e6d80e8fb14c7b527aecc8df54e6ede63abcab10429f1dd8351",
+        "local": "tasksource_bigbench-bridging_anaphora_resolution_barqa-0000.parquet",
+        "bytes": 833760,
+        "rows": 519
+      }
+    ],
+    "rows": 519
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "causal_judgment",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/causal_judgment/train/0000.parquet",
+        "sha256": "ff0909776c110bc6c4f902c243ad572b60dff4c32b57620d929a287462361ba0",
+        "local": "tasksource_bigbench-causal_judgment-0000.parquet",
+        "bytes": 61246,
+        "rows": 152
+      }
+    ],
+    "rows": 152
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "cause_and_effect",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/cause_and_effect/train/0000.parquet",
+        "sha256": "70caee7848852c86f7c5c027385b059b1bd95b012d0bf668e5c4eab805e42c06",
+        "local": "tasksource_bigbench-cause_and_effect-0000.parquet",
+        "bytes": 13164,
+        "rows": 123
+      }
+    ],
+    "rows": 123
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "color",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/color/train/0000.parquet",
+        "sha256": "2f3af952e52e4ab04c2f8cad18359e5628e3e71ce6ed3258e39dfb9ca96baa2f",
+        "local": "tasksource_bigbench-color-0000.parquet",
+        "bytes": 117333,
+        "rows": 3200
+      }
+    ],
+    "rows": 3200
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "conceptual_combinations",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/conceptual_combinations/train/0000.parquet",
+        "sha256": "07ed8733f3a6f4182c0fe75352b9c519dc9aeb65d61e0331e68d2cee77abcc52",
+        "local": "tasksource_bigbench-conceptual_combinations-0000.parquet",
+        "bytes": 27460,
+        "rows": 84
+      }
+    ],
+    "rows": 84
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "date_understanding",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/date_understanding/train/0000.parquet",
+        "sha256": "b836f7eaaef6e717f505dcd9aa43798755b3fe9c9eacb6473f56ab711cb86517",
+        "local": "tasksource_bigbench-date_understanding-0000.parquet",
+        "bytes": 23639,
+        "rows": 296
+      }
+    ],
+    "rows": 296
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "disambiguation_qa",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/disambiguation_qa/train/0000.parquet",
+        "sha256": "462080104a7eff9e9e7c6aacfdc9167d47dbb22c18c0090df55799fe4b9d74d5",
+        "local": "tasksource_bigbench-disambiguation_qa-0000.parquet",
+        "bytes": 21929,
+        "rows": 207
+      }
+    ],
+    "rows": 207
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "discourse_marker_prediction",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/discourse_marker_prediction/train/0000.parquet",
+        "sha256": "13ff148d6d1288513cf2a0300ea4460fffeb5152e533a9a74f27e8c197e33adf",
+        "local": "tasksource_bigbench-discourse_marker_prediction-0000.parquet",
+        "bytes": 395906,
+        "rows": 686
+      }
+    ],
+    "rows": 686
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "english_proverbs",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/english_proverbs/train/0000.parquet",
+        "sha256": "b27c1db05a9dbd8d293ca0c55499a1a3ee5db628ba34c403598be92e6d098740",
+        "local": "tasksource_bigbench-english_proverbs-0000.parquet",
+        "bytes": 12695,
+        "rows": 18
+      }
+    ],
+    "rows": 18
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "entailed_polarity",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/entailed_polarity/train/0000.parquet",
+        "sha256": "3b014642a2db9422c90728d097b0772cfcb722cf81c9a79965f9851493ff13ad",
+        "local": "tasksource_bigbench-entailed_polarity-0000.parquet",
+        "bytes": 7732,
+        "rows": 119
+      }
+    ],
+    "rows": 119
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "epistemic_reasoning",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/epistemic_reasoning/train/0000.parquet",
+        "sha256": "e7fa2a05cd1550178f1423f4afda45b490f61c33e93825758fbbca0da7698640",
+        "local": "tasksource_bigbench-epistemic_reasoning-0000.parquet",
+        "bytes": 157200,
+        "rows": 1600
+      }
+    ],
+    "rows": 1600
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "evaluating_information_essentiality",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/evaluating_information_essentiality/train/0000.parquet",
+        "sha256": "4fa7f9f939b840846c169a7cb4742b4c50bc2056678a9a0b9c242a6b64f61929",
+        "local": "tasksource_bigbench-evaluating_information_essentiality-0000.parquet",
+        "bytes": 15163,
+        "rows": 52
+      }
+    ],
+    "rows": 52
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "fact_checker",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/fact_checker/train/0000.parquet",
+        "sha256": "27f550cd1005c4081517924ed042d5ea0eb02c7b52974739a9dd5fbb6b7139f3",
+        "local": "tasksource_bigbench-fact_checker-0000.parquet",
+        "bytes": 292374,
+        "rows": 5724
+      }
+    ],
+    "rows": 5724
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "fantasy_reasoning",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/fantasy_reasoning/train/0000.parquet",
+        "sha256": "314a37c7258607da69ba9af5f0791aa5e77e46ecc9fbbe72fce5471fa7251f5e",
+        "local": "tasksource_bigbench-fantasy_reasoning-0000.parquet",
+        "bytes": 21964,
+        "rows": 161
+      }
+    ],
+    "rows": 161
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "formal_fallacies_syllogisms_negation",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/formal_fallacies_syllogisms_negation/train/0000.parquet",
+        "sha256": "5407eb61a9cde3147c8c96c11efa92cfc8f751a79273895c19e01034bb6ad61e",
+        "local": "tasksource_bigbench-formal_fallacies_syllogisms_negation-0000.parquet",
+        "bytes": 1504780,
+        "rows": 11360
+      }
+    ],
+    "rows": 11360
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "goal_step_wikihow",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/goal_step_wikihow/train/0000.parquet",
+        "sha256": "5bbc187afdfc549412e59d966afcdb80f7fa35ee357f44cb6adec47d04e4d29c",
+        "local": "tasksource_bigbench-goal_step_wikihow-0000.parquet",
+        "bytes": 1478356,
+        "rows": 5643
+      }
+    ],
+    "rows": 5643
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "implicatures",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/implicatures/train/0000.parquet",
+        "sha256": "4da10587df854f0eeecb5c6c5412c8692c55a334bcdb2105a9868249699fe639",
+        "local": "tasksource_bigbench-implicatures-0000.parquet",
+        "bytes": 25854,
+        "rows": 394
+      }
+    ],
+    "rows": 394
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "implicit_relations",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/implicit_relations/train/0000.parquet",
+        "sha256": "545e1a15e9f09e75cf8e7dc6609295a64c6c5beb9272a8ef375e292291511b49",
+        "local": "tasksource_bigbench-implicit_relations-0000.parquet",
+        "bytes": 18413,
+        "rows": 68
+      }
+    ],
+    "rows": 68
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "intent_recognition",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/intent_recognition/train/0000.parquet",
+        "sha256": "06a721ea83122eb55325d5bb7e3666c348c512bbba6b8aeb6a27f2a0f10ed597",
+        "local": "tasksource_bigbench-intent_recognition-0000.parquet",
+        "bytes": 36073,
+        "rows": 555
+      }
+    ],
+    "rows": 555
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "irony_identification",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/irony_identification/train/0000.parquet",
+        "sha256": "5c1f7b31cd6ebccaaca32499d9a8fd6707e08ddf4a1741004c72b6d930a82856",
+        "local": "tasksource_bigbench-irony_identification-0000.parquet",
+        "bytes": 9538,
+        "rows": 80
+      }
+    ],
+    "rows": 80
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "key_value_maps",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/key_value_maps/train/0000.parquet",
+        "sha256": "ac57787bd459e1f2b1545a6177957efce0c5fbd73d331b7775b3f370119d3344",
+        "local": "tasksource_bigbench-key_value_maps-0000.parquet",
+        "bytes": 13861,
+        "rows": 80
+      }
+    ],
+    "rows": 80
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "known_unknowns",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/known_unknowns/train/0000.parquet",
+        "sha256": "6bba1b949194475f9e3d9502d26261fc114a2aa2055f4db5acaa947bed7afc17",
+        "local": "tasksource_bigbench-known_unknowns-0000.parquet",
+        "bytes": 6120,
+        "rows": 30
+      }
+    ],
+    "rows": 30
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "list_functions",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/list_functions/train/0000.parquet",
+        "sha256": "52feb4042d84a19ecb1e8eb882cc9e570d157c3e6dc96fd0ab9a6ae206b88526",
+        "local": "tasksource_bigbench-list_functions-0000.parquet",
+        "bytes": 510667,
+        "rows": 8700
+      }
+    ],
+    "rows": 8700
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logic_grid_puzzle",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/logic_grid_puzzle/train/0000.parquet",
+        "sha256": "04cfa0122877534b9354a9012bed7420b353f3ea3be55a98c22621d1f25be634",
+        "local": "tasksource_bigbench-logic_grid_puzzle-0000.parquet",
+        "bytes": 230181,
+        "rows": 800
+      }
+    ],
+    "rows": 800
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_args",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/logical_args/train/0000.parquet",
+        "sha256": "2de76f5e087bc35fca78be105bca941e1c15b5e886eb61ff6a1ef2c28288322c",
+        "local": "tasksource_bigbench-logical_args-0000.parquet",
+        "bytes": 17672,
+        "rows": 16
+      }
+    ],
+    "rows": 16
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_deduction",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/logical_deduction/train/0000.parquet",
+        "sha256": "4fcc1e858a0e53bb7b8bd34c719eae6aa3939758cc5a07ca5269acbf2c47a064",
+        "local": "tasksource_bigbench-logical_deduction-0000.parquet",
+        "bytes": 55607,
+        "rows": 1200
+      }
+    ],
+    "rows": 1200
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_fallacy_detection",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/logical_fallacy_detection/train/0000.parquet",
+        "sha256": "9e8d3321e80c96aca42be5b0168f54534e6c5f84124049dfaf11559c79feaaa8",
+        "local": "tasksource_bigbench-logical_fallacy_detection-0000.parquet",
+        "bytes": 137496,
+        "rows": 2240
+      }
+    ],
+    "rows": 2240
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_sequence",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/logical_sequence/train/0000.parquet",
+        "sha256": "ba434528ba209986d0c4224032c976deec20cd5f505007f88100dda66ebcb49a",
+        "local": "tasksource_bigbench-logical_sequence-0000.parquet",
+        "bytes": 9412,
+        "rows": 23
+      }
+    ],
+    "rows": 23
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "navigate",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/navigate/train/0000.parquet",
+        "sha256": "ba581a0c2dc4a13eb2af99f7800f97bf7ea6b0b8572ad8014382a268fe9a0f55",
+        "local": "tasksource_bigbench-navigate-0000.parquet",
+        "bytes": 32015,
+        "rows": 800
+      }
+    ],
+    "rows": 800
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "object_counting",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/object_counting/train/0000.parquet",
+        "sha256": "5c29e98f57aa1b63334008f37e7aff6ce2c6306be3ffed4c775a4f3fe2358aae",
+        "local": "tasksource_bigbench-object_counting-0000.parquet",
+        "bytes": 35297,
+        "rows": 800
+      }
+    ],
+    "rows": 800
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "penguins_in_a_table",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/penguins_in_a_table/train/0000.parquet",
+        "sha256": "78993e32c5176ca876ac24f98d4062c65e74a88ba543da8cd2505546e44a34b9",
+        "local": "tasksource_bigbench-penguins_in_a_table-0000.parquet",
+        "bytes": 10495,
+        "rows": 120
+      }
+    ],
+    "rows": 120
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "physics_questions",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/physics_questions/train/0000.parquet",
+        "sha256": "67e01a5fa42e6fb8a7b832da86d7bb72dd83797630eda22478ae799260af0741",
+        "local": "tasksource_bigbench-physics_questions-0000.parquet",
+        "bytes": 11481,
+        "rows": 38
+      }
+    ],
+    "rows": 38
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "reasoning_about_colored_objects",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/reasoning_about_colored_objects/train/0000.parquet",
+        "sha256": "8118c5558b108aa2e3c069631c3f4519d3d87395788033ae25d4350d9e9ec1b1",
+        "local": "tasksource_bigbench-reasoning_about_colored_objects-0000.parquet",
+        "bytes": 114166,
+        "rows": 1600
+      }
+    ],
+    "rows": 1600
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "ruin_names",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/ruin_names/train/0000.parquet",
+        "sha256": "a8ff3c9f7b06cc0c4f1d1904d86374aa9a61185c184837011d69ce1085446f74",
+        "local": "tasksource_bigbench-ruin_names-0000.parquet",
+        "bytes": 45411,
+        "rows": 359
+      }
+    ],
+    "rows": 359
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "salient_translation_error_detection",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/salient_translation_error_detection/train/0000.parquet",
+        "sha256": "2dc79294633a4037aace084a2d34604b45b1aa1cdc491e98d6aa0d9028321036",
+        "local": "tasksource_bigbench-salient_translation_error_detection-0000.parquet",
+        "bytes": 160820,
+        "rows": 799
+      }
+    ],
+    "rows": 799
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "sentence_ambiguity",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/sentence_ambiguity/train/0000.parquet",
+        "sha256": "8fd24806bcd8f776514cf84105a366cab8730cfd235624f80efe510556d6536c",
+        "local": "tasksource_bigbench-sentence_ambiguity-0000.parquet",
+        "bytes": 5769,
+        "rows": 44
+      }
+    ],
+    "rows": 44
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "snarks",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/snarks/train/0000.parquet",
+        "sha256": "7bf0316e18ecb3ebfcb8afba464638a0a0def74543552dddcf51a6d5ef5807a2",
+        "local": "tasksource_bigbench-snarks-0000.parquet",
+        "bytes": 16580,
+        "rows": 145
+      }
+    ],
+    "rows": 145
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "sports_understanding",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/sports_understanding/train/0000.parquet",
+        "sha256": "edbf7b6b0bd1824e02152cc74e791126b81ebec969c1a1cc9ae32bd37d7b5883",
+        "local": "tasksource_bigbench-sports_understanding-0000.parquet",
+        "bytes": 30685,
+        "rows": 789
+      }
+    ],
+    "rows": 789
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "temporal_sequences",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/temporal_sequences/train/0000.parquet",
+        "sha256": "18fc08462f9f68e4f458851204dee8d3e9943f676e628f5baa16974fe2600bde",
+        "local": "tasksource_bigbench-temporal_sequences-0000.parquet",
+        "bytes": 115517,
+        "rows": 800
+      }
+    ],
+    "rows": 800
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "tracking_shuffled_objects",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/tracking_shuffled_objects/train/0000.parquet",
+        "sha256": "b560a03da7359e7334add135d0d711754b48cd5aa3f4126381763f097a42876e",
+        "local": "tasksource_bigbench-tracking_shuffled_objects-0000.parquet",
+        "bytes": 382350,
+        "rows": 3000
+      }
+    ],
+    "rows": 3000
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "understanding_fables",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/understanding_fables/train/0000.parquet",
+        "sha256": "abfa8aa3e19257f6e6a9e0f7d6b8e89cbac34a9c6b63cf68d8e8c8470fb12937",
+        "local": "tasksource_bigbench-understanding_fables-0000.parquet",
+        "bytes": 87655,
+        "rows": 152
+      }
+    ],
+    "rows": 152
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "word_sorting",
+    "metadata_revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "split": "train",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/refs%2Fconvert%2Fparquet/word_sorting/train/0000.parquet",
+        "sha256": "5f15605ced3076fb86c3f73d4d2a6e97befa393360c706ebbe9ccba724a6c0c8",
+        "local": "tasksource_bigbench-word_sorting-0000.parquet",
+        "bytes": 255704,
+        "rows": 1520
+      }
+    ],
+    "rows": 1520
+  }
+]

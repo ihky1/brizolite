@@ -1,0 +1,436 @@
+[
+  {
+    "repo": "stanfordnlp/snli",
+    "config": "plain_text",
+    "rows": 550152,
+    "usable": 549367,
+    "answer_positions_seen": 3
+  },
+  {
+    "repo": "rajpurkar/squad",
+    "config": "plain_text",
+    "rows": 87599,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "rajpurkar/squad_v2",
+    "config": "squad_v2",
+    "rows": 130319,
+    "usable": 130319,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "google/boolq",
+    "config": "default",
+    "rows": 9427,
+    "usable": 9427,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "allenai/ropes",
+    "config": "plain_text",
+    "rows": 10924,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "allenai/qasc",
+    "config": "default",
+    "rows": 8134,
+    "usable": 8134,
+    "answer_positions_seen": 8
+  },
+  {
+    "repo": "allenai/ai2_arc",
+    "config": "ARC-Challenge",
+    "rows": 1119,
+    "usable": 1117,
+    "answer_positions_seen": 4
+  },
+  {
+    "repo": "tau/commonsense_qa",
+    "config": "default",
+    "rows": 9741,
+    "usable": 9619,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "allenai/quartz",
+    "config": "default",
+    "rows": 2696,
+    "usable": 2696,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "openai/gsm8k",
+    "config": "main",
+    "rows": 7473,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "abstract_narrative_understanding",
+    "rows": 2400,
+    "usable": 2400,
+    "answer_positions_seen": 100
+  },
+  {
+    "repo": "PolyAI/banking77",
+    "config": "default",
+    "rows": 10003,
+    "usable": 10003,
+    "answer_positions_seen": 77
+  },
+  {
+    "repo": "google-research-datasets/go_emotions",
+    "config": "simplified",
+    "rows": 43410,
+    "usable": 36308,
+    "answer_positions_seen": 28
+  },
+  {
+    "repo": "zeroshot/twitter-financial-news-sentiment",
+    "config": "default",
+    "rows": 9543,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "mteb/amazon_counterfactual",
+    "config": "en",
+    "rows": 4018,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "jinaai/negation-dataset",
+    "config": "default",
+    "rows": 10000,
+    "usable": 10000,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "anachronisms",
+    "rows": 184,
+    "usable": 184,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "analogical_similarity",
+    "rows": 259,
+    "usable": 259,
+    "answer_positions_seen": 7
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "analytic_entailment",
+    "rows": 54,
+    "usable": 54,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "auto_categorization",
+    "rows": 263,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "bridging_anaphora_resolution_barqa",
+    "rows": 519,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "causal_judgment",
+    "rows": 152,
+    "usable": 152,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "cause_and_effect",
+    "rows": 123,
+    "usable": 82,
+    "answer_positions_seen": 1
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "color",
+    "rows": 3200,
+    "usable": 3200,
+    "answer_positions_seen": 10
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "conceptual_combinations",
+    "rows": 84,
+    "usable": 84,
+    "answer_positions_seen": 1
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "date_understanding",
+    "rows": 296,
+    "usable": 296,
+    "answer_positions_seen": 4
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "disambiguation_qa",
+    "rows": 207,
+    "usable": 207,
+    "answer_positions_seen": 3
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "discourse_marker_prediction",
+    "rows": 686,
+    "usable": 686,
+    "answer_positions_seen": 10
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "english_proverbs",
+    "rows": 18,
+    "usable": 16,
+    "answer_positions_seen": 4
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "entailed_polarity",
+    "rows": 119,
+    "usable": 119,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "epistemic_reasoning",
+    "rows": 1600,
+    "usable": 1600,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "evaluating_information_essentiality",
+    "rows": 52,
+    "usable": 52,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "fact_checker",
+    "rows": 5724,
+    "usable": 5724,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "fantasy_reasoning",
+    "rows": 161,
+    "usable": 161,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "formal_fallacies_syllogisms_negation",
+    "rows": 11360,
+    "usable": 11360,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "goal_step_wikihow",
+    "rows": 5643,
+    "usable": 5643,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "implicatures",
+    "rows": 394,
+    "usable": 394,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "implicit_relations",
+    "rows": 68,
+    "usable": 68,
+    "answer_positions_seen": 25
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "intent_recognition",
+    "rows": 555,
+    "usable": 555,
+    "answer_positions_seen": 7
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "irony_identification",
+    "rows": 80,
+    "usable": 80,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "key_value_maps",
+    "rows": 80,
+    "usable": 80,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "known_unknowns",
+    "rows": 30,
+    "usable": 30,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "list_functions",
+    "rows": 8700,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logic_grid_puzzle",
+    "rows": 800,
+    "usable": 800,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_args",
+    "rows": 16,
+    "usable": 16,
+    "answer_positions_seen": 1
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_deduction",
+    "rows": 1200,
+    "usable": 1200,
+    "answer_positions_seen": 7
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_fallacy_detection",
+    "rows": 2240,
+    "usable": 2240,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "logical_sequence",
+    "rows": 23,
+    "usable": 23,
+    "answer_positions_seen": 1
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "navigate",
+    "rows": 800,
+    "usable": 800,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "object_counting",
+    "rows": 800,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "penguins_in_a_table",
+    "rows": 120,
+    "usable": 120,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "physics_questions",
+    "rows": 38,
+    "usable": 0,
+    "answer_positions_seen": 0
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "reasoning_about_colored_objects",
+    "rows": 1600,
+    "usable": 943,
+    "answer_positions_seen": 18
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "ruin_names",
+    "rows": 359,
+    "usable": 359,
+    "answer_positions_seen": 4
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "salient_translation_error_detection",
+    "rows": 799,
+    "usable": 799,
+    "answer_positions_seen": 6
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "sentence_ambiguity",
+    "rows": 44,
+    "usable": 44,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "snarks",
+    "rows": 145,
+    "usable": 145,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "sports_understanding",
+    "rows": 789,
+    "usable": 789,
+    "answer_positions_seen": 2
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "temporal_sequences",
+    "rows": 800,
+    "usable": 800,
+    "answer_positions_seen": 1
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "tracking_shuffled_objects",
+    "rows": 3000,
+    "usable": 3000,
+    "answer_positions_seen": 7
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "understanding_fables",
+    "rows": 152,
+    "usable": 152,
+    "answer_positions_seen": 5
+  },
+  {
+    "repo": "tasksource/bigbench",
+    "config": "word_sorting",
+    "rows": 1520,
+    "usable": 0,
+    "answer_positions_seen": 0
+  }
+]

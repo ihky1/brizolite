@@ -41,6 +41,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9.6 · Semantic Abstraction
+
+17M, three seeds. On 72 new synthetic pairs, exact paired accuracy rose from 1.85% to 6.02% with v9.4 distillation and 13.43% without it. A constant guess scores 16.67%. Both variants improved on indirect human spatial commands, while exceptions remained unsolved. No default changes.
+
+[Study](docs/RAY_V96.md) · [Weights](checkpoints/ray-v9.6/) · [Results](checkpoints/ray-v9.6/summary.json) · [Candidate data](docs/RAY_CORPORA.md) · [Teacher pilot](docs/DISTILLATION.md)
+
 ### Ray v9.5 · Hybrid Semantic Reasoning
 
 One 17M encoder, two decision heads. On 56 fresh synthetic pairs the hybrid scored 12.27% vs 8.33% for the v9.4 parser (+3.94 pp, conditional interval −2.31 to +8.10). Legacy exact dropped 5.06 pp. On selected human SCONE commands it found affected positions in 96.25% of removals and 10.42% of swaps. A lexical control solves this filtered subset. No default changes.

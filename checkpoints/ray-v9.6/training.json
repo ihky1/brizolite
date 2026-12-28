@@ -1,0 +1,66 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "sha256": "e90bff42ea4807ddfcfa44f84b5888deb42df6c8d1292c1d4e3ef4eb8924bb02",
+  "seeds": {
+    "17": {
+      "abstract": {
+        "seconds": 30.305399491999996,
+        "teacher_seconds": 2.4487469929999968,
+        "teacher_rows": 57469,
+        "steps": 2750,
+        "peak": 557507072,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "no_kd": {
+        "seconds": 29.779121040999996,
+        "teacher_seconds": 0.0,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 517277184,
+        "total": 16835359,
+        "trainable": 2268447
+      }
+    },
+    "29": {
+      "abstract": {
+        "seconds": 31.060614032999993,
+        "teacher_seconds": 2.3777188250000023,
+        "teacher_rows": 57546,
+        "steps": 2750,
+        "peak": 556808192,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "no_kd": {
+        "seconds": 29.467867436000006,
+        "teacher_seconds": 0.0,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 517277184,
+        "total": 16835359,
+        "trainable": 2268447
+      }
+    },
+    "43": {
+      "abstract": {
+        "seconds": 30.411686728999996,
+        "teacher_seconds": 2.060979030999988,
+        "teacher_rows": 57514,
+        "steps": 2750,
+        "peak": 556808192,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "no_kd": {
+        "seconds": 29.632094139000003,
+        "teacher_seconds": 0.0,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 517277184,
+        "total": 16835359,
+        "trainable": 2268447
+      }
+    }
+  }
+}

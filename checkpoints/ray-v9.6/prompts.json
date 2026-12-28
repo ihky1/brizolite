@@ -1,0 +1,1232 @@
+{
+  "devices": [
+    [
+      "Pair the first and second satellites.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites first and second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions first and second and keep the rest.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from first and second.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the first and third satellites.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites first and third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions first and third and keep the rest.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from first and third.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the first and fourth satellites.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites first and fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions first and fourth and keep the rest.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from first and fourth.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the second and first satellites.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites second and first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions second and first and keep the rest.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from second and first.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the second and third satellites.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites second and third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions second and third and keep the rest.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from second and third.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the second and fourth satellites.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites second and fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions second and fourth and keep the rest.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from second and fourth.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the third and first satellites.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites third and first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions third and first and keep the rest.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from third and first.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the third and second satellites.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites third and second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions third and second and keep the rest.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from third and second.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the third and fourth satellites.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites third and fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions third and fourth and keep the rest.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from third and fourth.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the fourth and first satellites.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites fourth and first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions fourth and first and keep the rest.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from fourth and first.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the fourth and second satellites.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites fourth and second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions fourth and second and keep the rest.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from fourth and second.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Pair the fourth and third satellites.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Assign a channel to satellites fourth and third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Disable every satellite in positions fourth and third and keep the rest.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Enable all satellites apart from fourth and third.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ],
+  "relative": [
+    [
+      "Highlight fourth from the right and third from the right on the shelf.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "On the shelf, fourth from the right and third from the right are the desired slots.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than fourth from the right and third from the right.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions fourth from the right and third from the right on the shelf.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight fourth from the right and second from the right on the shelf.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "On the shelf, fourth from the right and second from the right are the desired slots.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than fourth from the right and second from the right.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions fourth from the right and second from the right on the shelf.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight fourth from the right and first from the right on the shelf.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "On the shelf, fourth from the right and first from the right are the desired slots.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than fourth from the right and first from the right.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions fourth from the right and first from the right on the shelf.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight third from the right and fourth from the right on the shelf.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "On the shelf, third from the right and fourth from the right are the desired slots.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than third from the right and fourth from the right.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions third from the right and fourth from the right on the shelf.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight third from the right and second from the right on the shelf.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "On the shelf, third from the right and second from the right are the desired slots.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than third from the right and second from the right.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions third from the right and second from the right on the shelf.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight third from the right and first from the right on the shelf.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "On the shelf, third from the right and first from the right are the desired slots.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than third from the right and first from the right.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions third from the right and first from the right on the shelf.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight second from the right and fourth from the right on the shelf.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "On the shelf, second from the right and fourth from the right are the desired slots.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than second from the right and fourth from the right.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions second from the right and fourth from the right on the shelf.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight second from the right and third from the right on the shelf.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "On the shelf, second from the right and third from the right are the desired slots.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than second from the right and third from the right.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions second from the right and third from the right on the shelf.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight second from the right and first from the right on the shelf.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "On the shelf, second from the right and first from the right are the desired slots.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than second from the right and first from the right.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions second from the right and first from the right on the shelf.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight first from the right and fourth from the right on the shelf.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "On the shelf, first from the right and fourth from the right are the desired slots.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than first from the right and fourth from the right.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions first from the right and fourth from the right on the shelf.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight first from the right and third from the right on the shelf.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "On the shelf, first from the right and third from the right are the desired slots.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than first from the right and third from the right.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions first from the right and third from the right on the shelf.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Highlight first from the right and second from the right on the shelf.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "On the shelf, first from the right and second from the right are the desired slots.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Take all shelf slots other than first from the right and second from the right.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Omit positions first from the right and second from the right on the shelf.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ],
+  "exceptions": [
+    [
+      "Admission is restricted to first and second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish first or second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to first and second alone.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish first or second.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to first and third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish first or third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to first and third alone.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish first or third.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to first and fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish first or fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to first and fourth alone.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish first or fourth.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to second and first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish second or first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to second and first alone.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish second or first.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to second and third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish second or third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to second and third alone.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish second or third.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to second and fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish second or fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to second and fourth alone.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish second or fourth.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to third and first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish third or first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to third and first alone.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish third or first.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to third and second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish third or second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to third and second alone.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish third or second.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to third and fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish third or fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to third and fourth alone.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish third or fourth.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to fourth and first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish fourth or first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to fourth and first alone.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish fourth or first.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to fourth and second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish fourth or second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to fourth and second alone.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish fourth or second.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Admission is restricted to fourth and third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "No one gets in unless they finish fourth or third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Admission is denied to fourth and third alone.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Everyone gets in unless they finish fourth or third.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ]
+}

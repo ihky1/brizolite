@@ -1,0 +1,162 @@
+{
+  "abstract": {
+    "17": {
+      "devices": {
+        "n": 48,
+        "bound": 48,
+        "correct": 8,
+        "opposite": 9,
+        "binding_ok_decision_bad": 40,
+        "same_after_negation": 12
+      },
+      "relative": {
+        "n": 48,
+        "bound": 16,
+        "correct": 9,
+        "opposite": 11,
+        "binding_ok_decision_bad": 10,
+        "same_after_negation": 15
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 48,
+        "correct": 2,
+        "opposite": 37,
+        "binding_ok_decision_bad": 46,
+        "same_after_negation": 3
+      }
+    },
+    "29": {
+      "devices": {
+        "n": 48,
+        "bound": 45,
+        "correct": 15,
+        "opposite": 0,
+        "binding_ok_decision_bad": 32,
+        "same_after_negation": 8
+      },
+      "relative": {
+        "n": 48,
+        "bound": 16,
+        "correct": 7,
+        "opposite": 6,
+        "binding_ok_decision_bad": 10,
+        "same_after_negation": 9
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 48,
+        "correct": 9,
+        "opposite": 24,
+        "binding_ok_decision_bad": 39,
+        "same_after_negation": 3
+      }
+    },
+    "43": {
+      "devices": {
+        "n": 48,
+        "bound": 39,
+        "correct": 9,
+        "opposite": 1,
+        "binding_ok_decision_bad": 31,
+        "same_after_negation": 14
+      },
+      "relative": {
+        "n": 48,
+        "bound": 19,
+        "correct": 5,
+        "opposite": 0,
+        "binding_ok_decision_bad": 14,
+        "same_after_negation": 14
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 38,
+        "correct": 5,
+        "opposite": 29,
+        "binding_ok_decision_bad": 34,
+        "same_after_negation": 6
+      }
+    }
+  },
+  "no_kd": {
+    "17": {
+      "devices": {
+        "n": 48,
+        "bound": 48,
+        "correct": 12,
+        "opposite": 9,
+        "binding_ok_decision_bad": 36,
+        "same_after_negation": 11
+      },
+      "relative": {
+        "n": 48,
+        "bound": 17,
+        "correct": 9,
+        "opposite": 10,
+        "binding_ok_decision_bad": 12,
+        "same_after_negation": 12
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 46,
+        "correct": 4,
+        "opposite": 30,
+        "binding_ok_decision_bad": 42,
+        "same_after_negation": 6
+      }
+    },
+    "29": {
+      "devices": {
+        "n": 48,
+        "bound": 45,
+        "correct": 21,
+        "opposite": 6,
+        "binding_ok_decision_bad": 26,
+        "same_after_negation": 9
+      },
+      "relative": {
+        "n": 48,
+        "bound": 16,
+        "correct": 8,
+        "opposite": 8,
+        "binding_ok_decision_bad": 9,
+        "same_after_negation": 14
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 48,
+        "correct": 11,
+        "opposite": 26,
+        "binding_ok_decision_bad": 37,
+        "same_after_negation": 3
+      }
+    },
+    "43": {
+      "devices": {
+        "n": 48,
+        "bound": 39,
+        "correct": 18,
+        "opposite": 6,
+        "binding_ok_decision_bad": 23,
+        "same_after_negation": 9
+      },
+      "relative": {
+        "n": 48,
+        "bound": 20,
+        "correct": 6,
+        "opposite": 2,
+        "binding_ok_decision_bad": 14,
+        "same_after_negation": 10
+      },
+      "exceptions": {
+        "n": 48,
+        "bound": 40,
+        "correct": 5,
+        "opposite": 31,
+        "binding_ok_decision_bad": 36,
+        "same_after_negation": 7
+      }
+    }
+  }
+}

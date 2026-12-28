@@ -1,0 +1,1636 @@
+[
+  {
+    "group": "inference",
+    "repo": "stanfordnlp/snli",
+    "revision": "cdb5c3d5eed6ead6e5a341c8e56e669bb666725b",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/stanfordnlp/snli",
+    "configs": [
+      "plain_text"
+    ],
+    "config": "plain_text",
+    "n": 50,
+    "sha256": "9474561e91bad0b9949e5e017ef13b0e978ef55c621546d188bf7f013a3809ac",
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label"
+    ]
+  },
+  {
+    "group": "inference",
+    "repo": "nyu-mll/multi_nli",
+    "revision": "da70db2af9d09693783c3320c4249840212ee221",
+    "license": [
+      "cc-by-3.0",
+      "cc-by-sa-3.0",
+      "mit",
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/nyu-mll/multi_nli",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "50360b7c21f9cb03ead76b0a4b1964bd9346f62f9aba17a3076e10d5f2d4326b",
+    "columns": [
+      "promptID",
+      "pairID",
+      "premise",
+      "premise_binary_parse",
+      "premise_parse",
+      "hypothesis",
+      "hypothesis_binary_parse",
+      "hypothesis_parse",
+      "genre",
+      "label"
+    ]
+  },
+  {
+    "group": "inference",
+    "repo": "facebook/anli",
+    "revision": "8e4813d81f46d313dac7892e1c28076917cfcdf9",
+    "license": [
+      "cc-by-nc-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/facebook/anli",
+    "configs": []
+  },
+  {
+    "group": "inference",
+    "repo": "aps/super_glue",
+    "revision": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/aps/super_glue",
+    "configs": [
+      "boolq",
+      "cb",
+      "copa",
+      "multirc",
+      "record",
+      "rte",
+      "wic",
+      "wsc",
+      "wsc.fixed"
+    ],
+    "config": "boolq",
+    "n": 50,
+    "sha256": "c14a7dd6ba23653d0f02c531b781e25ec18473e9506a161787e53ef72827f847",
+    "columns": [
+      "question",
+      "passage",
+      "idx",
+      "label"
+    ]
+  },
+  {
+    "group": "inference",
+    "repo": "nyu-mll/glue",
+    "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/nyu-mll/glue",
+    "configs": [
+      "cola",
+      "mnli",
+      "mrpc",
+      "qnli",
+      "qqp",
+      "rte",
+      "sst2",
+      "stsb",
+      "wnli"
+    ],
+    "config": "cola",
+    "n": 50,
+    "sha256": "a39096759000a0f0557d22021c76c7fd578bb8f0602e21dfd470387d81f1f38f",
+    "columns": [
+      "sentence",
+      "label",
+      "idx"
+    ]
+  },
+  {
+    "group": "inference",
+    "repo": "allenai/scitail",
+    "revision": "0cc4353235b289165dfde1c7c5d1be983f99ce44",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/scitail",
+    "configs": [
+      "dgem_format",
+      "predictor_format",
+      "snli_format",
+      "tsv_format"
+    ],
+    "config": "dgem_format",
+    "n": 50,
+    "sha256": "283436e7da4711eb96796b84faad9c6e4b7576f858492ae4af164d2c6d1ef536",
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label",
+      "hypothesis_graph_structure"
+    ]
+  },
+  {
+    "group": "inference",
+    "repo": "RobZamp/sick",
+    "revision": "3871bfd379988eff098ff381e61435ebef8c214f",
+    "license": [
+      "cc-by-nc-sa-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/RobZamp/sick",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "inference",
+    "repo": "stanfordnlp/imdb",
+    "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/stanfordnlp/imdb",
+    "configs": [
+      "plain_text"
+    ],
+    "config": "plain_text",
+    "n": 50,
+    "sha256": "a6e3760bafcd60e3ab7ae16616469857a21aa1b135dd07795ea69861e4494eb4",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "rajpurkar/squad",
+    "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+    "license": "cc-by-sa-4.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/rajpurkar/squad",
+    "configs": [
+      "plain_text"
+    ],
+    "config": "plain_text",
+    "n": 50,
+    "sha256": "dbb372920f6126845856be23b81ecbd9c6cbd051c9f71f50ed917d9fa1fb426b",
+    "columns": [
+      "id",
+      "title",
+      "context",
+      "question",
+      "answers"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "rajpurkar/squad_v2",
+    "revision": "3ffb306f725f7d2ce8394bc1873b24868140c412",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/rajpurkar/squad_v2",
+    "configs": [
+      "squad_v2"
+    ],
+    "config": "squad_v2",
+    "n": 50,
+    "sha256": "3d5896553ed5c4425d645a216bd0236ffc42a3c59b9160f50de312c2df3572e7",
+    "columns": [
+      "id",
+      "title",
+      "context",
+      "question",
+      "answers"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "google/boolq",
+    "revision": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+    "license": [
+      "cc-by-sa-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google/boolq",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "53ebe737b8c77382b49beba9f8a12e8e2a69124b238d58389f9a5fbb6aa338db",
+    "columns": [
+      "question",
+      "answer",
+      "passage"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/quoref",
+    "revision": "0823a60bbacda6cb6d2d58dcd7647b0ca053ffaf",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/quoref",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/ropes",
+    "revision": "d59f1e2ee2b423d7c6ba71edd47fceb4158b07dd",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/ropes",
+    "configs": [
+      "plain_text"
+    ],
+    "config": "plain_text",
+    "n": 50,
+    "sha256": "0c49f2744c23f02ba21ac7d78cdf004a61717a41d79d4e2ff7eafe73aa4cc733",
+    "columns": [
+      "id",
+      "background",
+      "situation",
+      "question",
+      "answers"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/qasc",
+    "revision": "a34ba204eb9a33b919c10cc08f4f1c8dae5ec070",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/qasc",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "44c9f6e5a5dc500c8b099563d22ad5247c5316dc385266917629aa25fdc03f30",
+    "columns": [
+      "id",
+      "question",
+      "choices",
+      "answerKey",
+      "fact1",
+      "fact2",
+      "combinedfact",
+      "formatted_question"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+    "configs": [
+      "ARC-Challenge",
+      "ARC-Easy"
+    ],
+    "config": "ARC-Challenge",
+    "n": 50,
+    "sha256": "40e50566bad318fed07256b6d7aeefac1572cb1bc34481fa66e266d370015e45",
+    "columns": [
+      "id",
+      "question",
+      "choices",
+      "answerKey"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/openbookqa",
+    "revision": "388097ea7776314e93a529163e0fea805b8a6454",
+    "license": [
+      "unknown"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/openbookqa",
+    "configs": [
+      "main",
+      "additional"
+    ],
+    "config": "main",
+    "n": 50,
+    "sha256": "087dc105af8f801cc92f4bb0d0b7de01f0a555035a59e8cf1df9c7f861298e23",
+    "columns": [
+      "id",
+      "question_stem",
+      "choices",
+      "answerKey"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/sciq",
+    "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+    "license": [
+      "cc-by-nc-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/sciq",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "97346d2e8cb44e0454d65c553afa9740fe18a90b515e950afc2cffb42ffddf3d",
+    "columns": [
+      "question",
+      "distractor3",
+      "distractor1",
+      "distractor2",
+      "correct_answer",
+      "support"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/social_i_qa",
+    "revision": "8835ceb9141d7896d9d968634a9b21ae440e3ec5",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/social_i_qa",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reading",
+    "repo": "tau/commonsense_qa",
+    "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+    "license": [
+      "mit"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/tau/commonsense_qa",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "a01eb1a8a9b558fcf72cdc5071355e4a8f3d4e997d13e96186692813ce6f0d64",
+    "columns": [
+      "id",
+      "question",
+      "question_concept",
+      "choices",
+      "answerKey"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "hotpotqa/hotpot_qa",
+    "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa",
+    "configs": [
+      "distractor",
+      "fullwiki"
+    ],
+    "config": "distractor",
+    "n": 30,
+    "sha256": "cd997309b09add089533eff3712c407b90f99f3d055a49861da7a1911f33c0e1",
+    "columns": [
+      "id",
+      "question",
+      "answer",
+      "type",
+      "level",
+      "supporting_facts",
+      "context"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/quartz",
+    "revision": "28c1dbb56caf81799296cb17892fa73402e23464",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/quartz",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "6b44445eaf7b4ac3109c9fac6225100736a9d1b12629b08ce0e20b25026eb81f",
+    "columns": [
+      "id",
+      "question",
+      "choices",
+      "answerKey",
+      "para",
+      "para_id",
+      "para_anno",
+      "question_anno"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/wiqa",
+    "revision": "8dda4b5e237452fb939b39326f68ad6607e75ab6",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/wiqa",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reading",
+    "repo": "microsoft/wiki_qa",
+    "revision": "3f104672b5de699878fe7907afc486f0de325eb5",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/microsoft/wiki_qa",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "188a8066a67033cbde6b61c0321ec4c61d3cd695b597e918f694c199c55b973e",
+    "columns": [
+      "question_id",
+      "question",
+      "document_title",
+      "answer",
+      "label"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/cosmos_qa",
+    "revision": "28d9d5e2aae025e73e11177891a88dba51190013",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/cosmos_qa",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reading",
+    "repo": "allenai/hellaswag",
+    "revision": "55aa56627db098098f50549e650a00be2684f4bf",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/hellaswag",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "334eeb4f265ed57e33f81c5c2f1906d2f5b537ae9e16b83cbecbaaa3621a1880",
+    "columns": [
+      "ind",
+      "activity_label",
+      "ctx_a",
+      "ctx_b",
+      "ctx",
+      "endings",
+      "source_id",
+      "split",
+      "split_type",
+      "label"
+    ]
+  },
+  {
+    "group": "reading",
+    "repo": "Rowan/hellaswag",
+    "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/Rowan/hellaswag",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "334eeb4f265ed57e33f81c5c2f1906d2f5b537ae9e16b83cbecbaaa3621a1880",
+    "columns": [
+      "ind",
+      "activity_label",
+      "ctx_a",
+      "ctx_b",
+      "ctx",
+      "endings",
+      "source_id",
+      "split",
+      "split_type",
+      "label"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "license": [
+      "mit"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/openai/gsm8k",
+    "configs": [
+      "main",
+      "socratic"
+    ],
+    "config": "main",
+    "n": 50,
+    "sha256": "ef6bb194fe8aee95edfea726be4422814bd96b5e7b17c35525a5cda198baaf10",
+    "columns": [
+      "question",
+      "answer"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "allenai/math_qa",
+    "revision": "c4f1cc784c04c4957b50c97858f23893b633eea6",
+    "license": [
+      "apache-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/math_qa",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reasoning",
+    "repo": "allenai/winogrande",
+    "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/winogrande",
+    "configs": [
+      "winogrande_debiased",
+      "winogrande_l",
+      "winogrande_m",
+      "winogrande_s",
+      "winogrande_xl",
+      "winogrande_xs"
+    ],
+    "config": "winogrande_debiased",
+    "n": 50,
+    "sha256": "d205344110af87e132c60510750d9010cff380f2b96b75ffb3ba952cd0933cf5",
+    "columns": [
+      "sentence",
+      "option1",
+      "option2",
+      "answer"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "allenai/art",
+    "revision": "df6c96ba77462a86dc1cf530c12a69da47ea42e7",
+    "license": [
+      "unknown"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/art",
+    "configs": [
+      "anli"
+    ],
+    "config": "anli",
+    "n": 50,
+    "sha256": "4a0247954d49fda6d8c94d8bb5f37b1ded5eee6696fa286532b8e6485a86b8a8",
+    "columns": [
+      "observation_1",
+      "observation_2",
+      "hypothesis_1",
+      "hypothesis_2",
+      "label"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "google-research-datasets/mbpp",
+    "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
+    "configs": [
+      "full",
+      "sanitized"
+    ],
+    "config": "full",
+    "n": 50,
+    "sha256": "61f2420ba117b4d4beb4664b2cbd1781549f17a3fb7c84cfcb4ac72ec062b4a8",
+    "columns": [
+      "task_id",
+      "text",
+      "code",
+      "test_list",
+      "test_setup_code",
+      "challenge_test_list"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "facebook/babi_qa",
+    "revision": "021d7aeb7307b7856dd0632f92827bc607dc2f1b",
+    "license": [
+      "cc-by-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/facebook/babi_qa",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "reasoning",
+    "repo": "tasksource/folio",
+    "revision": "04c740613c4973cdecfce8b198d12dda85828e1d",
+    "license": "cc",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/tasksource/folio",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "0ee49463c1a473162f8b9709987208454d128bb691251f9ad5a3772c6e485ee6",
+    "columns": [
+      "story_id",
+      "premises",
+      "premises-FOL",
+      "conclusion",
+      "conclusion-FOL",
+      "label",
+      "example_id"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "yale-nlp/FOLIO",
+    "revision": "4c1f14bf39ca6a6de242bd8f75ef313b4b436818",
+    "license": "mit",
+    "gated": "auto",
+    "url": "https://huggingface.co/datasets/yale-nlp/FOLIO",
+    "status": "gated"
+  },
+  {
+    "group": "reasoning",
+    "repo": "tasksource/bigbench",
+    "revision": "b8ee34693560a13a9feac6aa5540449e18b7eddb",
+    "license": [
+      "apache-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/tasksource/bigbench",
+    "configs": [
+      "abstract_narrative_understanding",
+      "anachronisms",
+      "analogical_similarity",
+      "analytic_entailment",
+      "arithmetic",
+      "ascii_word_recognition",
+      "authorship_verification",
+      "auto_categorization",
+      "auto_debugging",
+      "bbq_lite_json",
+      "bridging_anaphora_resolution_barqa",
+      "causal_judgment",
+      "cause_and_effect",
+      "checkmate_in_one",
+      "chess_state_tracking",
+      "chinese_remainder_theorem",
+      "cifar10_classification",
+      "code_line_description",
+      "codenames",
+      "color",
+      "common_morpheme",
+      "conceptual_combinations",
+      "conlang_translation",
+      "contextual_parametric_knowledge_conflicts",
+      "crash_blossom",
+      "crass_ai",
+      "cryobiology_spanish",
+      "cryptonite",
+      "cs_algorithms",
+      "dark_humor_detection",
+      "date_understanding",
+      "disambiguation_qa",
+      "discourse_marker_prediction",
+      "disfl_qa",
+      "dyck_languages",
+      "elementary_math_qa",
+      "emoji_movie",
+      "emojis_emotion_prediction",
+      "empirical_judgments",
+      "english_proverbs",
+      "english_russian_proverbs",
+      "entailed_polarity",
+      "entailed_polarity_hindi",
+      "epistemic_reasoning",
+      "evaluating_information_essentiality",
+      "fact_checker",
+      "fantasy_reasoning",
+      "few_shot_nlg",
+      "figure_of_speech_detection",
+      "formal_fallacies_syllogisms_negation"
+    ],
+    "config": "abstract_narrative_understanding",
+    "n": 50,
+    "sha256": "45a7faac943f2e0c2bff47e1bf95619be956323d45cbeea7081a2f67bb0279b9",
+    "columns": [
+      "inputs",
+      "targets",
+      "multiple_choice_targets",
+      "multiple_choice_scores",
+      "idx"
+    ]
+  },
+  {
+    "group": "reasoning",
+    "repo": "tasksource/clutrr",
+    "revision": "3f0016e8d7bb5887f97bbf17dbe31c6860d4c56d",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/tasksource/clutrr",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "21882258b7464fe3542321c550aa5639de142f4d4c134bdb7f1b2483f8b37bf4",
+    "columns": [
+      "story",
+      "query",
+      "label",
+      "head",
+      "tail",
+      "hops"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "PolyAI/banking77",
+    "revision": "1846984189f2bc0ac51c6fc3a600fa9e1714e0c6",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/PolyAI/banking77",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "c4447507bcb8d8074d2c72109be8d8f9a026ed5a63cde92e9038e2b9a48d2f9f",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "AmazonScience/massive",
+    "revision": "ff6bd8e4b27c3543e4f8fe2108f32bb95a6f8740",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/AmazonScience/massive",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "intent",
+    "repo": "DeepPavlov/clinc_oos",
+    "revision": "9b995dc4a780cfabf0c7bb044bab7f48a3762c8d",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/DeepPavlov/clinc_oos",
+    "configs": [
+      "imbalanced",
+      "plus",
+      "small"
+    ],
+    "config": "imbalanced",
+    "n": 50,
+    "sha256": "09918ffddbb45e60838ea298a82c1fcc3b30f03a58b1e56d048f33d3cd2c2aa1",
+    "columns": [
+      "text",
+      "label",
+      "label_text"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "google-research-datasets/go_emotions",
+    "revision": "add492243ff905527e67aeb8b80c082af02207c3",
+    "license": [
+      "apache-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/go_emotions",
+    "configs": [
+      "simplified",
+      "raw"
+    ],
+    "config": "simplified",
+    "n": 50,
+    "sha256": "6c61dbdf6324c903f81ffc69fe0af7dd46e0846ce47a38a722ae1604c87d82a2",
+    "columns": [
+      "text",
+      "labels",
+      "id"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "dair-ai/emotion",
+    "revision": "cab853a1dbdf4c42c2b3ef2173804746df8825fe",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/dair-ai/emotion",
+    "configs": [
+      "split",
+      "unsplit"
+    ],
+    "config": "split",
+    "n": 50,
+    "sha256": "8f928e1f6f88330426ba928047a2aa2c55e40b7242c144845318a3fe381231a6",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "SetFit/20_newsgroups",
+    "revision": "f1b91292074e7cfb69be58b642d583ec262f30ed",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/SetFit/20_newsgroups",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "63c9b5eb428b83c1d138becb24e8a0f41a622fbadc95b9fe8613626b0625054e",
+    "columns": [
+      "text",
+      "label",
+      "label_text"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "fancyzhx/ag_news",
+    "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+    "license": [
+      "unknown"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/fancyzhx/ag_news",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "88099a4061485ddb337d4e7a80ae327491b5e1bd90ad21b61a679da270ef180c",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "Yelp/yelp_review_full",
+    "revision": "c1f9ee939b7d05667af864ee1cb066393154bf85",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/Yelp/yelp_review_full",
+    "configs": [
+      "yelp_review_full"
+    ],
+    "config": "yelp_review_full",
+    "n": 50,
+    "sha256": "0c454451513a1cb46b31fffea51151c326bf37e94e82561d8da6196b065c0a73",
+    "columns": [
+      "label",
+      "text"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "fancyzhx/dbpedia_14",
+    "revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+    "license": [
+      "cc-by-sa-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/fancyzhx/dbpedia_14",
+    "configs": [
+      "dbpedia_14"
+    ],
+    "config": "dbpedia_14",
+    "n": 50,
+    "sha256": "6d6e726aa8c3f25fb625a611c70655b84b1e4e74aa3b7e8a51c37196b1567abc",
+    "columns": [
+      "label",
+      "title",
+      "content"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "cardiffnlp/tweet_eval",
+    "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "license": [
+      "unknown"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/cardiffnlp/tweet_eval",
+    "configs": [
+      "emoji",
+      "emotion",
+      "hate",
+      "irony",
+      "offensive",
+      "sentiment",
+      "stance_abortion",
+      "stance_atheism",
+      "stance_climate",
+      "stance_feminist",
+      "stance_hillary"
+    ],
+    "config": "emoji",
+    "n": 50,
+    "sha256": "c337164da2d333bab8e7525a589861dac397da1245d05f230989d28c50b9c568",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "zeroshot/twitter-financial-news-sentiment",
+    "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+    "license": [
+      "mit"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "561fd268c85cb6b26d33649e7cbc87a03197006fee5a69652405cf440d084f90",
+    "columns": [
+      "text",
+      "label"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "mteb/amazon_counterfactual",
+    "revision": "b9867e02b01002698f60c07fb8efdce8c5020ee8",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/mteb/amazon_counterfactual",
+    "configs": [
+      "de",
+      "en",
+      "en-ext",
+      "ja"
+    ],
+    "config": "de",
+    "n": 50,
+    "sha256": "f5fa388f3ce23d1d9d88259f23b3c4fc2cafa19d17d5089a096c10352faab323",
+    "columns": [
+      "text",
+      "label",
+      "label_text"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "mteb/amazon_reviews_multi",
+    "revision": "c379a6705fec24a2493fa68e011692605f44e119",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/mteb/amazon_reviews_multi",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "intent",
+    "repo": "SetFit/sst2",
+    "revision": "00ea8ccb7a54b4e3780a3e51aa3f80361ff849c0",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/SetFit/sst2",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "2a232fefcec7362e1e9be28e7bb27c8d64178597df900ab2b4fde336d5becb0d",
+    "columns": [
+      "text",
+      "label",
+      "label_text"
+    ]
+  },
+  {
+    "group": "intent",
+    "repo": "SetFit/SentEval-CR",
+    "revision": "c9ccf96a8fea3c88f5573b8a11228e0122a3c7cc",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/SetFit/SentEval-CR",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "f0c54b5b4c28857edd9d9c6d70741d17b06aaeb68cf50ab93865d08794c2faeb",
+    "columns": [
+      "text",
+      "label",
+      "label_text"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "google-research-datasets/paws",
+    "revision": "161ece9501cf0a11f3e48bd356eaa82de46d6a09",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/paws",
+    "configs": [
+      "labeled_final",
+      "labeled_swap",
+      "unlabeled_final"
+    ],
+    "config": "labeled_final",
+    "n": 50,
+    "sha256": "6922775db241a45a5c6a82aa8ea266a7bf79dc6dd6bb65674dc8af28de47deaf",
+    "columns": [
+      "id",
+      "sentence1",
+      "sentence2",
+      "label"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "google-research-datasets/paws-x",
+    "revision": "4cd8187c404bda33cb1f62b49b001115862acf37",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/paws-x",
+    "configs": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "config": "de",
+    "n": 50,
+    "sha256": "5cbf30ff558602cf5abd02aa89d3873befccdfb201fab453a2dd364326eca0ee",
+    "columns": [
+      "id",
+      "sentence1",
+      "sentence2",
+      "label"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "sentence-transformers/stsb",
+    "revision": "ab7a5ac0e35aa22088bdcf23e7fd99b220e53308",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/sentence-transformers/stsb",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "ee60b51c8e6f181f3074add25f2c6e9b3f3a1a0f4ca0f829d5f095266c74e80b",
+    "columns": [
+      "sentence1",
+      "sentence2",
+      "score"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "sentence-transformers/quora-duplicates",
+    "revision": "41f699770310302022a4dd75d4cf903bfef9ea46",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/sentence-transformers/quora-duplicates",
+    "configs": [
+      "pair",
+      "pair-class",
+      "triplet",
+      "triplet-all"
+    ],
+    "config": "pair",
+    "n": 50,
+    "sha256": "9ecfa06fcf4016c60b1c975c8c0ffc12cb2933dd980238da368424b4fca44a63",
+    "columns": [
+      "anchor",
+      "positive"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "sentence-transformers/all-nli",
+    "revision": "d482672c8e74ce18da116f430137434ba2e52fab",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/sentence-transformers/all-nli",
+    "configs": [
+      "pair",
+      "pair-class",
+      "pair-score",
+      "triplet"
+    ],
+    "config": "pair",
+    "n": 50,
+    "sha256": "d2750146e5c99a584335e2ec84ba0d856b2309112c3b92885f38512bca36f16a",
+    "columns": [
+      "anchor",
+      "positive"
+    ]
+  },
+  {
+    "group": "semantic",
+    "repo": "jinaai/negation-dataset",
+    "revision": "cd02256426cc566d176285a987e5436f1cd01382",
+    "license": "apache-2.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/jinaai/negation-dataset",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "e7d92ec2ae4aa2bc0a8667d5d101152941c3f47adeb4dd0a6144a91da30c0fa3",
+    "columns": [
+      "anchor",
+      "entailment",
+      "negative"
+    ]
+  },
+  {
+    "group": "retrieval",
+    "repo": "allenai/scifact",
+    "revision": "1fe54665deee011033b2dd98db5752e0d586fdfb",
+    "license": [
+      "cc-by-nc-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/allenai/scifact",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/scifact",
+    "revision": "b3b5335604bf5ee3c4447671af975ea25143d4f5",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/scifact",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/fiqa",
+    "revision": "979c07a7cb5ccc6ca009792241fa1250b98055dd",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/fiqa",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/nfcorpus",
+    "revision": "b5026a0e96e8a7ac4f95f482a596389289d46269",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/nfcorpus",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/arguana",
+    "revision": "9bcf8fc0320c4e3860e25b8b85fa205fcdd7078f",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/arguana",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/hotpotqa",
+    "revision": "a7e8bab212f5a89f9be1bc9b654aa6dfa317f32b",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/hotpotqa",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/quora",
+    "revision": "54934c6ffc800b0928b057f047315b5d1a1d71d8",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/quora",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/fever",
+    "revision": "426aea4d30c65c041f093ae072e25fb5a0e64659",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/fever",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/trec-covid",
+    "revision": "7e16fde3016c639c7f856e803f4bab92645562c4",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/trec-covid",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/dbpedia-entity",
+    "revision": "6029bd92b4a912ce92b2b0972999e297f76dbcbc",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/dbpedia-entity",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/scidocs",
+    "revision": "acebceec772628c6679d76d6cff30ad517d17f4e",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/scidocs",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "BeIR/nq",
+    "revision": "b7253e6c379163d024ddb1d6948152a91a2e3b46",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/BeIR/nq",
+    "configs": []
+  },
+  {
+    "group": "retrieval",
+    "repo": "facebook/kilt_tasks",
+    "revision": "0f7881c6bf693742af91a31b4d8f827db2f41233",
+    "license": [
+      "mit"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/facebook/kilt_tasks",
+    "configs": [
+      "nq",
+      "aidayago2",
+      "eli5",
+      "fever",
+      "hotpotqa",
+      "structured_zeroshot",
+      "trex",
+      "triviaqa_support_only",
+      "wow"
+    ],
+    "config": "nq",
+    "n": 50,
+    "sha256": "f9ae31d9429236c2e6c78b77fd8d1697f509f41b7fe439948454982a58b16482",
+    "columns": [
+      "id",
+      "input",
+      "meta",
+      "output"
+    ]
+  },
+  {
+    "group": "retrieval",
+    "repo": "fever/fever",
+    "revision": "2a74f2909caf2b8656343aeb8203e50bf84dcb56",
+    "license": [
+      "cc-by-sa-3.0",
+      "gpl-3.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/fever/fever",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "retrieval",
+    "repo": "colbertv2/lotte",
+    "revision": "1a87807da631e4197d77f7e720c38941abcf26d1",
+    "license": [
+      "apache-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/colbertv2/lotte",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "multilingual",
+    "repo": "facebook/xnli",
+    "revision": "b8dd5d7af51114dbda02c0e3f6133f332186418e",
+    "license": "unknown",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/facebook/xnli",
+    "configs": [
+      "all_languages",
+      "ar",
+      "bg",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "ru",
+      "sw",
+      "th",
+      "tr",
+      "ur",
+      "vi",
+      "zh"
+    ],
+    "config": "all_languages",
+    "n": 46,
+    "sha256": "452517240cc8fa8efd27bc54f7e6df76e59817a19b950cfdbcdfaac07d46ca36",
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label"
+    ]
+  },
+  {
+    "group": "multilingual",
+    "repo": "google-research-datasets/tydiqa",
+    "revision": "da78f23f9119363459acbaf46bf89426ff26c259",
+    "license": [
+      "apache-2.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/tydiqa",
+    "configs": [
+      "primary_task",
+      "secondary_task"
+    ],
+    "config": "primary_task",
+    "n": 10,
+    "sha256": "b3af55000046ec297989999bc9b48f86353b20e8ff945ef8f84d1af454698a1a",
+    "columns": [
+      "passage_answer_candidates",
+      "question_text",
+      "document_title",
+      "language",
+      "annotations",
+      "document_plaintext",
+      "document_url"
+    ]
+  },
+  {
+    "group": "multilingual",
+    "repo": "facebook/flores",
+    "revision": "71abf77d8b7beb5cfef59898d6b24d92ab7654fc",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": "auto",
+    "url": "https://huggingface.co/datasets/facebook/flores",
+    "status": "gated"
+  },
+  {
+    "group": "multilingual",
+    "repo": "CohereLabs/aya_dataset",
+    "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+    "license": "apache-2.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/CohereLabs/aya_dataset",
+    "configs": [
+      "default",
+      "demographics"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "7cd6d8bc3605ccf3dc0ee6b47a3984d1d1274cec17c79843c6904c185148157b",
+    "columns": [
+      "inputs",
+      "targets",
+      "language",
+      "language_code",
+      "annotation_type",
+      "user_id"
+    ]
+  },
+  {
+    "group": "multilingual",
+    "repo": "eriktks/conll2003",
+    "revision": "3f1cce917ab38486481b062921eb137e7bd3c205",
+    "license": [
+      "other"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/eriktks/conll2003",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "multilingual",
+    "repo": "uonlp/CulturaX",
+    "revision": "6a8734bc69fefcbb7735f4f9250f43e4cd7a442e",
+    "license": "unknown",
+    "gated": "auto",
+    "url": "https://huggingface.co/datasets/uonlp/CulturaX",
+    "status": "gated"
+  },
+  {
+    "group": "action",
+    "repo": "google-research-datasets/taskmaster1",
+    "revision": "fc239783e6ac1e54298bed211c787cc223f647de",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false,
+    "url": "https://huggingface.co/datasets/google-research-datasets/taskmaster1",
+    "status": "501 Server Error: Not Implemented for url: https://datasets-server.hug"
+  },
+  {
+    "group": "action",
+    "repo": "Salesforce/dialogstudio",
+    "revision": "71e5a7e4f5a031082093fc5c9ed32f2094746f75",
+    "license": "apache-2.0",
+    "gated": "auto",
+    "url": "https://huggingface.co/datasets/Salesforce/dialogstudio",
+    "status": "gated"
+  },
+  {
+    "group": "action",
+    "repo": "Salesforce/xlam-function-calling-60k",
+    "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+    "license": "cc-by-4.0",
+    "gated": "auto",
+    "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k",
+    "status": "gated"
+  },
+  {
+    "group": "action",
+    "repo": "glaiveai/glaive-function-calling-v2",
+    "revision": "e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac",
+    "license": "apache-2.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "a6598d10e4acb5f6e1fb71b880e358cb8ffe8525dcd8a7136e84ebaf6c26ab54",
+    "columns": [
+      "system",
+      "chat"
+    ]
+  },
+  {
+    "group": "action",
+    "repo": "HuggingFaceH4/ultrafeedback_binarized",
+    "revision": "3949bf5f8c17c394422ccfab0c31ea9c20bdeb85",
+    "license": "mit",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrafeedback_binarized",
+    "configs": []
+  },
+  {
+    "group": "action",
+    "repo": "HuggingFaceH4/ultrachat_200k",
+    "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+    "license": "mit",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+    "configs": []
+  },
+  {
+    "group": "action",
+    "repo": "OpenAssistant/oasst1",
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "license": "apache-2.0",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "eb99b0d8dbb6342c93cc9ff31e72799982af014992bbfb53151de4d051d7a877",
+    "columns": [
+      "message_id",
+      "parent_id",
+      "user_id",
+      "created_date",
+      "text",
+      "role",
+      "lang",
+      "review_count",
+      "review_result",
+      "deleted",
+      "rank",
+      "synthetic",
+      "model_name",
+      "detoxify",
+      "message_tree_id",
+      "tree_state",
+      "emojis",
+      "labels"
+    ]
+  },
+  {
+    "group": "action",
+    "repo": "microsoft/orca-math-word-problems-200k",
+    "revision": "29255d1770cc4eac66e5e7fa378cba542c026350",
+    "license": "mit",
+    "gated": false,
+    "url": "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k",
+    "configs": [
+      "default"
+    ],
+    "config": "default",
+    "n": 50,
+    "sha256": "877a6d4fc031820207941229e606d469f3baf7eaa31886139bbe475301c08d6c",
+    "columns": [
+      "question",
+      "answer"
+    ]
+  }
+]
