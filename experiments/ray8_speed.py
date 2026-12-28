@@ -17,6 +17,7 @@ from experiments.v8 import CKPT, Ray
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--v84",choices=("parent","student"))
     modes.add_argument("--v83",choices=("parent","student"))
     modes.add_argument("--v82",choices=("control","prism"))
     modes.add_argument("--v81",action="store_true")
@@ -27,7 +28,12 @@ def main():
     if args.v82_control and not args.v81:
         parser.error("--v82-control requires --v81")
     old = args.baseline
-    if args.v83:
+    if args.v84:
+        from experiments.v84 import Rules as version, CKPT as dest
+        if args.v84=="parent":
+            from experiments.v83 import Semantic as version
+        output = "speed-v83.json" if args.v84=="parent" else "speed-v84.json"
+    elif args.v83:
         from experiments.v83 import Semantic as version, CKPT as dest
         if args.v83=="parent":
             from experiments.v82 import Preserved as version

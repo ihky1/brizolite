@@ -1,0 +1,40 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "data": {
+    "sha256": "90afa5104706dcc9095d68edc8d276495a0fcbf0481f10fe5a6eb6430aeab9c3",
+    "unique": 774725,
+    "teacher": "61eab7a079db2fc7b57d8107249f0d56b2c8ef8aa9f8f9239e0a335b3175efed",
+    "teacher_seconds": 8.068979155000001,
+    "teacher_pairs": 64000
+  },
+  "seeds": {
+    "17": {
+      "seconds": 29.349570831999998,
+      "steps": 1000,
+      "examples": 800000,
+      "temperature": 5.0,
+      "parent_sha256": "9cc7fe3738bbca76fe4905cbae73593477a639c9da0713de666de37e907d867b",
+      "parameters": 16933124,
+      "trainable": 2366212
+    },
+    "29": {
+      "seconds": 29.013302947,
+      "steps": 1000,
+      "examples": 800000,
+      "temperature": 5.0,
+      "parent_sha256": "511788e227c4dd930e740ab267e07f358c438cacdfed54ebbfeaa92438819a67",
+      "parameters": 16933124,
+      "trainable": 2366212
+    },
+    "43": {
+      "seconds": 29.000479155999997,
+      "steps": 1000,
+      "examples": 800000,
+      "temperature": 5.0,
+      "parent_sha256": "819f7d5346468d87d07ee570a0b83f6d2f1c1989e63183c7312a88b76a809c61",
+      "parameters": 16933124,
+      "trainable": 2366212
+    }
+  },
+  "peak_bytes": 4229221376
+}

@@ -70,6 +70,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed",type=int,choices=SEEDS,default=17)
     versions = parser.add_mutually_exclusive_group()
+    versions.add_argument("--v84",action="store_true",help="Use Ray v8.4 Rule Understanding")
     versions.add_argument("--v83",action="store_true",help="Use Ray v8.3 Semantic Transfer")
     parser.add_argument("--bm25-order",action="store_true",help="Fuse input BM25 ranks with Ray ranks")
     versions.add_argument("--v82",choices=("control","prism"),help="Use Ray v8.2 Skill Preservation")
@@ -85,7 +86,10 @@ def main():
     torch.set_num_threads(3)
     if args.bm25_order and (not args.rank or args.action or args.check):
         parser.error("--bm25-order requires --rank with candidates in BM25 order")
-    if args.v83:
+    if args.v84:
+        from experiments.v84 import Rules, CKPT as dest
+        ray = Rules().restore(args.seed)
+    elif args.v83:
         from experiments.v83 import Semantic, CKPT as dest
         ray = Semantic().restore(args.seed)
     elif args.v82:
