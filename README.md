@@ -30,6 +30,25 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v8.3 · Semantic Transfer
+
+**Transfer to new rules declined.** We continued three v8.2 checkpoints on 1.6 million decisions each. Paired wording, contrastive examples, entailment and evidence ranking helped several familiar tasks. On four newly held-out operations the accuracy change was −4.35 percentage points (paired 95% interval −8.08 to −0.71).
+
+| Three-seed mean | v8.2 with Prism supervision | v8.3 |
+|---|---:|---:|
+| New operations, primary | 52.06% | 47.71% |
+| Both phrasings correct on new operations | 44.75% | 34.08% |
+| Six prior skills | 54.48% | 57.15% |
+| Natural phrasing v6.5 | 75.18% | 77.99% |
+| BoolQ validation | 65.77% | 66.79% |
+| SciFact nDCG@10, Ray | 0.558 | 0.571 |
+| SciFact nDCG@10, BM25 + Ray | 0.654 | 0.659 |
+| BoolQ calibration error ↓ | 2.28% | 9.11% |
+
+BM25 alone scored 0.662. Keep it as the retrieval baseline. The [Inspector](inspector/) and default CLI are unchanged. Try the experimental model with `python -m experiments.ray8_demo --v83 --choices blue red` and local Ettin weights.
+
+[Study and research sources](docs/RAY_V83.md) · [Weights](checkpoints/ray-v8.3/) · [Paired results](checkpoints/ray-v8.3/summary.json)
+
 ### Ray v8.2 · Skill Preservation
 
 We continued Ettin 17M from v8.1 on **10 million decisions without MS MARCO**. Both branches use mixed replay, a curriculum, a penalty for drifting from the parent weights and PCGrad. One branch also learns from Prism v0.10 scores. Ray runs alone at test time.
@@ -365,6 +384,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v8.3** | Do paired prompts improve transfer to unseen operations? | [Report](docs/RAY_V83.md) · [Results](checkpoints/ray-v8.3/) |
 | **Ray v8.2** | Does Prism supervision preserve earlier skills during continued training? | [Report](docs/RAY_V82.md) · [Results](checkpoints/ray-v8.2/) |
 | **Ray v8.1** | Do stronger supervision and hard negatives improve transfer? | [Report](docs/RAY_V81.md) · [Results](checkpoints/ray-v8.1/) |
 | **Ray v8** | How far do four decision heads transfer across QA, ranking and actions? | [Report](docs/RAY_V8.md) · [Results](checkpoints/ray-v8/) |

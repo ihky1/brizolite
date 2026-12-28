@@ -1,0 +1,44 @@
+{
+  "gpu": "NVIDIA H200",
+  "data": {
+    "sizes": {
+      "pairs": 640000,
+      "ranking": 400000,
+      "nli": 200000,
+      "boolq": 40000,
+      "replay": 320000
+    },
+    "unique": 1470571,
+    "sha256": "a2a05a59f8fdcf8c95342fb31c19f759f28d5388ff501ad81388fd1cf1e59692"
+  },
+  "seeds": {
+    "17": {
+      "seconds": 56.12564110499999,
+      "steps": 2500,
+      "examples": 1600000,
+      "temperature": 5.0,
+      "parent_sha256": "049ce16ef7cf40cd51ee097a9ad759b7be352a0da4a7f0558a4fd7c801e00a51",
+      "parameters": 16933124,
+      "trainable": 2366212
+    },
+    "29": {
+      "seconds": 55.336217043000005,
+      "steps": 2500,
+      "examples": 1600000,
+      "temperature": 5.0,
+      "parent_sha256": "5fe32cb7b472d4db1cd21c916a205c86f56cb7b7b8948537694be881cc2feb5e",
+      "parameters": 16933124,
+      "trainable": 2366212
+    },
+    "43": {
+      "seconds": 55.30701364699999,
+      "steps": 2500,
+      "examples": 1600000,
+      "temperature": 5.0,
+      "parent_sha256": "355fa010983814a5bfe04888d2f85954d23b7819e7db2c37407bc631c8d76884",
+      "parameters": 16933124,
+      "trainable": 2366212
+    }
+  },
+  "peak_bytes": 3873748480
+}

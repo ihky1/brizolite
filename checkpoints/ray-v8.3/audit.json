@@ -1,0 +1,33 @@
+{
+  "eval_pairs": {
+    "boolq": 3270,
+    "calibration": 800,
+    "scifact": 3000,
+    "rte": 277,
+    "copa": 200,
+    "transfer": 960,
+    "reword": 800,
+    "negation": 1920,
+    "lamps": 1600,
+    "domains": 2560,
+    "objects": 1280,
+    "language": 1280,
+    "new_rules": 1280,
+    "alchemy": 23563,
+    "runner_up": 400,
+    "equal_ends": 400,
+    "gap": 400,
+    "reverse_pair": 400
+  },
+  "checked": 11600000,
+  "matches": {
+    "ray81": {},
+    "ray82": {},
+    "ray83": {}
+  },
+  "digests": {
+    "ray81": "a02a052b61fe127ef707675959b6668bbd3d9bcd39683eb8899b899d6a691874",
+    "ray82": "059536057d562b6ac5e71e1da330b096cc6669c5e5feb85bd676147922c3f148",
+    "ray83": "a2a05a59f8fdcf8c95342fb31c19f759f28d5388ff501ad81388fd1cf1e59692"
+  }
+}

@@ -70,6 +70,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed",type=int,choices=SEEDS,default=17)
     versions = parser.add_mutually_exclusive_group()
+    versions.add_argument("--v83",action="store_true",help="Use Ray v8.3 Semantic Transfer")
+    parser.add_argument("--bm25-order",action="store_true",help="Fuse input BM25 ranks with Ray ranks")
     versions.add_argument("--v82",choices=("control","prism"),help="Use Ray v8.2 Skill Preservation")
     versions.add_argument("--v81",action="store_true",help="Use Ray v8.1 Generalization")
     parser.add_argument("--check",action="store_true")
@@ -81,7 +83,12 @@ def main():
     parser.add_argument("--text",default="Ada has a red token. Max has a blue token.")
     args = parser.parse_args()
     torch.set_num_threads(3)
-    if args.v82:
+    if args.bm25_order and (not args.rank or args.action or args.check):
+        parser.error("--bm25-order requires --rank with candidates in BM25 order")
+    if args.v83:
+        from experiments.v83 import Semantic, CKPT as dest
+        ray = Semantic().restore(args.seed)
+    elif args.v82:
         from experiments.v82 import Preserved, CKPT as dest
         ray = Preserved().restore(args.seed,args.v82)
     elif args.v81:
@@ -104,7 +111,11 @@ def main():
             out = next(decisions(ray,prism,[state],[args.action]))
     elif args.rank:
         scores = ray.score(args.rank,["Is this relevant to the claim: "+args.question]*len(args.rank),"ranking")
-        out = sorted(zip(args.rank,scores),key=lambda p:-p[1])
+        if args.bm25_order:
+            from experiments.ray83_eval import fuse
+            out = [dict(document=args.rank[i],ray_score=scores[i],bm25_rank=int(i)+1) for i in fuse(scores)]
+        else:
+            out = sorted(zip(args.rank,scores),key=lambda p:-p[1])
     elif args.choices:
         out = choose(ray,args.text,args.question,args.choices)
     else:
