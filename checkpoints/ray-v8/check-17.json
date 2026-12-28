@@ -1,0 +1,14 @@
+{
+  "seed": 17,
+  "alchemy": {
+    "n": 899,
+    "ray": 148,
+    "prism": 808,
+    "accepted": 151,
+    "verified": 141
+  },
+  "choice": {
+    "n": 512,
+    "correct": 512
+  }
+}

@@ -63,13 +63,13 @@ def main():
             for d,tf in postings:
                 scores[d] += idf*tf
         top = [d for d,_ in scores.most_common(10)]
-        reranked = sorted(top,key=lambda d:score(d,"Is this relevant to the claim: "+queries[q]),reverse=True)
+        reranked = sorted(top,key=lambda d:score(docs[d],"Is this relevant to the claim: "+queries[q]),reverse=True)
         for key,order in [("bm25",top),("ray",reranked)]:
             dcg = sum(1/log2(i+2) for i,d in enumerate(order) if d in gold)
             totals[key] += dcg/sum(1/log2(i+2) for i in range(min(10,len(gold))))
     report["scifact_ndcg10"] = dict(n=len(rel),**{k:v/len(rel) for k,v in totals.items()})
     print(report)
-    Path("checkpoints/prism-v0.10/ray.json").write_text(json.dumps(report,indent=2)+"\n")
+    Path("runs/prism10/ray-corrected.json").write_text(json.dumps(report,indent=2)+"\n")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,63 @@
+{
+  "gpu": "NVIDIA A10",
+  "data": {
+    "snli": {
+      "size": 500000,
+      "positive": 166941,
+      "distinct_total": 499480
+    },
+    "marco": {
+      "size": 1000000,
+      "positive": 250427,
+      "distinct_total": 1262504
+    },
+    "choice": {
+      "size": 500000,
+      "positive": 250092,
+      "distinct_total": 1761947
+    },
+    "verification": {
+      "size": 500000,
+      "positive": 250000,
+      "distinct_total": 2261944
+    },
+    "facts": {
+      "size": 350000,
+      "positive": 175397,
+      "distinct_total": 2611808
+    },
+    "replay": {
+      "size": 50000,
+      "positive": 25000,
+      "distinct_total": 2618208
+    },
+    "boolq": {
+      "size": 100000,
+      "positive": 62286,
+      "distinct_total": 2627635
+    },
+    "sha256": "64fd4d3d5e6ae43e4128955ae9afcf2d9bdcf7b3086170f7d3572cff791b503f"
+  },
+  "seeds": {
+    "17": {
+      "seconds": 202.308778259,
+      "examples": 3000000,
+      "steps": 7815
+    },
+    "29": {
+      "seconds": 205.04314404599998,
+      "examples": 3000000,
+      "steps": 7815
+    },
+    "43": {
+      "seconds": 205.14249270700003,
+      "examples": 3000000,
+      "steps": 7815
+    }
+  },
+  "kd_count": 50000,
+  "teacher_seconds": 7.671645682000001,
+  "parameters": 16933124,
+  "trainable": 1251076,
+  "peak_bytes": 4461942784
+}

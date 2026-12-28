@@ -26,9 +26,15 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 ## Ray and Prism
 
-**Ray** is the Nano family for decisions. **Prism** is the JEPA family for predicting what changes after an action. [Ray + Prism](docs/RAY_PRISM.md) trains Nano with both objectives and keeps the same 17M model at inference.
+**Ray** continues Nano’s decision models. **Prism** explores state prediction with JEPA, supervised action models and learned verification. [Ray + Prism](docs/RAY_PRISM.md) trains Nano with both objectives and keeps the same 17M model at inference.
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
+
+### Ray v8 · Universal Decision Model
+
+Four task heads share Ettin 17M. We trained three seeds on the same 3 million decisions (2.63 million distinct tokenized records). Compared with v6.5, average BoolQ accuracy rose from **53.79% to 69.12%**. SciFact nDCG@10 rose from 0.391 to 0.462, still below BM25 at 0.662. RTE, COPA and unfamiliar rules show no clear transfer gain. On first-step Alchemy commands the two models agreed only 151 times out of 899, with 141 correct. Prism alone got 808 correct. The default CLI remains v6.5.
+
+Research only under the [MS MARCO terms](https://microsoft.github.io/msmarco/Notice.html). [Study and demo](docs/RAY_V8.md) · [Weights and results](checkpoints/ray-v8/)
 
 ### Prism v0.10 · Learned verification
 
@@ -193,7 +199,7 @@ models. A listing below does not imply a measured comparison or a popularity ran
 
 ### Practical checks · Ray v6.5 CLI
 
-With short input windows, the default CLI reached 47.31% on BoolQ validation (always Yes 62.17%). Sorting BM25’s top ten SciFact results by Ray’s relevance answer reduced nDCG@10 from 0.662 to 0.370. These zero-shot probes use a single prompt each. [Protocol](docs/PRISM_V010.md) · [Measurements](checkpoints/prism-v0.10/ray.json)
+With short input windows, the default CLI reached 47.31% on BoolQ validation (always Yes 62.17%). Sorting BM25’s top ten SciFact results by Ray’s relevance answer reduced nDCG@10 from 0.662 to 0.388. The original 0.370 used document IDs by mistake. These zero-shot probes use a single prompt each. [Protocol](docs/PRISM_V010.md) · [Corrected measurements](checkpoints/ray-v8/v65.json)
 
 ### Universal transfer · v6.6
 
@@ -328,6 +334,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v8** | How far do four decision heads transfer across QA, ranking and actions? | [Report](docs/RAY_V8.md) · [Results](checkpoints/ray-v8/) |
 | **Nano v7** | Can labeled examples specify a temporary rule? | [Report](docs/NANO_V7.md) · [Rule heads](checkpoints/nano-v7/) · [Usage](#nano-v7--learning-from-demonstrations) |
 | **Nano v6.6** | Can a model apply unseen rules? | [Report](docs/NANO_V66.md) · [Weights](checkpoints/nano-v6.6/) · [Inspector](http://127.0.0.1:8765/#v66) |
 | **Nano v6.5** | How do paraphrasing and replay affect transfer and confidence? | [Report](docs/NANO_V65.md) · [Weights](checkpoints/nano-v6.5/) · [Inspector](http://127.0.0.1:8765/#v65) |
