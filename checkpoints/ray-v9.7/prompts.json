@@ -1,0 +1,412 @@
+{
+  "medals": [
+    [
+      "Earn a medal by placing first or second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "The medal positions are first and second.",
+      [
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      "Every position other than first and second earns a medal.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except first or second to earn a medal.",
+      [
+        1,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing first or third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "The medal positions are first and third.",
+      [
+        1,
+        3,
+        9
+      ]
+    ],
+    [
+      "Every position other than first and third earns a medal.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except first or third to earn a medal.",
+      [
+        1,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing first or fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "The medal positions are first and fourth.",
+      [
+        1,
+        4,
+        9
+      ]
+    ],
+    [
+      "Every position other than first and fourth earns a medal.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except first or fourth to earn a medal.",
+      [
+        1,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing second or first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "The medal positions are second and first.",
+      [
+        2,
+        1,
+        9
+      ]
+    ],
+    [
+      "Every position other than second and first earns a medal.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except second or first to earn a medal.",
+      [
+        2,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing second or third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "The medal positions are second and third.",
+      [
+        2,
+        3,
+        9
+      ]
+    ],
+    [
+      "Every position other than second and third earns a medal.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except second or third to earn a medal.",
+      [
+        2,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing second or fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "The medal positions are second and fourth.",
+      [
+        2,
+        4,
+        9
+      ]
+    ],
+    [
+      "Every position other than second and fourth earns a medal.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except second or fourth to earn a medal.",
+      [
+        2,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing third or first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "The medal positions are third and first.",
+      [
+        3,
+        1,
+        9
+      ]
+    ],
+    [
+      "Every position other than third and first earns a medal.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except third or first to earn a medal.",
+      [
+        3,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing third or second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "The medal positions are third and second.",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    [
+      "Every position other than third and second earns a medal.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except third or second to earn a medal.",
+      [
+        3,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing third or fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "The medal positions are third and fourth.",
+      [
+        3,
+        4,
+        9
+      ]
+    ],
+    [
+      "Every position other than third and fourth earns a medal.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except third or fourth to earn a medal.",
+      [
+        3,
+        4,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing fourth or first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "The medal positions are fourth and first.",
+      [
+        4,
+        1,
+        9
+      ]
+    ],
+    [
+      "Every position other than fourth and first earns a medal.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except fourth or first to earn a medal.",
+      [
+        4,
+        1,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing fourth or second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "The medal positions are fourth and second.",
+      [
+        4,
+        2,
+        9
+      ]
+    ],
+    [
+      "Every position other than fourth and second earns a medal.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except fourth or second to earn a medal.",
+      [
+        4,
+        2,
+        9,
+        7
+      ]
+    ],
+    [
+      "Earn a medal by placing fourth or third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "The medal positions are fourth and third.",
+      [
+        4,
+        3,
+        9
+      ]
+    ],
+    [
+      "Every position other than fourth and third earns a medal.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ],
+    [
+      "Finish anywhere except fourth or third to earn a medal.",
+      [
+        4,
+        3,
+        9,
+        7
+      ]
+    ]
+  ]
+}

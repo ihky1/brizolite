@@ -41,6 +41,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9.7 · Scaling & Distillation
+
+Scaling from 17M to 68M raised paired rule transfer from **10.34% to 22.99%** without distillation. Qwen supervision reached only 17 training rows. Plain 68M led two-step plan selection with Prism at **52.25%**. CE and JEPA predicted identical ranks on this panel.
+
+[Study](docs/RAY_V97.md) · [Weights](checkpoints/ray-v9.7/) · [Results](checkpoints/ray-v9.7/summary.json) · [Prism](checkpoints/ray-v9.7/prism.json)
+
 ### Ray v9.6 · Semantic Abstraction
 
 17M, three seeds. On 72 new synthetic pairs, exact paired accuracy rose from 1.85% to 6.02% with v9.4 distillation and 13.43% without it. A constant guess scores 16.67%. Both variants improved on indirect human spatial commands, while exceptions remained unsolved. No default changes.

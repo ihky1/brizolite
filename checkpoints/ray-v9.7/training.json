@@ -1,0 +1,109 @@
+{
+  "gpu": "NVIDIA H200",
+  "sha256": "e90bff42ea4807ddfcfa44f84b5888deb42df6c8d1292c1d4e3ef4eb8924bb02",
+  "teacher_sha256": "dab5ae50657a049d42bd3ac3fc8c49f2058e37a4a0bdbc51357fccaeb05e117f",
+  "seeds": {
+    "17": {
+      "17m_base": {
+        "seconds": 36.359284184,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 519397888,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "17m_qwen": {
+        "seconds": 37.363587474999974,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 519397888,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "68m_base": {
+        "seconds": 53.472540552,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 1096293888,
+        "total": 68215839,
+        "trainable": 8988703
+      },
+      "68m_qwen": {
+        "seconds": 53.740606172000014,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 1097411584,
+        "total": 68215839,
+        "trainable": 8988703
+      }
+    },
+    "29": {
+      "68m_qwen": {
+        "seconds": 53.077073197999994,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 1097411584,
+        "total": 68215839,
+        "trainable": 8988703
+      },
+      "68m_base": {
+        "seconds": 53.26248154699999,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 1097411584,
+        "total": 68215839,
+        "trainable": 8988703
+      },
+      "17m_qwen": {
+        "seconds": 37.71015805899998,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 518104576,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "17m_base": {
+        "seconds": 37.06543716999994,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 518104576,
+        "total": 16835359,
+        "trainable": 2268447
+      }
+    },
+    "43": {
+      "17m_base": {
+        "seconds": 36.62727000699999,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 518104576,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "17m_qwen": {
+        "seconds": 37.48436957800004,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 518104576,
+        "total": 16835359,
+        "trainable": 2268447
+      },
+      "68m_base": {
+        "seconds": 55.41661185099997,
+        "teacher_rows": 0,
+        "steps": 2750,
+        "peak": 1097411584,
+        "total": 68215839,
+        "trainable": 8988703
+      },
+      "68m_qwen": {
+        "seconds": 55.670021694999946,
+        "teacher_rows": 17,
+        "steps": 2750,
+        "peak": 1097411584,
+        "total": 68215839,
+        "trainable": 8988703
+      }
+    }
+  }
+}
