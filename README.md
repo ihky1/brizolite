@@ -30,6 +30,22 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9 · Neural Rule Executor
+
+Two matched 16.83M models judge four named scores at once. The Executor encodes the rule separately and binds objects to rank positions using explicit numeric comparisons. Joint reads the full table with each question.
+
+| Three seeds | Joint | Executor |
+|---|---:|---:|
+| Unseen rank combinations | **54.30%** | 51.04% |
+| All four people correct | **7.17%** | 4.17% |
+| Same decisions after reversing the table | 74.75% | **100%** |
+| Familiar single ranks | 98.82% | **100%** |
+| Four-person request p50, Apple M1 | 4.55 ms | **2.82 ms** |
+
+Joint won the primary test. A separate hand-written OR parser reached 97.92% for Joint and 100% for Executor on the 75% of groups it supports. These are exploratory grammar-assisted results. The experimental interface requires four distinct scores. The general CLI and [Inspector](inspector/) are unchanged.
+
+[Study and demo](docs/RAY_V9.md) · [Weights](checkpoints/ray-v9/) · [Results](checkpoints/ray-v9/summary.json)
+
 ### Ray v8.4 · Rule Understanding
 
 Ray learned to judge every person under two criteria per scoreboard. The 17M model still scores each question independently. Across three seeds it gained 6.76 percentage points on four unseen combinations of ranks (paired 95% interval +6.17 to +7.35).
@@ -398,6 +414,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v9** | Does explicit object binding help transfer to unseen rank combinations? | [Report](docs/RAY_V9.md) · [Results](checkpoints/ray-v9/) |
 | **Ray v8.4** | Can Ray combine ranking rules it learned separately? | [Report](docs/RAY_V84.md) · [Results](checkpoints/ray-v8.4/) |
 | **Ray v8.3** | Do paired prompts improve transfer to unseen operations? | [Report](docs/RAY_V83.md) · [Results](checkpoints/ray-v8.3/) |
 | **Ray v8.2** | Does Prism supervision preserve earlier skills during continued training? | [Report](docs/RAY_V82.md) · [Results](checkpoints/ray-v8.2/) |

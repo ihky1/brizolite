@@ -1,0 +1,70 @@
+{
+  "covered": 1200,
+  "total": 1600,
+  "arms": {
+    "joint": {
+      "17": {
+        "direct": {
+          "accuracy": 0.5722916666666666,
+          "exact": 0.13333333333333333
+        },
+        "explicit_or": {
+          "accuracy": 0.9720833333333333,
+          "exact": 0.8966666666666666
+        }
+      },
+      "29": {
+        "direct": {
+          "accuracy": 0.5739583333333333,
+          "exact": 0.12
+        },
+        "explicit_or": {
+          "accuracy": 0.976875,
+          "exact": 0.9166666666666666
+        }
+      },
+      "43": {
+        "direct": {
+          "accuracy": 0.5422916666666666,
+          "exact": 0.0016666666666666668
+        },
+        "explicit_or": {
+          "accuracy": 0.98875,
+          "exact": 0.9583333333333334
+        }
+      }
+    },
+    "executor": {
+      "17": {
+        "direct": {
+          "accuracy": 0.5,
+          "exact": 0.0
+        },
+        "explicit_or": {
+          "accuracy": 1.0,
+          "exact": 1.0
+        }
+      },
+      "29": {
+        "direct": {
+          "accuracy": 0.5,
+          "exact": 0.0
+        },
+        "explicit_or": {
+          "accuracy": 1.0,
+          "exact": 1.0
+        }
+      },
+      "43": {
+        "direct": {
+          "accuracy": 0.5833333333333334,
+          "exact": 0.16666666666666666
+        },
+        "explicit_or": {
+          "accuracy": 1.0,
+          "exact": 1.0
+        }
+      }
+    }
+  }
+}

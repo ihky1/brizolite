@@ -1,0 +1,66 @@
+{
+  "gpu": "NVIDIA H200",
+  "groups": 96000,
+  "seeds": {
+    "17": {
+      "joint": {
+        "seconds": 7.848429786999999,
+        "steps": 750,
+        "peak_bytes": 795626496,
+        "digest": "7c5926f0e20d19a2fe9849b46ee0299b6b8ff8d7c707ae1efe175672b933fa53",
+        "parent": "a768207aa5c98c5a362ed018291ffd072808a9e5b6217c4d0a91887fe1f8fa57",
+        "parameters": 16831556,
+        "trainable": 2264644
+      },
+      "executor": {
+        "seconds": 7.538488401999999,
+        "steps": 750,
+        "peak_bytes": 384969728,
+        "digest": "fd9aaefcafaf2c1fba65fc1d895bdd5e9b790f3a1163e9b497cbb04235b0e8f8",
+        "parent": "a768207aa5c98c5a362ed018291ffd072808a9e5b6217c4d0a91887fe1f8fa57",
+        "parameters": 16831556,
+        "trainable": 2264644
+      }
+    },
+    "29": {
+      "joint": {
+        "seconds": 7.140231603,
+        "steps": 750,
+        "peak_bytes": 795626496,
+        "digest": "7c5926f0e20d19a2fe9849b46ee0299b6b8ff8d7c707ae1efe175672b933fa53",
+        "parent": "0e61ce1df2727edfe8d5cd273bfa66293e6234f6ee465f882eec519680368cc9",
+        "parameters": 16831556,
+        "trainable": 2264644
+      },
+      "executor": {
+        "seconds": 7.544516664,
+        "steps": 750,
+        "peak_bytes": 384969728,
+        "digest": "fd9aaefcafaf2c1fba65fc1d895bdd5e9b790f3a1163e9b497cbb04235b0e8f8",
+        "parent": "0e61ce1df2727edfe8d5cd273bfa66293e6234f6ee465f882eec519680368cc9",
+        "parameters": 16831556,
+        "trainable": 2264644
+      }
+    },
+    "43": {
+      "joint": {
+        "seconds": 7.211207779999995,
+        "steps": 750,
+        "peak_bytes": 795626496,
+        "digest": "7c5926f0e20d19a2fe9849b46ee0299b6b8ff8d7c707ae1efe175672b933fa53",
+        "parent": "e6fa9c9cb0da49bd5da78ad95fa5cde44e2cda2e0c6538f2d7a858598fc8cbee",
+        "parameters": 16831556,
+        "trainable": 2264644
+      },
+      "executor": {
+        "seconds": 7.555542332999998,
+        "steps": 750,
+        "peak_bytes": 384969728,
+        "digest": "fd9aaefcafaf2c1fba65fc1d895bdd5e9b790f3a1163e9b497cbb04235b0e8f8",
+        "parent": "e6fa9c9cb0da49bd5da78ad95fa5cde44e2cda2e0c6538f2d7a858598fc8cbee",
+        "parameters": 16831556,
+        "trainable": 2264644
+      }
+    }
+  }
+}
