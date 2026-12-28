@@ -1,0 +1,11 @@
+{
+  "checked": 5000000,
+  "eval_pairs": {
+    "boolq": 3270,
+    "calibration": 800,
+    "scifact": 3000,
+    "rte": 277,
+    "copa": 200
+  },
+  "matches": {}
+}

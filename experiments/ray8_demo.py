@@ -69,6 +69,7 @@ def choice_test(ray):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed",type=int,choices=SEEDS,default=17)
+    parser.add_argument("--v81",action="store_true",help="Use Ray v8.1 Generalization")
     parser.add_argument("--check",action="store_true")
     parser.add_argument("--action")
     parser.add_argument("--state",default="rrr,gg,_,y,pp,_,o")
@@ -78,13 +79,18 @@ def main():
     parser.add_argument("--text",default="Ada has a red token. Max has a blue token.")
     args = parser.parse_args()
     torch.set_num_threads(3)
-    ray = Ray().restore(args.seed)
+    if args.v81:
+        from experiments.v81 import Generalist, CKPT as dest
+        ray = Generalist().restore(args.seed)
+    else:
+        dest = CKPT
+        ray = Ray().restore(args.seed)
     if args.check or args.action:
         from experiments.prism10_demo import Search
         prism = Search()
         if args.check:
             out = dict(seed=args.seed,alchemy=evaluate(ray,prism),choice=choice_test(ray))
-            (CKPT/f"check-{args.seed}.json").write_text(json.dumps(out,indent=2)+"\n")
+            (dest/f"check-{args.seed}.json").write_text(json.dumps(out,indent=2)+"\n")
         else:
             state = ["" if s=="_" else s for s in args.state.split(",")]
             if len(state)!=7 or any(len(s)>4 or set(s)-set("rygopb") for s in state):

@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "transfer": 960,
+    "reword": 800,
+    "negation": 1920,
+    "lamps": 1600,
+    "domains": 2560,
+    "objects": 1280
+  },
+  "seeds": {
+    "17": {
+      "transfer": 0.553125,
+      "reword": 0.5325,
+      "negation": 0.8276041666666667,
+      "quartets": 0.4,
+      "lamps": 0.701875,
+      "compound": 0.75375,
+      "domains": 0.61875,
+      "tables": 0.1421875,
+      "objects": 0.65234375
+    },
+    "29": {
+      "transfer": 0.5291666666666667,
+      "reword": 0.55125,
+      "negation": 0.8609375,
+      "quartets": 0.54375,
+      "lamps": 0.6675,
+      "compound": 0.755,
+      "domains": 0.6265625,
+      "tables": 0.140625,
+      "objects": 0.66953125
+    },
+    "43": {
+      "transfer": 0.4427083333333333,
+      "reword": 0.5025,
+      "negation": 0.8213541666666667,
+      "quartets": 0.3729166666666667,
+      "lamps": 0.836875,
+      "compound": 0.76625,
+      "domains": 0.5796875,
+      "tables": 0.171875,
+      "objects": 0.59375
+    }
+  }
+}

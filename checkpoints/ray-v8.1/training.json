@@ -1,0 +1,93 @@
+{
+  "gpu": "NVIDIA H200",
+  "seeds": {
+    "17": {
+      "seconds": 121.91638652500001,
+      "examples": 5000000,
+      "steps": 6518,
+      "temperature": 2.9800000190734863
+    },
+    "29": {
+      "seconds": 121.46974267899998,
+      "examples": 5000000,
+      "steps": 6518,
+      "temperature": 4.440000057220459
+    },
+    "43": {
+      "seconds": 122.02816571,
+      "examples": 5000000,
+      "steps": 6518,
+      "temperature": 4.769999980926514
+    }
+  },
+  "data": {
+    "sizes": {
+      "snli": 500000,
+      "ranking": 1400000,
+      "qa": 500000,
+      "answers": 400000,
+      "choice": 300000,
+      "verification": 500000,
+      "facts": 350000,
+      "causal": 450000,
+      "logic": 400000,
+      "replay": 100000,
+      "boolq": 100000
+    },
+    "train_boolq": 8210,
+    "calibration": 800,
+    "parts": {
+      "snli": {
+        "new": 499480,
+        "positive": 166941
+      },
+      "ranking": {
+        "new": 1399563,
+        "positive": 350000
+      },
+      "qa": {
+        "new": 455097,
+        "positive": 250000
+      },
+      "answers": {
+        "new": 362733,
+        "positive": 200000
+      },
+      "choice": {
+        "new": 299828,
+        "positive": 149728
+      },
+      "verification": {
+        "new": 499999,
+        "positive": 250000
+      },
+      "facts": {
+        "new": 349873,
+        "positive": 174885
+      },
+      "causal": {
+        "new": 449400,
+        "positive": 225000
+      },
+      "logic": {
+        "new": 391326,
+        "positive": 200000
+      },
+      "replay": {
+        "new": 6400,
+        "positive": 50000
+      },
+      "boolq": {
+        "new": 8210,
+        "positive": 62366
+      }
+    },
+    "unique": 4721909,
+    "sha256": "a02a052b61fe127ef707675959b6668bbd3d9bcd39683eb8899b899d6a691874"
+  },
+  "kd_count": 500000,
+  "teacher_seconds": 48.666666811,
+  "parameters": 16933124,
+  "trainable": 2366212,
+  "peak_bytes": 7456623104
+}

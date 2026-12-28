@@ -14,11 +14,20 @@ from experiments.v8 import CKPT, Ray
 
 
 def main(old):
+    if "--v81" in sys.argv:
+        from experiments.v81 import Generalist as version, CKPT as dest
+        output = "speed-v81.json"
+    else:
+        version,dest = Ray,CKPT
+        output = "speed-v65.json" if old else "speed-v8.json"
+    if "--v8-control" in sys.argv:
+        from experiments.v81 import CKPT as dest
+
     torch.set_num_threads(1)
     rows = [json.loads(line) for line in (DATA/"boolq.jsonl").read_text().splitlines()[:276]]
     start = perf_counter_ns()
     model = (NanoV3("joint",".ettin").restore(Path("checkpoints/nano-v6.5/semantic/joint-17.safetensors"))
-             if old else Ray().restore())
+             if old else version().restore())
     result = dict(load_ms=(perf_counter_ns()-start)/1e6)
     for count in (1,8):
         elapsed = []
@@ -40,7 +49,7 @@ def main(old):
         result[f"ms_{count}"] = np.percentile(elapsed,[50,95]).tolist()
     result["peak_rss_bytes"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*(1 if sys.platform=="darwin" else 1024)
     print(result)
-    (CKPT/("speed-v65.json" if old else "speed-v8.json")).write_text(json.dumps(result,indent=2)+"\n")
+    (dest/output).write_text(json.dumps(result,indent=2)+"\n")
 
 
 if __name__=="__main__":

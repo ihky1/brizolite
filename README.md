@@ -30,6 +30,21 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v8.1 · Generalization
+
+Trained from the base Ettin 17M on **5,000,000 decisions**, excluding MS MARCO and v8 weights from training. The four task heads are unchanged. The new recipe uses grouped SQuAD ranking, RoBERTa-large-MNLI supervision and a separate calibration split. [Report and demo](docs/RAY_V81.md) · [Weights and results](checkpoints/ray-v8.1/) · [Data audit](checkpoints/ray-v8.1/audit.json)
+
+| Three-seed mean | Ray v8 | Ray v8.1 |
+|---|---:|---:|
+| BoolQ accuracy | **69.12%** | 66.73% |
+| BoolQ calibration error ↓ | 8.76% | **2.77%** |
+| SciFact nDCG@10 | 0.462 | **0.573** |
+| RTE accuracy | 52.35% | **63.54%** |
+| COPA accuracy | **53.67%** | 45.00% |
+| Held-out operators | 53.05% | 52.11% |
+
+BM25 alone reached 0.662 on SciFact. The transfer results are mixed, so the default CLI remains v6.5. The [Inspector](http://127.0.0.1:8765/) still covers the earlier releases. For v8.1 use `python -m experiments.ray8_demo --v81 --choices blue red` with local Ettin weights.
+
 ### Ray v8 · Universal Decision Model
 
 Four task heads share Ettin 17M. We trained three seeds on the same 3 million decisions (2.63 million distinct tokenized records). Compared with v6.5, average BoolQ accuracy rose from **53.79% to 69.12%**. SciFact nDCG@10 rose from 0.391 to 0.462, still below BM25 at 0.662. RTE, COPA and unfamiliar rules show no clear transfer gain. On first-step Alchemy commands the two models agreed only 151 times out of 899, with 141 correct. Prism alone got 808 correct. The default CLI remains v6.5.
@@ -334,6 +349,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v8.1** | Do stronger supervision and hard negatives improve transfer? | [Report](docs/RAY_V81.md) · [Results](checkpoints/ray-v8.1/) |
 | **Ray v8** | How far do four decision heads transfer across QA, ranking and actions? | [Report](docs/RAY_V8.md) · [Results](checkpoints/ray-v8/) |
 | **Nano v7** | Can labeled examples specify a temporary rule? | [Report](docs/NANO_V7.md) · [Rule heads](checkpoints/nano-v7/) · [Usage](#nano-v7--learning-from-demonstrations) |
 | **Nano v6.6** | Can a model apply unseen rules? | [Report](docs/NANO_V66.md) · [Weights](checkpoints/nano-v6.6/) · [Inspector](http://127.0.0.1:8765/#v66) |
