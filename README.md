@@ -30,6 +30,23 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Ray v9.2 · Compositional Reasoning
+
+The 17M parser solved all 24 held-out nested instructions in all three runs. With a fixed Prism v0.10 forecast model, one-step action selection improved on synthetic commands over SCONE states. Adding domain-specific wording exposed a major regression.
+
+| Exact decision | v9.1 | v9.2 |
+|---|---:|---:|
+| Nested rules, all four objects | 48.61% | 100% |
+| Prior OR phrases | 75% | 75% |
+| Product wording | 32.29% | 7.29% |
+| Document wording | 48.96% | 11.46% |
+| Game wording | 50.00% | 22.92% |
+| Choose one of three actions with Prism | 52.04% | 91.02% |
+
+The experimental demo separates numbers from predicates by default. Use `--full-text` to test the domain prefix. The default CLI and [Inspector](inspector/) remain unchanged.
+
+[Study and demo](docs/RAY_V92.md) · [Weights](checkpoints/ray-v9.2/) · [Results](checkpoints/ray-v9.2/summary.json) · [Planning](checkpoints/ray-v9.2/planning.json)
+
 ### Ray v9.1 · Learned Rule Decomposition
 
 A 17M model predicts a seven-slot program from text. A fixed stack interpreter applies it to four ranked objects. On held-out XOR with a negated left argument, all four decisions were correct in **48.61%** of groups, compared with 1.39% for a direct mask trained on the same examples and 0% for v9 Executor. Only 24 distinct instructions were tested. Individual runs ranged from 4.17% to 100%.
@@ -422,6 +439,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |
 | **JEPA v0.1** | Can a predictor update a lamp state? | [Pilot](docs/JEPA_PILOT.md) |
+| **Ray v9.2** | Do deeper balanced programs improve stability and action selection? | [Report](docs/RAY_V92.md) · [Results](checkpoints/ray-v9.2/) |
 | **Ray v9.1** | Does program supervision improve nested rule transfer? | [Report](docs/RAY_V91.md) · [Results](checkpoints/ray-v9.1/) |
 | **Ray v9** | Does explicit object binding help transfer to unseen rank combinations? | [Report](docs/RAY_V9.md) · [Results](checkpoints/ray-v9/) |
 | **Ray v8.4** | Can Ray combine ranking rules it learned separately? | [Report](docs/RAY_V84.md) · [Results](checkpoints/ray-v8.4/) |

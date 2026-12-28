@@ -1,0 +1,36 @@
+{
+  "v91": {
+    "17": {
+      "products": 0.53125,
+      "documents": 0.53125,
+      "game": 0.53125
+    },
+    "29": {
+      "products": 0.9375,
+      "documents": 0.9375,
+      "game": 0.9375
+    },
+    "43": {
+      "products": 0.21875,
+      "documents": 0.21875,
+      "game": 0.21875
+    }
+  },
+  "v92": {
+    "17": {
+      "products": 0.9375,
+      "documents": 0.9375,
+      "game": 0.9375
+    },
+    "29": {
+      "products": 0.9375,
+      "documents": 0.9375,
+      "game": 0.9375
+    },
+    "43": {
+      "products": 0.9375,
+      "documents": 0.9375,
+      "game": 0.9375
+    }
+  }
+}
