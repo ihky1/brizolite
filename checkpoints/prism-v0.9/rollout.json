@@ -1,0 +1,392 @@
+{
+  "scenarios": 899,
+  "v08_4": {
+    "steps": [
+      {
+        "active": 898,
+        "correct": 682,
+        "perfect": 682
+      },
+      {
+        "active": 897,
+        "correct": 471,
+        "perfect": 451
+      },
+      {
+        "active": 896,
+        "correct": 380,
+        "perfect": 334
+      },
+      {
+        "active": 894,
+        "correct": 343,
+        "perfect": 273
+      },
+      {
+        "active": 886,
+        "correct": 296,
+        "perfect": 211
+      }
+    ],
+    "revisions": 414,
+    "fixed_previous": 103,
+    "spoiled_previous": 70,
+    "invalid": 538,
+    "stops": 13,
+    "recovered": 126,
+    "issued": 4471,
+    "ms": {
+      "p50": 8.739,
+      "p95": 13.04199795,
+      "n": 260
+    }
+  },
+  "v08_0": {
+    "steps": [
+      {
+        "active": 791,
+        "correct": 637,
+        "perfect": 637
+      },
+      {
+        "active": 515,
+        "correct": 347,
+        "perfect": 342
+      },
+      {
+        "active": 391,
+        "correct": 232,
+        "perfect": 226
+      },
+      {
+        "active": 321,
+        "correct": 183,
+        "perfect": 171
+      },
+      {
+        "active": 269,
+        "correct": 144,
+        "perfect": 127
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 307,
+    "stops": 630,
+    "recovered": 23,
+    "issued": 2287
+  },
+  "v08_1": {
+    "steps": [
+      {
+        "active": 898,
+        "correct": 682,
+        "perfect": 682
+      },
+      {
+        "active": 895,
+        "correct": 466,
+        "perfect": 459
+      },
+      {
+        "active": 878,
+        "correct": 364,
+        "perfect": 350
+      },
+      {
+        "active": 852,
+        "correct": 320,
+        "perfect": 293
+      },
+      {
+        "active": 828,
+        "correct": 269,
+        "perfect": 231
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 536,
+    "stops": 71,
+    "recovered": 53,
+    "issued": 4351
+  },
+  "expanded_4": {
+    "steps": [
+      {
+        "active": 898,
+        "correct": 807,
+        "perfect": 807
+      },
+      {
+        "active": 898,
+        "correct": 652,
+        "perfect": 647
+      },
+      {
+        "active": 898,
+        "correct": 566,
+        "perfect": 539
+      },
+      {
+        "active": 898,
+        "correct": 519,
+        "perfect": 476
+      },
+      {
+        "active": 897,
+        "correct": 472,
+        "perfect": 416
+      }
+    ],
+    "revisions": 189,
+    "fixed_previous": 39,
+    "spoiled_previous": 36,
+    "invalid": 333,
+    "stops": 2,
+    "recovered": 72,
+    "issued": 4489,
+    "ms": {
+      "p50": 7.4956045,
+      "p95": 9.0826729,
+      "n": 260
+    }
+  },
+  "expanded_0": {
+    "steps": [
+      {
+        "active": 879,
+        "correct": 794,
+        "perfect": 794
+      },
+      {
+        "active": 781,
+        "correct": 589,
+        "perfect": 588
+      },
+      {
+        "active": 714,
+        "correct": 476,
+        "perfect": 468
+      },
+      {
+        "active": 654,
+        "correct": 418,
+        "perfect": 402
+      },
+      {
+        "active": 611,
+        "correct": 370,
+        "perfect": 346
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 288,
+    "stops": 288,
+    "recovered": 27,
+    "issued": 3639
+  },
+  "expanded_1": {
+    "steps": [
+      {
+        "active": 898,
+        "correct": 807,
+        "perfect": 807
+      },
+      {
+        "active": 897,
+        "correct": 651,
+        "perfect": 649
+      },
+      {
+        "active": 889,
+        "correct": 558,
+        "perfect": 547
+      },
+      {
+        "active": 878,
+        "correct": 505,
+        "perfect": 484
+      },
+      {
+        "active": 865,
+        "correct": 458,
+        "perfect": 427
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 333,
+    "stops": 34,
+    "recovered": 37,
+    "issued": 4427
+  },
+  "repeat_4": {
+    "steps": [
+      {
+        "active": 899,
+        "correct": 802,
+        "perfect": 802
+      },
+      {
+        "active": 899,
+        "correct": 640,
+        "perfect": 636
+      },
+      {
+        "active": 899,
+        "correct": 544,
+        "perfect": 525
+      },
+      {
+        "active": 899,
+        "correct": 501,
+        "perfect": 463
+      },
+      {
+        "active": 897,
+        "correct": 454,
+        "perfect": 395
+      }
+    ],
+    "revisions": 184,
+    "fixed_previous": 43,
+    "spoiled_previous": 26,
+    "invalid": 329,
+    "stops": 2,
+    "recovered": 70,
+    "issued": 4493,
+    "ms": {
+      "p50": 7.502646,
+      "p95": 9.19759165,
+      "n": 260
+    }
+  },
+  "repeat_0": {
+    "steps": [
+      {
+        "active": 875,
+        "correct": 786,
+        "perfect": 786
+      },
+      {
+        "active": 770,
+        "correct": 575,
+        "perfect": 574
+      },
+      {
+        "active": 707,
+        "correct": 457,
+        "perfect": 450
+      },
+      {
+        "active": 654,
+        "correct": 401,
+        "perfect": 388
+      },
+      {
+        "active": 615,
+        "correct": 355,
+        "perfect": 332
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 284,
+    "stops": 284,
+    "recovered": 25,
+    "issued": 3621
+  },
+  "repeat_1": {
+    "steps": [
+      {
+        "active": 899,
+        "correct": 802,
+        "perfect": 802
+      },
+      {
+        "active": 898,
+        "correct": 638,
+        "perfect": 637
+      },
+      {
+        "active": 890,
+        "correct": 538,
+        "perfect": 527
+      },
+      {
+        "active": 878,
+        "correct": 483,
+        "perfect": 466
+      },
+      {
+        "active": 867,
+        "correct": 431,
+        "perfect": 400
+      }
+    ],
+    "revisions": 0,
+    "fixed_previous": 0,
+    "spoiled_previous": 0,
+    "invalid": 324,
+    "stops": 32,
+    "recovered": 36,
+    "issued": 4432
+  },
+  "expanded_4_minus": {
+    "v08_4": {
+      "path": [
+        0.22803114571746386,
+        0.19799777530589543,
+        0.25806451612903225
+      ],
+      "final": [
+        0.19577308120133483,
+        0.1657397107897664,
+        0.22691879866518352
+      ]
+    },
+    "repeat_4": {
+      "path": [
+        0.02335928809788654,
+        0.00778642936596218,
+        0.0389321468298109
+      ],
+      "final": [
+        0.020022246941045607,
+        0.0033370411568409346,
+        0.035595105672969966
+      ]
+    },
+    "expanded_1": {
+      "path": [
+        -0.012235817575083427,
+        -0.020022246941045607,
+        -0.0055617352614015575
+      ],
+      "final": [
+        0.01557285873192436,
+        0.002224694104560623,
+        0.028921023359288096
+      ]
+    },
+    "v08_0": {
+      "path": [
+        0.32146829810901,
+        0.2903225806451613,
+        0.3526140155728587
+      ],
+      "final": [
+        0.36484983314794217,
+        0.3337041156840934,
+        0.3971078976640712
+      ]
+    }
+  }
+}

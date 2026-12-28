@@ -30,6 +30,10 @@ The hard part is changing the answer when the **criterion** changes. Our benchma
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### Prism v0.9 · Self-correcting world model
+
+With the same four-hypothesis search, Ettin 17M got all five states right in **416 of 899** human-written Alchemy scenarios, up from 211 with v0.8 weights. Repeating the original examples at the same training budget yielded 395. Revising earlier states improved final accuracy (472 vs 458 correct) but reduced perfect runs (416 vs 427) compared with choosing one legal action at each step. [Study and demo](docs/PRISM_V09.md) · [Weights and results](checkpoints/prism-v0.9/)
+
 ### Prism v0.8 · Language grounding
 
 On 4,495 human-written SCONE Alchemy commands, tuning the top two Ettin 17M blocks and final normalization raised exact action accuracy from **50.28% to 68.52%** with the correct current state. On 3,423 compatible commands, v0.7 reached 15.37% and v0.8 reached 66.87% after task-specific training and added history. Using its own predictions, v0.8 got every step right in **127 of 899** five-command scenarios. [Study and demo](docs/PRISM_V08.md) · [Weights and results](checkpoints/prism-v0.8/)
@@ -310,6 +314,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Prism v0.9** | Can predicted histories, clarification and state revision improve five-step execution? | [Report](docs/PRISM_V09.md) · [Results](checkpoints/prism-v0.9/) |
 | **Prism v0.8** | Can Ettin ground human instructions in objects and prior actions? | [Report](docs/PRISM_V08.md) · [Results](checkpoints/prism-v0.8/) |
 | **Prism v0.7** | Can learned word pointers bind new names over long trajectories? | [Report](docs/PRISM_V07.md) · [Results](checkpoints/prism-v0.7/) |
 | **JEPA v0.2** | Can a text command predict order changes? New wording reached 43.75% and 57.58% exact accuracy on transitions requiring a change. | [Report](docs/JEPA_V02.md) · [Data](data/jepa-v02/) · [Weights](checkpoints/jepa-v0.2/) |

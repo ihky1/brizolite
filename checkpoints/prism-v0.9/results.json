@@ -1,0 +1,150 @@
+{
+  "gpu": "NVIDIA A10",
+  "digest": "57d5d2a77cc36c1995e98db26acebb3f28b6a8f36496365ce88fc849960c9f1d",
+  "seed": 17,
+  "repeat": {
+    "human": {
+      "count": 4495,
+      "exact": 0.8064516129032258,
+      "binding": 0.871412680756396,
+      "raw_refusal": 0.028698553948832035,
+      "coverage": 0.971301446051168,
+      "accepted_accuracy": 0.8302794319743473
+    },
+    "compatible": {
+      "count": 3423,
+      "exact": 0.7937481741162723,
+      "binding": 0.8515921706105756,
+      "raw_refusal": 0.03680981595092025,
+      "coverage": 0.9631901840490797,
+      "accepted_accuracy": 0.8240824992417349
+    },
+    "pronoun": {
+      "count": 925,
+      "exact": 0.7924324324324324,
+      "binding": 0.8562162162162162,
+      "raw_refusal": 0.04540540540540541,
+      "coverage": 0.9545945945945946,
+      "accepted_accuracy": 0.8301245753114382
+    },
+    "rea": {
+      "count": 2122,
+      "exact": 0.4363807728557964,
+      "binding": 0.4363807728557964,
+      "raw_refusal": 0.0,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.4363807728557964
+    },
+    "ambiguous": {
+      "count": 256,
+      "exact": 0.0,
+      "binding": 0.0,
+      "raw_refusal": 0.97265625,
+      "coverage": 0.02734375,
+      "accepted_accuracy": 0.0
+    },
+    "resolved": {
+      "count": 256,
+      "exact": 1.0,
+      "binding": 1.0,
+      "raw_refusal": 0.0,
+      "coverage": 1.0,
+      "accepted_accuracy": 1.0
+    },
+    "unique": {
+      "count": 128,
+      "exact": 0.8515625,
+      "binding": 0.8515625,
+      "raw_refusal": 0.1484375,
+      "coverage": 0.8515625,
+      "accepted_accuracy": 1.0
+    },
+    "both_contexts": 1.0,
+    "seconds": 100.13403079099999,
+    "threshold": 0.0,
+    "epoch_size": 78263,
+    "replay": [
+      1885,
+      1613
+    ],
+    "hashes": [
+      "ce2cc904940b093065833da9cfce6b157282947dc06dcd250d8559e83ba05941",
+      "ff252d0e27d13e476fc774d1b16a35045af0db643f7e0af9d1853bc9f6172795"
+    ],
+    "trainable": 1202708,
+    "parameters": 16884756
+  },
+  "expanded": {
+    "human": {
+      "count": 4495,
+      "exact": 0.8153503893214683,
+      "binding": 0.8794215795328142,
+      "raw_refusal": 0.028921023359288096,
+      "coverage": 0.9710789766407119,
+      "accepted_accuracy": 0.8396334478808706
+    },
+    "compatible": {
+      "count": 3423,
+      "exact": 0.8045574057843996,
+      "binding": 0.8606485539000877,
+      "raw_refusal": 0.037394098743791994,
+      "coverage": 0.962605901256208,
+      "accepted_accuracy": 0.8358118361153263
+    },
+    "pronoun": {
+      "count": 925,
+      "exact": 0.8010810810810811,
+      "binding": 0.8605405405405405,
+      "raw_refusal": 0.04540540540540541,
+      "coverage": 0.9545945945945946,
+      "accepted_accuracy": 0.8391845979614949
+    },
+    "rea": {
+      "count": 2122,
+      "exact": 0.4410933081998115,
+      "binding": 0.4410933081998115,
+      "raw_refusal": 0.0,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.4410933081998115
+    },
+    "ambiguous": {
+      "count": 256,
+      "exact": 0.0,
+      "binding": 0.0,
+      "raw_refusal": 0.94921875,
+      "coverage": 0.05078125,
+      "accepted_accuracy": 0.0
+    },
+    "resolved": {
+      "count": 256,
+      "exact": 1.0,
+      "binding": 1.0,
+      "raw_refusal": 0.0,
+      "coverage": 1.0,
+      "accepted_accuracy": 1.0
+    },
+    "unique": {
+      "count": 128,
+      "exact": 0.890625,
+      "binding": 0.890625,
+      "raw_refusal": 0.109375,
+      "coverage": 0.890625,
+      "accepted_accuracy": 1.0
+    },
+    "both_contexts": 1.0,
+    "seconds": 99.32342262,
+    "threshold": 0.0,
+    "epoch_size": 78263,
+    "replay": [
+      1885,
+      1696
+    ],
+    "hashes": [
+      "79e4fbdcc0c3d53b72ab4ecfd67572b6cb2c914fdbf6d5f636e783d2520a2557",
+      "56076f310c3c2a43892ac55bf89a9e08545f84856c45be2f71b9b681b84fb52d"
+    ],
+    "trainable": 1202708,
+    "parameters": 16884756
+  },
+  "peak_bytes": 754152960
+}

@@ -1,0 +1,23 @@
+{
+  "v08": {
+    "n": 256,
+    "asked": 60,
+    "clear_correct": 246,
+    "clear_refusals": 0,
+    "asked_then_correct": 59
+  },
+  "repeat": {
+    "n": 256,
+    "asked": 221,
+    "clear_correct": 254,
+    "clear_refusals": 0,
+    "asked_then_correct": 220
+  },
+  "expanded": {
+    "n": 256,
+    "asked": 235,
+    "clear_correct": 250,
+    "clear_refusals": 5,
+    "asked_then_correct": 230
+  }
+}
