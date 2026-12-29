@@ -43,6 +43,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-10.2 · Decision Distillation
+
+The E5-only judgment route matches Jev on **74/158** private Yesman queries at 10.01 ms median, compared with **70/158** at 41.52 ms for E5 + Ettin. Both fail the strict cost and time pairs on held-out wording. The E5 route does not replace the original ranking, rules or action routes.
+
+[Study](docs/RAY_V102.md) · [Deltas](checkpoints/ray-v10.2/) · [Results](checkpoints/ray-v10.2/yesman.json) · [Counterfactual tests](checkpoints/ray-v10.2/contrast.json)
+
 ### brizolite Ray Core-10.1 · Human Judgment
 
 An experimental multilingual decision branch combines frozen Core-10 with E5 small (186.66M total). Agreement with archived Jev verdicts moved from 45 to 51 of 158, below the constant No baseline of 59. Translation gaps narrowed, but 106 verdicts fell into Maybe. The CLI remains unchanged.

@@ -1,0 +1,20 @@
+{
+  "original": {
+    "matches": 51,
+    "mae": 0.18469867569736287,
+    "changed": 0,
+    "shift": 0.0
+  },
+  "without_core": {
+    "matches": 62,
+    "mae": 0.20434939851112005,
+    "changed": 47,
+    "shift": 0.07722211440530004
+  },
+  "without_e5": {
+    "matches": 49,
+    "mae": 0.18328075006792818,
+    "changed": 61,
+    "shift": 0.09227286637583866
+  }
+}
