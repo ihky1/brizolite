@@ -43,6 +43,13 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-12.2 · Abstract Generalization
+
+After one million examples, Ray with a training-only Prism predictor
+solved 4/160 new groups, Ray alone 3 and Nova-12.1 **20**. Prism improved
+the five-panel macro over the matched control by 1.12 points. Keep Nova-12.1
+for consistent decisions. [Study](docs/RAY_V122.md) · [Adapters and results](checkpoints/ray-v12.2/)
+
 ### brizolite Ray Nova-12.1 · Decision Alignment
 
 Qwen3-0.6B with pairwise training and LoRA across 28 layers solved
@@ -562,6 +569,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-12.2** | Do latent edits improve generalization? | [Study](docs/RAY_V122.md) · [Scores](checkpoints/ray-v12.2/summary.json) |
 | **Ray Nova-12.1** | Does adapting every layer help decisions track changing facts? | [Study](docs/RAY_V121.md) · [Scores](checkpoints/ray-v12.1/summary.json) |
 | **Ray Nova-12** | Can a 0.6B causal model transfer decisions in a single pass? | [Study](docs/RAY_V12.md) · [Scores](checkpoints/ray-v12/summary.json) |
 | **Ray Core-11.1** | Does explicit relational supervision improve decisions? | [Study](docs/RAY_V111.md) · [Ablations](checkpoints/ray-v11.1/panels.json) |

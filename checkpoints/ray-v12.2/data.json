@@ -1,0 +1,65 @@
+{
+  "train": {
+    "rows": 1000000,
+    "distinct": 972577,
+    "digest": "9d34b11525f934dc7e3d12b5213fc22399ded7c507e8a6a02f73acfd71c30bea",
+    "tokens_sha256": "7117e441723948f9d09b88471078ef5f39ad6dab4561c5695ca3a0a7c8a975e2",
+    "labels": "bbde1bc947d7499685ed9a3a0ead647e011f48b3b01b4432ccd5e8a029a8af9b",
+    "change": "ea9cce3701a9e5ab83fc4e41964e89cb3bc7281088ef9456c223f8d8f7b31338",
+    "teacher": "86920da5899358ce75bf204454b408687e67e1a04adb043b3763070fbc973a3e"
+  },
+  "transfer": {
+    "rows": 640,
+    "tokens": 36264,
+    "at_limit": 0,
+    "digest": "7bb68b198c9f9e95558115f1024d60fc6e2e788e131813feef3bd1b3b878ea6b",
+    "tokens_sha256": "6b3d5e80f058d8a280389c48f9f54a3422ef088bb4e003eb9addc49d0cb8b8a4"
+  },
+  "rte": {
+    "rows": 277,
+    "tokens": 26197,
+    "at_limit": 10,
+    "digest": "225f46e1627ad451855490a9c0a12d7eb9912dd00625bf8928118690f05e1a01",
+    "tokens_sha256": "66a6b4e812d1d32dc63499faaa58921d07fe547e7963cc2c9c5813c4dd500d15"
+  },
+  "copa": {
+    "rows": 200,
+    "tokens": 7651,
+    "at_limit": 0,
+    "digest": "1f0b8779247adbcd3c7e7d67dc4be67df9f75f45f3699e7f895c92d96e3c7e69",
+    "tokens_sha256": "b5982241dec2c32135067e6810628a22b1ae2524240479c0d702e8dd4757c553"
+  },
+  "boolq": {
+    "rows": 3270,
+    "tokens": 480002,
+    "at_limit": 875,
+    "digest": "8fce9f1314950030c0da224dc3d78f70365fbb2de1be86cd1bc2ac71ca563591",
+    "tokens_sha256": "3afe16500d29ba080f61d4e0ae41ff754a1e62a22a1a18b26d60b96ebc158611"
+  },
+  "scifact": {
+    "rows": 3000,
+    "tokens": 574385,
+    "at_limit": 2928,
+    "digest": "2fa46f21d003c16edca49f891a65a5b8ad9c1d72c867a92b0f31fade6b700b76",
+    "tokens_sha256": "647e28b9add193ff315127ccdcd1cc2372cae1b6dde406ca3c6070d3bb76e277"
+  },
+  "alchemy": {
+    "rows": 23563,
+    "tokens": 1588712,
+    "at_limit": 0,
+    "digest": "2ba7be64f01bd4e3122d7e20f8904f5d9c48d0a8029c256bb1bfa50239d040f0",
+    "tokens_sha256": "25e9e064f421b875d00f354df1573b47d7e42b7b46e8f02e0e750b5c15363c48"
+  },
+  "fresh": {
+    "rows": 640,
+    "distinct": 640,
+    "digest": "139a5ab4d55fb90b105ecd1b5acbc9c16b20c84749942f1870200832b9050a34",
+    "tokens_sha256": "2c3cd99cca138390206ba29a51fecd448d8efbaf924815a0dc133508c730125f"
+  },
+  "cal": {
+    "rows": 2048,
+    "distinct": 2046,
+    "digest": "0aa35141e02a1a6af9a53bbb3e31a744566eb0c1985c9b4902ab96c9406f7423",
+    "tokens_sha256": "c7cf43273bfada73104b92a201b9173eb8759610bd6a389dc9efa76d7161187d"
+  }
+}
