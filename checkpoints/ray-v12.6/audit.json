@@ -1,0 +1,26 @@
+{
+  "hard": 16,
+  "confidence": 16,
+  "distilled": 16,
+  "mix": 16,
+  "updates": [
+    {
+      "passport": 1,
+      "visa": 1,
+      "ticket": 1,
+      "radio": 0
+    },
+    {
+      "passport": 0,
+      "visa": 1,
+      "ticket": 1,
+      "radio": 0
+    },
+    {
+      "passport": 0,
+      "visa": 1,
+      "ticket": 1,
+      "radio": 0
+    }
+  ]
+}

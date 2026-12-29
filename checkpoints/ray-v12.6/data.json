@@ -1,0 +1,48 @@
+{
+  "bank": {
+    "rows": 4096,
+    "tokens_sha256": "16e0b29f2092b2e8faf7c522a841f161495e94edaa00563b95c8368ecaa2d3fb",
+    "at_limit": 0,
+    "labels_sha256": "9ae18805ae1f2a7656a924652b52e94dbe408d01c14f29f4d82f0ed326fbe700"
+  },
+  "boolq": {
+    "rows": 4096,
+    "tokens_sha256": "fc66550f8f3465d98cff218ca88d6681757d72bf357459f72abe21aaacdf9a4b",
+    "at_limit": 0,
+    "labels_sha256": "db07016e27203f64d8d992c342b17096fdf5f2c2932bd8e5dcafdcb80e6dbe21"
+  },
+  "rte": {
+    "rows": 1536,
+    "tokens_sha256": "4a52eadea5e1f5024fef48fca29668f8da7fcf85ed4529fb8b4bbc15841e7e9c",
+    "at_limit": 0,
+    "labels_sha256": "1990ac0559946e4847e8c36dc6f6bfac7b4277d1bcf86624c3317934f8aa68f3"
+  },
+  "science": {
+    "rows": 1024,
+    "tokens_sha256": "2cdc00d984da71ca98bb1895c339e46b20271f8f9fce531580d021d5c47b8a27",
+    "at_limit": 0,
+    "labels_sha256": "990f16174157686dd7415feae1c97a50b9a6cd01c06017e355aae077bcd211fd"
+  },
+  "general": {
+    "rows": 2048,
+    "tokens_sha256": "aa2ae58e27c1cb5f85f3c73755ec9261d537642b5d591c7889fd34986d7f750b",
+    "at_limit": 0,
+    "labels_sha256": "42c03c5563c9a0985f67e0cf919e5293f54538a530156bb63253070fdae57e84"
+  },
+  "blind": {
+    "rows": 3200,
+    "tokens_sha256": "e79ee48f10c7e671eb09cfcebb0c60251133b6f373abcf4ffde3f29ed2a70473",
+    "at_limit": 0
+  },
+  "edits": {
+    "rows": 1536,
+    "tokens_sha256": "b7197d2ae920c1e36051257d9dcaca3ca5e25baf2d8a819ca64e5da92fd326db",
+    "at_limit": 0,
+    "labels_sha256": "e0d6a51bff2a73480e7edb763b61cca53ef8e76a0d30664047449b189b143744"
+  },
+  "language": {
+    "rows": 96,
+    "tokens_sha256": "281b9b15e83b2f98649e30a785e37bb8328ef2b7498b4776e90e3c1e845d5937",
+    "at_limit": 0
+  }
+}
