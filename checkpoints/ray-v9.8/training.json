@@ -1,0 +1,29 @@
+{
+  "device": "NVIDIA H100 80GB HBM3",
+  "sources": {
+    "runs/ray8/snli.parquet": "ef9a7b25d97390a62aeda7abe26aec8640600f50b818eaeb9107097d60ac6620",
+    "runs/prism10/boolq.zip": "853fbe7922f70c59629f06a39e8d9ca440c3d740e760fd3b87a5ddf3dcba2436",
+    "runs/ray81/squad.json": "68dcfbb971bd3e96d5b46c7177b16c1a4e7d4bdef19fb204502738552dede002"
+  },
+  "hashes": {
+    "real.json": "aba3133e1dce4e58e4f140b8cb9010a1bad6cdb5e9dfcd7e666c942c921b5df1",
+    "rows.json": "e90bff42ea4807ddfcfa44f84b5888deb42df6c8d1292c1d4e3ef4eb8924bb02",
+    "commands.json": "cbe448ae700f224fb02c6111c3198242659bf8b8a06be19e94b8644bb48f7929"
+  },
+  "teacher": 39.047053931,
+  "adapt": 3.6282155319999987,
+  "seeds": {
+    "17": {
+      "seconds": 46.33769075399999,
+      "peak": 1134422016
+    },
+    "29": {
+      "seconds": 46.805864875,
+      "peak": 1134884864
+    },
+    "43": {
+      "seconds": 46.02459063699999,
+      "peak": 1134884864
+    }
+  }
+}

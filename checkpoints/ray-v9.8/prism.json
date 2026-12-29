@@ -1,0 +1,178 @@
+{
+  "original": {
+    "scenes": 512,
+    "plans": 1536,
+    "commands": 3072,
+    "invalid": 8,
+    "binding": 0.7239583333333334,
+    "copy": {
+      "final": 0.11393229166666667,
+      "all_steps": 0.103515625,
+      "changed_n": 1361,
+      "changed": 0.0,
+      "causal_n": 498,
+      "causal": 0.0
+    },
+    "ce_raw": {
+      "final": 0.6080729166666666,
+      "all_steps": 0.6067708333333334,
+      "changed_n": 1361,
+      "changed": 0.6017634092578986,
+      "causal_n": 498,
+      "causal": 0.37751004016064255
+    },
+    "ce_gold": {
+      "final": 1.0,
+      "all_steps": 1.0,
+      "changed_n": 1361,
+      "changed": 1.0,
+      "causal_n": 498,
+      "causal": 1.0
+    },
+    "jepa_raw": {
+      "final": 0.6080729166666666,
+      "all_steps": 0.6067708333333334,
+      "changed_n": 1361,
+      "changed": 0.6017634092578986,
+      "causal_n": 498,
+      "causal": 0.37751004016064255
+    },
+    "jepa_gold": {
+      "final": 1.0,
+      "all_steps": 1.0,
+      "changed_n": 1361,
+      "changed": 1.0,
+      "causal_n": 498,
+      "causal": 1.0
+    },
+    "alchemy": {
+      "n": 3423,
+      "unhandled": 3007,
+      "correct": 114,
+      "accuracy": 0.033304119193689745
+    },
+    "decisions": 27576,
+    "selection": {
+      "68m_base": {
+        "oracle": 0.6537206266318538,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.5224833188279664,
+        "ce_gold": 0.6537206266318538,
+        "jepa_raw": 0.5224833188279664,
+        "jepa_gold": 0.6537206266318538
+      },
+      "68m_qwen": {
+        "oracle": 0.616985784740354,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.4973165071076298,
+        "ce_gold": 0.616985784740354,
+        "jepa_raw": 0.4973165071076298,
+        "jepa_gold": 0.616985784740354
+      },
+      "core": {
+        "oracle": 0.7177134706508074,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.5630016439415918,
+        "ce_gold": 0.7177134706508074,
+        "jepa_raw": 0.5630016439415918,
+        "jepa_gold": 0.7177134706508074
+      },
+      "reference": {
+        "oracle": 1.0,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.7400638236147374,
+        "ce_gold": 1.0,
+        "jepa_raw": 0.7400638236147374,
+        "jepa_gold": 1.0
+      }
+    }
+  },
+  "adapted": {
+    "scenes": 512,
+    "plans": 1536,
+    "commands": 3072,
+    "invalid": 0,
+    "binding": 0.6422526041666666,
+    "copy": {
+      "final": 0.11393229166666667,
+      "all_steps": 0.103515625,
+      "changed_n": 1361,
+      "changed": 0.0,
+      "causal_n": 498,
+      "causal": 0.0
+    },
+    "ce_raw": {
+      "final": 0.4993489583333333,
+      "all_steps": 0.4947916666666667,
+      "changed_n": 1361,
+      "changed": 0.4871418074944893,
+      "causal_n": 498,
+      "causal": 0.25100401606425704
+    },
+    "ce_gold": {
+      "final": 1.0,
+      "all_steps": 1.0,
+      "changed_n": 1361,
+      "changed": 1.0,
+      "causal_n": 498,
+      "causal": 1.0
+    },
+    "jepa_raw": {
+      "final": 0.4993489583333333,
+      "all_steps": 0.4947916666666667,
+      "changed_n": 1361,
+      "changed": 0.4871418074944893,
+      "causal_n": 498,
+      "causal": 0.25100401606425704
+    },
+    "jepa_gold": {
+      "final": 1.0,
+      "all_steps": 1.0,
+      "changed_n": 1361,
+      "changed": 1.0,
+      "causal_n": 498,
+      "causal": 1.0
+    },
+    "alchemy": {
+      "n": 3423,
+      "unhandled": 3038,
+      "correct": 31,
+      "accuracy": 0.009056383289512124
+    },
+    "decisions": 27576,
+    "selection": {
+      "68m_base": {
+        "oracle": 0.6537206266318538,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.5013054830287206,
+        "ce_gold": 0.6537206266318538,
+        "jepa_raw": 0.5013054830287206,
+        "jepa_gold": 0.6537206266318538
+      },
+      "68m_qwen": {
+        "oracle": 0.616985784740354,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.478592495890146,
+        "ce_gold": 0.616985784740354,
+        "jepa_raw": 0.478592495890146,
+        "jepa_gold": 0.616985784740354
+      },
+      "core": {
+        "oracle": 0.7177134706508074,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.5372304419301809,
+        "ce_gold": 0.7177134706508074,
+        "jepa_raw": 0.5372304419301809,
+        "jepa_gold": 0.7177134706508074
+      },
+      "reference": {
+        "oracle": 1.0,
+        "copy": 0.3275311865390194,
+        "ce_raw": 0.6959675079779518,
+        "ce_gold": 1.0,
+        "jepa_raw": 0.6959675079779518,
+        "jepa_gold": 1.0
+      }
+    }
+  }
+}

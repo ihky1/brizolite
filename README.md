@@ -43,6 +43,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-9.8 · Language Transfer
+
+This 68M experiment improves RTE from 47.65% to 57.40% and plan selection with the original Prism binder from 52.25% to 56.30%. Paired rule transfer falls from 22.99% to 20.68% versus the 9.7 base parent. The CLI remains unchanged.
+
+[Study](docs/RAY_V98.md) · [Weights](checkpoints/ray-v9.8/) · [Scores](checkpoints/ray-v9.8/summary.json) · [Prism](checkpoints/ray-v9.8/prism.json)
+
 ### Ray v9.7 · Scaling & Distillation
 
 Scaling from 17M to 68M raised paired rule transfer from **10.34% to 22.99%** without distillation. Qwen supervision reached only 17 training rows. Plain 68M led two-step plan selection with Prism at **52.25%**. CE and JEPA predicted identical ranks on this panel.

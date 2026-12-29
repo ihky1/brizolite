@@ -51,12 +51,12 @@ def score(pred,gold,starts,valid):
 
 
 @torch.inference_mode()
-def worlds():
+def worlds(binder=None):
     rows = list(scenes())
     starts = np.array([s for _,s,*_ in rows])
     truth = np.array([r[-1] for r in rows])
     actions = np.array([r[2] for r in rows])
-    binder = Prism()
+    binder = binder or Prism()
     raw = []
     commands = [(names,t) for names,_,_,texts,_ in rows for t in texts]
     for i in range(0,len(commands),64):
