@@ -1,0 +1,12 @@
+{
+  "full-0.safetensors": "4fc436d8a6ae440964562184dcdbc52cf10d5a4e4777e619e8d707582ab2f7e0",
+  "full-120000.safetensors": "8dc0a0f5ee89d179f2a26e6affc969886b31ef62cb8316ed2f85e3e5e8a22711",
+  "full-160000.safetensors": "936cbfd0404b95ce145b4ce107c43bbf76589fc1907da3391b20c71aebbb9203",
+  "full-200000.safetensors": "602c80aca0babfa1a47c625ac7c6959d851f2104468b592a82aca1c8189ffaab",
+  "full-240000.safetensors": "c19f2760e7a1447f0e2abd126a32bc18a8cbd445762c13764d5ad64913b3b1d5",
+  "full-40000.safetensors": "aa37547ff1d284a605c1688661295c9d06b8781cdf6c855cbd005c5a5a93742e",
+  "full-80000.safetensors": "f51903de6485a68516396a9331916ad9ceb8c20009fbd4717ea1e0e4d0f57560",
+  "full-layers.safetensors": "fa0f9c8cd4eb30117f246678b8eaa0ddbc8e2ec9c3063aeacc0376337d865eb1",
+  "partial-layers.safetensors": "a7e4eac0069e6e1a15d745ad344cf49a2b1d3bde899303b9e08f94b8f2d1e7eb",
+  "training.json": "ca2ec48deba4d86608b1f7bd3048b0a7954052ad7e3608ff97f41781b429afec"
+}

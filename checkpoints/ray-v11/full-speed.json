@@ -1,0 +1,18 @@
+{
+  "load_seconds": 6.5798927918076515,
+  "device": "arm64",
+  "threads": 1,
+  "batch": 8,
+  "warmup": 4,
+  "measured": 32,
+  "system": "Darwin",
+  "depth3_ms": [
+    141.26768754795194,
+    164.32750003878027
+  ],
+  "depth0_ms": [
+    139.03950003441423,
+    151.91881863866
+  ],
+  "peak_rss_native": 717914112
+}

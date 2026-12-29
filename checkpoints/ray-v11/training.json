@@ -1,0 +1,27 @@
+{
+  "sha256": "995b721a26cf3be74941c6a9dffb980ade73b4548e2184c93b8e94ac678ed6ce",
+  "rows": 106496,
+  "teacher": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "snli": "ef9a7b25d97390a62aeda7abe26aec8640600f50b818eaeb9107097d60ac6620",
+  "replay": "b5debeec2d2015fab74488a37fdd949178caafc52fa97ea75c782b3c343f5316",
+  "squares": "9ccb097d99f088bf159d5db541272d8e2a150f7223ac59632eee26a516ff43b0",
+  "partial": {
+    "seconds": 60.759166168,
+    "steps": 1536,
+    "device": "NVIDIA H100 80GB HBM3",
+    "total": 118498819,
+    "trainable": 4128511,
+    "refiner": 102561,
+    "peak": 2802486784
+  },
+  "full": {
+    "seconds": 121.415233941,
+    "steps": 1536,
+    "device": "NVIDIA H100 80GB HBM3",
+    "total": 118498819,
+    "trainable": 118085503,
+    "refiner": 102561,
+    "peak": 9182340608
+  }
+}

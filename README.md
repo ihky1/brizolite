@@ -43,6 +43,19 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-11 · Knowledge Transfer
+
+One E5 pass with an optional 102,561-parameter recurrent correction.
+Full tuning moved the five-panel macro from 53.29 to 55.52 with refinement
+and 55.85 with direct scoring. The gain did not generalize to the new test.
+On 160 unseen fact × question groups, partial tuning solved **5/160**,
+full tuning and Core-10.4 solved **0/160**. Both Core-11 variants solved
+6/48 archived contrast pairs versus 46 for Jev 1.14. Single-answer accuracy
+on that comparison declined. Experimental only. CLI and [Inspector](inspector/)
+defaults remain unchanged.
+
+[Research report](docs/RAY_V11.md) · [Weights](checkpoints/ray-v11/) · [Transfer](checkpoints/ray-v11/holdout.json) · [Jev comparison](checkpoints/ray-v11/jev.json)
+
 ### brizolite Ray Core-10.4 · Semantic Contrast
 
 Both continuations solved 4/48 multilingual pairs, up from 2/48 for Core-10.3.
@@ -520,6 +533,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Core-11** | Does iterative refinement help transfer across wording and domains? | [Study](docs/RAY_V11.md) · [Scores](checkpoints/ray-v11/analysis.json) |
 | **Prism v0.10** | Can a learned verifier prevent harmful revisions? | [Report](docs/PRISM_V010.md) · [Results](checkpoints/prism-v0.10/) |
 | **Prism v0.9** | Can predicted histories, clarification and state revision improve five-step execution? | [Report](docs/PRISM_V09.md) · [Results](checkpoints/prism-v0.9/) |
 | **Prism v0.8** | Can Ettin ground human instructions in objects and prior actions? | [Report](docs/PRISM_V08.md) · [Results](checkpoints/prism-v0.8/) |

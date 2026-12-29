@@ -1,0 +1,27 @@
+{
+  "full": {
+    "flips": 16,
+    "ordered": 16,
+    "mean_gap": -0.1003025486968075
+  },
+  "partial": {
+    "flips": 13,
+    "ordered": 21,
+    "mean_gap": -0.04915150308806915
+  },
+  "control": {
+    "flips": 6,
+    "ordered": 18,
+    "mean_gap": -0.015992723754152394
+  },
+  "jev-1.14.0": {
+    "flips": 46,
+    "ordered": 48,
+    "mean_gap": 0.8302083333333333
+  },
+  "jev-1.16.0": {
+    "flips": 45,
+    "ordered": 48,
+    "mean_gap": 0.87125
+  }
+}
