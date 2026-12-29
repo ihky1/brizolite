@@ -1,0 +1,67 @@
+{
+  "scenes": 512,
+  "plans": 1536,
+  "commands": 3072,
+  "invalid": 8,
+  "binding": 0.7239583333333334,
+  "copy": {
+    "final": 0.11393229166666667,
+    "all_steps": 0.103515625,
+    "changed_n": 1361,
+    "changed": 0.0,
+    "causal_n": 498,
+    "causal": 0.0
+  },
+  "ce_raw": {
+    "final": 0.6080729166666666,
+    "all_steps": 0.6067708333333334,
+    "changed_n": 1361,
+    "changed": 0.6017634092578986,
+    "causal_n": 498,
+    "causal": 0.37751004016064255
+  },
+  "ce_gold": {
+    "final": 1.0,
+    "all_steps": 1.0,
+    "changed_n": 1361,
+    "changed": 1.0,
+    "causal_n": 498,
+    "causal": 1.0
+  },
+  "jepa_raw": {
+    "final": 0.6080729166666666,
+    "all_steps": 0.6067708333333334,
+    "changed_n": 1361,
+    "changed": 0.6017634092578986,
+    "causal_n": 498,
+    "causal": 0.37751004016064255
+  },
+  "jepa_gold": {
+    "final": 1.0,
+    "all_steps": 1.0,
+    "changed_n": 1361,
+    "changed": 1.0,
+    "causal_n": 498,
+    "causal": 1.0
+  },
+  "aligned": {
+    "final": 0.029296875,
+    "all_steps": 0.022786458333333332,
+    "changed_n": 1361,
+    "changed": 0.0073475385745775165,
+    "causal_n": 498,
+    "causal": 0.0
+  },
+  "decisions": 27576,
+  "selection": {
+    "ray": {
+      "oracle": 0.35204525674499565,
+      "copy": 0.3275311865390194,
+      "ce_raw": 0.31694226863939656,
+      "ce_gold": 0.35204525674499565,
+      "jepa_raw": 0.31694226863939656,
+      "jepa_gold": 0.35204525674499565,
+      "aligned": 0.32346968378299973
+    }
+  }
+}

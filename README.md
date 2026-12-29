@@ -43,6 +43,16 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-10.4 · Semantic Contrast
+
+Both continuations solved 4/48 multilingual pairs, up from 2/48 for Core-10.3.
+Jev 1.14 solved 46/48. On fresh combinations of familiar templates both
+Ray variants solved about 90% of pairs. **Prism Nano-0.11** alignment
+reduced plan selection from 32.97% to 31.69% against simulator supervision.
+Experimental weights only. CLI and Inspector defaults are unchanged.
+
+[Study](docs/RAY_V104.md) · [Ray arms](checkpoints/ray-v10.4/) · [Prism dynamics](checkpoints/prism-v0.11/) · [Contrast scores](checkpoints/ray-v10.4/jev.json)
+
 ### brizolite Ray Core-10.3 · Unified Multilingual Backbone
 
 One E5 encoder serves judgment, rules, ranking and actions. Median binary latency

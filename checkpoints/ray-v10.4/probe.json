@@ -1,0 +1,26 @@
+{
+  "parent": {
+    "contexts": 160,
+    "accuracy": 0.50625,
+    "opposites": 0.2,
+    "changed_question": 0.3875,
+    "original_pair": 0.0625,
+    "all_four": 0.0
+  },
+  "control": {
+    "contexts": 160,
+    "accuracy": 0.509375,
+    "opposites": 0.10625,
+    "changed_question": 0.19375,
+    "original_pair": 0.1125,
+    "all_four": 0.0
+  },
+  "prism": {
+    "contexts": 160,
+    "accuracy": 0.490625,
+    "opposites": 0.08125,
+    "changed_question": 0.18125,
+    "original_pair": 0.0875,
+    "all_four": 0.0
+  }
+}

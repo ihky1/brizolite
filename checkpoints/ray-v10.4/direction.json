@@ -1,0 +1,27 @@
+{
+  "prism": {
+    "flips": 6,
+    "ordered": 18,
+    "mean_gap": -0.013079610921219379
+  },
+  "control": {
+    "flips": 6,
+    "ordered": 18,
+    "mean_gap": -0.015992723754152394
+  },
+  "unified": {
+    "flips": 2,
+    "ordered": 15,
+    "mean_gap": -0.02857172054549058
+  },
+  "jev-1.14.0": {
+    "flips": 46,
+    "ordered": 48,
+    "mean_gap": 0.8302083333333333
+  },
+  "jev-1.16.0": {
+    "flips": 45,
+    "ordered": 48,
+    "mean_gap": 0.87125
+  }
+}

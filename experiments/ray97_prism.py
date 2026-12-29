@@ -51,7 +51,7 @@ def score(pred,gold,starts,valid):
 
 
 @torch.inference_mode()
-def worlds(binder=None):
+def worlds(binder=None, jepa_path=None):
     rows = list(scenes())
     starts = np.array([s for _,s,*_ in rows])
     truth = np.array([r[-1] for r in rows])
@@ -71,7 +71,7 @@ def worlds(binder=None):
     outputs = {"oracle":rank_bits(truth[:,-1]),"copy":rank_bits(starts)}
     report["copy"] = score(np.stack([starts,starts],1),truth,starts,np.ones_like(valid))
     for arm in ("ce","jepa"):
-        weights = load_file(ROOT/f"{arm}.safetensors")
+        weights = load_file(jepa_path if arm=="jepa" and jepa_path else ROOT/f"{arm}.safetensors")
         model = Dynamics(arm,weights["bank"]).eval()
         model.load_state_dict(weights)
         for kind,acts,ok in (("raw",decoded,valid),("gold",actions,np.ones_like(valid))):

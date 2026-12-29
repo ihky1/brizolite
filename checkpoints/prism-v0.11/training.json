@@ -1,0 +1,12 @@
+{
+  "parent": "prism-v0.7/jepa.safetensors",
+  "device": "H100",
+  "steps": 128,
+  "rows": 32768,
+  "seconds": null,
+  "seed": 17,
+  "delta_l2": 0.15877889360780173,
+  "total": 98144,
+  "trainable": 98144,
+  "sha256": "695fae5877f8fe1658987bbc4ab9c9342a14530eee3acee3be6e28d42446fb1b"
+}

@@ -8,8 +8,7 @@ NAMES = {'unified':'Core-10.3','ettin':'Core-10 Ettin','e5':'10.2 E5','dual':'10
          'jev-1.14.0':'Jev 1.14','jev-1.16.0':'Jev 1.16'}
 
 
-def build():
-    ckpt = Path('checkpoints/ray-v10.3')
+def build(ckpt=Path("checkpoints/ray-v10.3"), dest=ROOT, names=NAMES, focus="unified", version="10.3"):
     s = json.loads((ckpt/'jev.json').read_text())
     rows = list(cases())
     page = """<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,7 +26,7 @@ table{width:100%;text-align:right;font-variant-numeric:tabular-nums}td,th{paddin
 <p>12 сценаріїв · 4 мови · 48 пар. Відповідь має змінитися, коли змінюється один факт. Для «так» потрібна оцінка понад 50%. Зірочка означає режим довільного критерію замість бінарної класифікації.</p><section>
 <table><tr><th>Модель</th><th>Влучань</th><th>Обидві правильні</th><th>Зміна вердикту</th></tr>"""
     result = {}
-    for key,name in NAMES.items():
+    for key,name in names.items():
         a = s[key]['scores']
         diff = [u-v for u,v in zip(a[::2],a[1::2])]
         flips = sum((u>.5)!=(v>.5) for u,v in zip(a[::2],a[1::2]))
@@ -41,13 +40,13 @@ table{width:100%;text-align:right;font-variant-numeric:tabular-nums}td,th{paddin
     page += """</select><select id="hit"><option value="">Усі пари</option><option value="0">Помилки Core-10.3</option><option value="1">Правильні пари Core-10.3</option></select><small id="count"></small></header>"""
     for i in sorted(range(0,len(rows),2),key=lambda j:rows[j]['lang']!='uk'):
         a,b = rows[i:i+2]
-        p,q = s['unified']['scores'][i:i+2]
+        p,q = s[focus]['scores'][i:i+2]
         page += f"""<article data-hit="{int(p>.5 and q<=.5)}" data-task="{a['task']}" data-lang="{a['lang']}">
 <small>{a['lang']} / {a['task']}</small><h3>{escape(a['question'])}</h3>
 <div class="grid"><div><b>A · Так</b>{escape(a['context'])}</div><div><b>B · Ні</b>{escape(b['context'])}</div></div>
 <p>Оцінка «так» для кожного варіанта. Зеленим позначено правильні рішення.</p>
 <table><tr><th>Модель</th><th>A</th><th>B</th></tr>"""
-        for key,name in NAMES.items():
+        for key,name in names.items():
             p,q = s[key]['scores'][i:i+2]
             page += f'<tr><td>{name}</td><td class="{"ok" if p>.5 else "bad"}">{p:.1%}</td><td class="{"ok" if q<=.5 else "bad"}">{q:.1%}</td></tr>'
         page += '</table></article>'
@@ -64,7 +63,9 @@ function update(){
 document.oninput=update
 update()
 </script></html>"""
-    (ROOT/'comparison.html').write_text(page)
+    dest.mkdir(parents=True,exist_ok=True)
+    (dest/'comparison.html').write_text(page.replace('CORE-10.3','CORE-'+version)
+        .replace('пари Core-10.3','пари Core-'+version).replace('Помилки Core-10.3','Помилки Core-'+version))
 
 
 if __name__=='__main__':
