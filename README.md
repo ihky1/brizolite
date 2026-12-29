@@ -43,6 +43,15 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-12.1 · Decision Alignment
+
+Qwen3-0.6B with pairwise training and LoRA across 28 layers solved
+**67/160 complete groups** against Nova-12's 0 and Jev 1.16's 160.
+Three templates account for 59 wins. Five-panel macro rose from 44.84
+(Nova-12 partial) to 56.47. Research checkpoint only.
+
+[Study](docs/RAY_V121.md) · [Weights](checkpoints/ray-v12.1/) · [Results](checkpoints/ray-v12.1/summary.json)
+
 ### brizolite Ray Nova-12 · Foundation Transfer
 
 Qwen3-0.6B before training and three matched adaptations solved **0/160**
@@ -553,6 +562,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-12.1** | Does adapting every layer help decisions track changing facts? | [Study](docs/RAY_V121.md) · [Scores](checkpoints/ray-v12.1/summary.json) |
 | **Ray Nova-12** | Can a 0.6B causal model transfer decisions in a single pass? | [Study](docs/RAY_V12.md) · [Scores](checkpoints/ray-v12/summary.json) |
 | **Ray Core-11.1** | Does explicit relational supervision improve decisions? | [Study](docs/RAY_V111.md) · [Ablations](checkpoints/ray-v11.1/panels.json) |
 | **Ray Core-11** | Does iterative refinement help transfer across wording and domains? | [Study](docs/RAY_V11.md) · [Scores](checkpoints/ray-v11/analysis.json) |
