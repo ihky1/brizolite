@@ -32,6 +32,7 @@ independent research histories. Every 17M model belongs to Nano and every
 
 | Public name | Meaning |
 |---|---|
+| brizolite Ray Nova-12 | First 0.6B Qwen3 decision experiment |
 | brizolite Ray Nano-9.7 | Latest 17M Ray milestone, currently paused |
 | brizolite Ray Core-9.7 | 68M comparison in the same experiment |
 | brizolite Ray Core-9.8 | 68M language transfer |

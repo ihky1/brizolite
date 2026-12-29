@@ -1,0 +1,42 @@
+{
+  "base": {
+    "positive_counts": {
+      "transfer": 640,
+      "rte": 277,
+      "boolq": 3270
+    },
+    "facts": 0.453125,
+    "questions": 0.4953125,
+    "separable_squares": 0
+  },
+  "frozen": {
+    "positive_counts": {
+      "transfer": 40,
+      "rte": 60,
+      "boolq": 572
+    },
+    "facts": 0.453125,
+    "questions": 0.5,
+    "separable_squares": 0
+  },
+  "lora": {
+    "positive_counts": {
+      "transfer": 42,
+      "rte": 63,
+      "boolq": 687
+    },
+    "facts": 0.4734375,
+    "questions": 0.5,
+    "separable_squares": 0
+  },
+  "partial": {
+    "positive_counts": {
+      "transfer": 115,
+      "rte": 42,
+      "boolq": 852
+    },
+    "facts": 0.471875,
+    "questions": 0.503125,
+    "separable_squares": 1
+  }
+}
