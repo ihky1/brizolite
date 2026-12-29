@@ -43,6 +43,12 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-10 · Universal Decision Architecture
+
+The 68M research model scores variable candidate lists, classifies text pairs, reranks passages and retains the structured rule decoder. With seed 17 the five-task index rose from **42.16 to 54.35**. Action selection and ranking drove the gain. BM25 still leads on SciFact and separate Prism still leads on state prediction. CLI defaults are unchanged.
+
+[Study](docs/RAY_V10.md) · [Weights and results](checkpoints/ray-v10/) · [Research console](experiments/ray10_demo.py) · [Prism comparison](checkpoints/ray-v10/plans.json)
+
 ### brizolite Ray Core-9.8 · Language Transfer
 
 This 68M experiment improves RTE from 47.65% to 57.40% and plan selection with the original Prism binder from 52.25% to 56.30%. Paired rule transfer falls from 22.99% to 20.68% versus the 9.7 base parent. The CLI remains unchanged.

@@ -1,4 +1,4 @@
-# Nano research versions
+# brizolite model versions
 
 The version identifies the research question. Model size, architecture,
 training arm, seed and hardware are separate metadata. This convention starts
@@ -26,9 +26,27 @@ versions use dotted folder names to avoid ambiguity between v6.1 and v61.
 
 ## Public model names
 
-Use `brizolite <family> <size>-<version>`. Ray and Prism have
-independent versions. Nano denotes Ettin 17M. Core denotes Ettin 68M.
-For example, brizolite Ray Nano-9.7 and brizolite Ray Core-9.8.
-A hypothetical brizolite Prism Nano-9.6 would follow Prism's own milestones.
-Keep historical checkpoint paths, provenance and release tags intact.
-Changing size alone does not bump a version.
+Use `brizolite <family> <size>-<research version>`. Ray and Prism have
+independent research histories. Every 17M model belongs to Nano and every
+68M model belongs to Core, including historical comparison arms.
+
+| Public name | Meaning |
+|---|---|
+| brizolite Ray Nano-9.7 | Latest 17M Ray milestone, currently paused |
+| brizolite Ray Core-9.7 | 68M comparison in the same experiment |
+| brizolite Ray Core-9.8 | 68M language transfer |
+| brizolite Ray Core-10 | Universal candidate scoring |
+| brizolite Prism Nano-0.10 | Independent 17M world model milestone |
+
+A size change alone keeps the research version. Do not rename published
+weights, folders or Git tags. Cite the seed and arm separately.
+
+## Optional distribution versions
+
+Start at **0.1.0** for the first packaged inference release of each
+family and size. This number describes software compatibility. It never
+replaces a model identifier. For example, a future Ray Core package
+0.1.0 may ship brizolite Ray Core-10. Record the exact model and digest
+in each package manifest. Use separate tags such as
+`ray-core-sdk-v0.1.0`. Research checkpoints do not create package
+releases. Keep existing CLI package versions intact.

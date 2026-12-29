@@ -24,4 +24,4 @@ Follow [VERSIONING](docs/VERSIONING.md). Use Ray for the Nano decision line and 
 - When training is restricted to free Modal credits, verify available credits and a zero workspace spend cap before launching. Use a single bounded job without automatic retries. Check billing afterward. Never substitute paid compute.
 
 Public names follow `brizolite <Ray|Prism> <Nano|Core>-<version>`.
-Nano is 17M and Core is 68M. See docs/VERSIONING.md.
+All 17M models are Nano and all 68M models are Core. Continue the research version across sizes. New family-specific inference packages start at 0.1.0 separately. See docs/VERSIONING.md.

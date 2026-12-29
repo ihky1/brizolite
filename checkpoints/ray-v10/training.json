@@ -1,0 +1,43 @@
+{
+  "sections": {
+    "runs/ray83/data.zip": {
+      "digest": "a2a05a59f8fdcf8c95342fb31c19f759f28d5388ff501ad81388fd1cf1e59692",
+      "ranges": [
+        [
+          0,
+          1280000
+        ]
+      ]
+    },
+    "runs/ray82/extra.zip": {
+      "digest": "059536057d562b6ac5e71e1da330b096cc6669c5e5feb85bd676147922c3f148",
+      "ranges": [
+        [
+          0,
+          200000
+        ],
+        [
+          1500000,
+          1700000
+        ],
+        [
+          3000000,
+          3200000
+        ],
+        [
+          4500000,
+          4620000
+        ]
+      ]
+    }
+  },
+  "sha256": "5ee269843e2dba444e9b0706934b5c2edcebdddad1d8c42f27877234994e88b9",
+  "teacher_seconds": 217.65336389900003,
+  "teacher_correct": 7167,
+  "seconds": 379.28395946,
+  "device": "NVIDIA H200",
+  "steps": 7814,
+  "total": 68744226,
+  "trainable": 9517090,
+  "peak": 4194449408
+}
