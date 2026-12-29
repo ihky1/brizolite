@@ -43,6 +43,13 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-12.4 · Adaptive World Reasoning
+
+On 640 new text histories Ray answered **554** correctly, up from
+384 for Nova-12.3 joint. Jev 1.16 answered 632. The learned gate invoked
+Prism 635 times. Five-panel macro fell from 55.19 to 52.28.
+[Study](docs/RAY_V124.md) · [Weights and results](checkpoints/ray-v12.4/)
+
 ### brizolite Ray Nova-12.3 · Causal World Reasoning
 
 With each outcome described, Ray solved **356/384** five-state groups
@@ -577,6 +584,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-12.4** | Can Ray track five updates on new rules? | [Study](docs/RAY_V124.md) · [Scores](checkpoints/ray-v12.4/summary.json) |
 | **Ray Nova-12.3** | Can Prism forecast four interventions in one pass? | [Study](docs/RAY_V123.md) · [Scores](checkpoints/ray-v12.3/summary.json) |
 | **Ray Nova-12.2** | Do latent edits improve generalization? | [Study](docs/RAY_V122.md) · [Scores](checkpoints/ray-v12.2/summary.json) |
 | **Ray Nova-12.1** | Does adapting every layer help decisions track changing facts? | [Study](docs/RAY_V121.md) · [Scores](checkpoints/ray-v12.1/summary.json) |
