@@ -1,0 +1,28 @@
+{
+  "paired": {
+    "rows": 7936,
+    "tokens_sha256": "8f4ffa1ce22b854b3542fc5df6f18ec1e5c5413236d5e37cfa00102173d8c585",
+    "at_limit": 0,
+    "labels_sha256": "f308dd200476db50ad2c90030b62631dc66abc29ea3a3fcee7ddbdd08daa4c1c"
+  },
+  "replay": {
+    "rows": 2048,
+    "tokens_sha256": "aa2ae58e27c1cb5f85f3c73755ec9261d537642b5d591c7889fd34986d7f750b",
+    "at_limit": 0,
+    "labels_sha256": "42c03c5563c9a0985f67e0cf919e5293f54538a530156bb63253070fdae57e84"
+  },
+  "blind": {
+    "rows": 3840,
+    "tokens_sha256": "dadd6edd51bba8612f38b7a9bd01f5b46d0d3f50a5f1e6c47e02e2f16a10d820",
+    "at_limit": 0
+  },
+  "proxy": {
+    "rows": 1536,
+    "tokens_sha256": "b7197d2ae920c1e36051257d9dcaca3ca5e25baf2d8a819ca64e5da92fd326db",
+    "at_limit": 0
+  },
+  "sources": {
+    "sst": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529",
+    "paws": "ae342ff12bb84b84b95f468abf5db6cb7c7bd578271299fe9c99be75b8132f4d"
+  }
+}

@@ -43,6 +43,13 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-12.7 · Semantic Invariance
+
+On 640 fresh questions including reversed meanings, Nova-12.7 and
+Nova-12.6 each scored **408/640**. Augmentation alone scored 421 and
+Jev 1.16 scored 565. An earlier Prism training comparison was inconclusive.
+[Study](docs/RAY_V127.md) · [Weights and results](checkpoints/ray-v12.7/)
+
 ### brizolite Ray Nova-12.6 · Universal Skill Routing
 
 Automatic routing matched manual selection at **514/640** on shuffled
@@ -599,6 +606,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-12.7** | Can Ray preserve answers while recognizing opposite meanings? | [Study](docs/RAY_V127.md) · [Scores](checkpoints/ray-v12.7/summary.json) |
 | **Ray Nova-12.6** | Can Ray select skills from text alone? | [Study](docs/RAY_V126.md) · [Scores](checkpoints/ray-v12.6/summary.json) |
 | **Ray Nova-12.5** | Can isolated adapters preserve skills alongside session memory? | [Study](docs/RAY_V125.md) · [Scores](checkpoints/ray-v12.5/summary.json) |
 | **Ray Nova-12.4** | Can Ray track five updates on new rules? | [Study](docs/RAY_V124.md) · [Scores](checkpoints/ray-v12.4/summary.json) |
