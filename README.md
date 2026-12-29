@@ -43,6 +43,16 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-10.3 · Unified Multilingual Backbone
+
+One E5 encoder serves judgment, rules, ranking and actions. Median binary latency
+fell from 33.97 to 12.97 ms against Core-10 on CPU. Five-panel transfer went
+from 54.35 to 52.74 and Prism plan selection fell from 53.97% to 34.47%.
+Experimental only. On 48 synthetic contrast pairs Ray solved both sides of
+2 pairs, versus 46 for Jev 1.14 and 45 for Jev 1.16.
+
+[Study](docs/RAY_V103.md) · [Weights](checkpoints/ray-v10.3/) · [Evaluation](checkpoints/ray-v10.3/summary.json) · [Jev comparison](checkpoints/ray-v10.3/jev.json)
+
 ### brizolite Ray Core-10.2 · Decision Distillation
 
 The E5-only judgment route matches Jev on **74/158** private Yesman queries at 10.01 ms median, compared with **70/158** at 41.52 ms for E5 + Ettin. Both fail the strict cost and time pairs on held-out wording. The E5 route does not replace the original ranking, rules or action routes.

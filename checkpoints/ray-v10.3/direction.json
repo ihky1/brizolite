@@ -1,0 +1,32 @@
+{
+  "unified": {
+    "flips": 2,
+    "ordered": 15,
+    "mean_gap": -0.02857172054549058
+  },
+  "ettin": {
+    "flips": 1,
+    "ordered": 22,
+    "mean_gap": -0.0007028221977331365
+  },
+  "e5": {
+    "flips": 3,
+    "ordered": 25,
+    "mean_gap": -0.000630873100211223
+  },
+  "dual": {
+    "flips": 5,
+    "ordered": 18,
+    "mean_gap": -0.010954305374373993
+  },
+  "jev-1.14.0": {
+    "flips": 46,
+    "ordered": 48,
+    "mean_gap": 0.8302083333333333
+  },
+  "jev-1.16.0": {
+    "flips": 45,
+    "ordered": 48,
+    "mean_gap": 0.87125
+  }
+}
