@@ -22,3 +22,6 @@ Follow [VERSIONING](docs/VERSIONING.md). Use Ray for the Nano decision line and 
 - Include total and trainable parameters, actual device, warm-up, sample size, p50/p95, training time and limitations. Keep numeric results in machine-readable files. For comparisons use percentage points before rounding. Attribute results only to controlled changes. Mark unmeasured metrics explicitly.
 - Link the new study and artifacts in README. Do not equate synthetic scores with unrestricted language understanding. Run the prior baseline only where its contract permits the same task.
 - When training is restricted to free Modal credits, verify available credits and a zero workspace spend cap before launching. Use a single bounded job without automatic retries. Check billing afterward. Never substitute paid compute.
+
+Public names follow `brizolite <Ray|Prism> <Nano|Core>-<version>`.
+Nano is 17M and Core is 68M. See docs/VERSIONING.md.

@@ -12,6 +12,8 @@
   <a href="brand/brizolite-kit.zip">Brand kit</a>
 </p>
 
+**[brizolite Ray Nano-9.7](https://github.com/ihky1/brizolite/releases/tag/ray-nano-9.7)** · Latest 17M research release. Nano development is paused while Ray moves to Core (68M). [Naming](docs/VERSIONING.md)
+
 **brizolite** is a small System 1 model for typed judgments. Give it text, a question and a set of possible answers. It scores every option in one forward pass. Your code decides what to do with the probabilities.
 
 > *“Please do not refund me. Send me a replacement.”*

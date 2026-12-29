@@ -23,3 +23,12 @@ previous baseline on the new benchmark before reporting a difference.
 Use dotted names in prose and git tags such as `nano-v6.1` for published
 releases. Legacy folders use compact names such as `nano-v61`. For future
 versions use dotted folder names to avoid ambiguity between v6.1 and v61.
+
+## Public model names
+
+Use `brizolite <family> <size>-<version>`. Ray and Prism have
+independent versions. Nano denotes Ettin 17M. Core denotes Ettin 68M.
+For example, brizolite Ray Nano-9.7 and brizolite Ray Core-9.8.
+A hypothetical brizolite Prism Nano-9.6 would follow Prism's own milestones.
+Keep historical checkpoint paths, provenance and release tags intact.
+Changing size alone does not bump a version.
