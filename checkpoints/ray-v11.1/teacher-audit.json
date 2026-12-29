@@ -1,0 +1,127 @@
+{
+  "badge": {
+    "groups": 1024,
+    "accuracy": 1.0,
+    "complete": 1.0
+  },
+  "stars": {
+    "groups": 1024,
+    "accuracy": 0.999755859375,
+    "complete": 0.9990234375
+  },
+  "¿Pesa demasiado?": {
+    "groups": 80,
+    "accuracy": 0.928125,
+    "complete": 0.7125
+  },
+  "Avons-nous assez de places ?": {
+    "groups": 284,
+    "accuracy": 0.5088028169014085,
+    "complete": 0.0
+  },
+  "Часу замало?": {
+    "groups": 284,
+    "accuracy": 0.6320422535211268,
+    "complete": 0.03873239436619718
+  },
+  "Can the tank hold the entire order?": {
+    "groups": 261,
+    "accuracy": 0.9980842911877394,
+    "complete": 0.9923371647509579
+  },
+  "Est-ce trop lourd ?": {
+    "groups": 75,
+    "accuracy": 0.85,
+    "complete": 0.41333333333333333
+  },
+  "¿Hay suficientes entradas?": {
+    "groups": 263,
+    "accuracy": 0.467680608365019,
+    "complete": 0.0
+  },
+  "Is the applicant too young?": {
+    "groups": 261,
+    "accuracy": 0.8946360153256705,
+    "complete": 0.6206896551724138
+  },
+  "Is there spare seating?": {
+    "groups": 302,
+    "accuracy": 0.7847682119205298,
+    "complete": 0.1423841059602649
+  },
+  "¿Me alcanza?": {
+    "groups": 82,
+    "accuracy": 0.8963414634146342,
+    "complete": 0.5975609756097561
+  },
+  "Will I be early if I go now?": {
+    "groups": 263,
+    "accuracy": 0.4714828897338403,
+    "complete": 0.0
+  },
+  "Le joueur est-il qualifié ?": {
+    "groups": 75,
+    "accuracy": 0.6666666666666666,
+    "complete": 0.0
+  },
+  "Чи вистачить місць для всіх?": {
+    "groups": 280,
+    "accuracy": 0.575,
+    "complete": 0.0
+  },
+  "Does the player qualify?": {
+    "groups": 76,
+    "accuracy": 0.7269736842105263,
+    "complete": 0.17105263157894737
+  },
+  "Will the timeout occur first?": {
+    "groups": 327,
+    "accuracy": 0.7492354740061162,
+    "complete": 0.1559633027522936
+  },
+  "Грошей вистачить?": {
+    "groups": 87,
+    "accuracy": 1.0,
+    "complete": 1.0
+  },
+  "¿Se clasifica?": {
+    "groups": 101,
+    "accuracy": 0.6163366336633663,
+    "complete": 0.019801980198019802
+  },
+  "Is my range sufficient?": {
+    "groups": 273,
+    "accuracy": 0.9423076923076923,
+    "complete": 0.8131868131868132
+  },
+  "Is the file too large?": {
+    "groups": 274,
+    "accuracy": 1.0,
+    "complete": 1.0
+  },
+  "Can I afford it?": {
+    "groups": 98,
+    "accuracy": 0.8392857142857143,
+    "complete": 0.35714285714285715
+  },
+  "Puis-je payer ?": {
+    "groups": 85,
+    "accuracy": 0.9029411764705882,
+    "complete": 0.611764705882353
+  },
+  "Вага перевищує норму?": {
+    "groups": 94,
+    "accuracy": 0.8404255319148937,
+    "complete": 0.3617021276595745
+  },
+  "Is it overweight?": {
+    "groups": 88,
+    "accuracy": 0.90625,
+    "complete": 0.625
+  },
+  "Гравець проходить?": {
+    "groups": 83,
+    "accuracy": 0.7740963855421686,
+    "complete": 0.1927710843373494
+  }
+}

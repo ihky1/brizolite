@@ -43,6 +43,16 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Core-11.1 · Relational Reasoning
+
+The full relational head solved 11/160 fact × question groups versus
+0 for Core-11 Direct. Removing new teacher targets gave 25/160, including
+17 on a single template. Jev 1.16 solved 160/160 on identical inputs.
+Five-panel macro was 55.66 versus 55.85 for the parent. The plain MLP
+reached 57.99 but solved just one complete group. No default changes.
+
+[Study](docs/RAY_V111.md) · [Weights](checkpoints/ray-v11.1/) · [Direct comparison](checkpoints/ray-v11.1/transfer.json)
+
 ### brizolite Ray Core-11 · Knowledge Transfer
 
 One E5 pass with an optional 102,561-parameter recurrent correction.
@@ -533,6 +543,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Core-11.1** | Does explicit relational supervision improve decisions? | [Study](docs/RAY_V111.md) · [Ablations](checkpoints/ray-v11.1/panels.json) |
 | **Ray Core-11** | Does iterative refinement help transfer across wording and domains? | [Study](docs/RAY_V11.md) · [Scores](checkpoints/ray-v11/analysis.json) |
 | **Prism v0.10** | Can a learned verifier prevent harmful revisions? | [Report](docs/PRISM_V010.md) · [Results](checkpoints/prism-v0.10/) |
 | **Prism v0.9** | Can predicted histories, clarification and state revision improve five-step execution? | [Report](docs/PRISM_V09.md) · [Results](checkpoints/prism-v0.9/) |

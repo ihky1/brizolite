@@ -1,0 +1,58 @@
+{
+  "seed": 17,
+  "rows": 24576,
+  "distinct": 20602,
+  "digest": "ddaaa68550b8cfc380914c818e86506768766cf702593f8c24dc9c9c7b550bc1",
+  "device": "NVIDIA H100 80GB HBM3",
+  "arms": {
+    "complete": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.20619986951351166,
+      "seconds": 2.5728390839999946
+    },
+    "no_binding": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.251332551240921,
+      "seconds": 2.333046011999997
+    },
+    "no_compare": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.2934468984603882,
+      "seconds": 2.230584097000005
+    },
+    "no_attention": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.2126418799161911,
+      "seconds": 2.170308367000004
+    },
+    "no_logic": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.2000679224729538,
+      "seconds": 2.1722302830000046
+    },
+    "no_teacher": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.10873109102249146,
+      "seconds": 2.4498348900000053
+    },
+    "plain": {
+      "parameters": 148609,
+      "steps": 900,
+      "loss": 0.3311119079589844,
+      "seconds": 1.5391817189999983
+    }
+  },
+  "teacher_rows": 24576,
+  "teacher_accuracy": 0.8357747197151184,
+  "teacher_seconds": 75.543874553,
+  "parent_parameters": 118498819,
+  "prep_seconds": 82.514203388,
+  "seconds": 98.055859971,
+  "peak": 3650787840
+}

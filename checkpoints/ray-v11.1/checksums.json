@@ -1,0 +1,11 @@
+{
+  "complete.safetensors": "8ea5d02245ef22f6d1ef82be4f07a2e5045c23e1bd18bcbf5fbb2942a5a6beb1",
+  "no_attention.safetensors": "85277299b2615e86596d51ef7e500b5168f7b28a0b6da6d5a49b87b5e70c766c",
+  "no_binding.safetensors": "f920a5748dbddc643f73cb1a92a64100be0a946695c692d22034285b32920761",
+  "no_compare.safetensors": "a4fd0de840794a98c3985ad6649333debd4af93b39b2da32c533c2069eae4826",
+  "no_logic.safetensors": "d68bcaf95776fd1632b707bfa6f6beaa23214e12ed5dc184c97ce5e4dc4fb8e5",
+  "no_teacher.safetensors": "4e21042b6a327d30a5c2ffb7a7c7410ba57b0f457b253356db91ac9e3fa5fcdc",
+  "plain.safetensors": "66ff7d32e0c42ca7ad7d3451ff0aa8c1dbb0e9ce5d30f277a17c69913d822e64",
+  "teacher.safetensors": "86920da5899358ce75bf204454b408687e67e1a04adb043b3763070fbc973a3e",
+  "training.json": "6565321e1eecd533e60f4b0174c955e2d2fbc3366c6c6ee5b22cdb30246c2095"
+}
