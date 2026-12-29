@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-12.3 · Causal World Reasoning
+
+With each outcome described, Ray solved **356/384** five-state groups
+against 110 for Nova-12.1. From the initial state alone, Prism forecast
+74.35% of future decisions versus 64.84% for copying. Nine of twelve
+held-out rules were permutations of known rules. Five-panel transfer
+remains below Nova-12.1. [Study](docs/RAY_V123.md) · [Weights and results](checkpoints/ray-v12.3/)
+
 ### brizolite Ray Nova-12.2 · Abstract Generalization
 
 After one million examples, Ray with a training-only Prism predictor
@@ -569,6 +577,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-12.3** | Can Prism forecast four interventions in one pass? | [Study](docs/RAY_V123.md) · [Scores](checkpoints/ray-v12.3/summary.json) |
 | **Ray Nova-12.2** | Do latent edits improve generalization? | [Study](docs/RAY_V122.md) · [Scores](checkpoints/ray-v12.2/summary.json) |
 | **Ray Nova-12.1** | Does adapting every layer help decisions track changing facts? | [Study](docs/RAY_V121.md) · [Scores](checkpoints/ray-v12.1/summary.json) |
 | **Ray Nova-12** | Can a 0.6B causal model transfer decisions in a single pass? | [Study](docs/RAY_V12.md) · [Scores](checkpoints/ray-v12/summary.json) |
