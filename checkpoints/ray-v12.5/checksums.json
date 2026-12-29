@@ -1,0 +1,12 @@
+{
+  "bank.safetensors": "d78e645305d05b073a6bf28d0995bdc65ad42ed3bd415364579429e1f5b7ace4",
+  "boolq.safetensors": "a00fc63979a52908dd89e851e658a6d9e80b68036d7bbcdb42c656a0f62bc6bb",
+  "memory.json": "455d273a9c08c95d94cc3405d72acfe7d4a804fda74ecada5be28efd0d708d2f",
+  "parent.json": "2ed10890b34b3b06e918b6eb34dea1d7e3899b7adaf4482ce5e1683867d2cf3b",
+  "prism.safetensors": "57e31189cd5b4e6e33279bd09d3c91be86db18d488b529ec86336f86ce41464a",
+  "rte.safetensors": "77099ad2d6b2f709dcc6ca382cb27321937615b5e19fe6cc211698cb08c5c59b",
+  "science.safetensors": "c58e7173e391fe80dc3daf0853ba4e879d4412b3cc3a4a20848a8690b59e06e8",
+  "specialist.json": "ecc234b87a4328ee1a1f0b1a73da7be401f0f3076cede3fb0d60f185438c7850",
+  "training.json": "b3b413544974bef0bc4f1a69a424025e54dd342c07e3ecd9d18f5c5049812474",
+  "writer.safetensors": "dbec2003ba663ee12d6b887960298ea2d8947b1e9bf4e3e89a93c52087833c18"
+}

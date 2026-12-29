@@ -1,0 +1,70 @@
+{
+  "bank": {
+    "rows": 160,
+    "digest": "163edaf9ce4dedcf7ef241845f7406f3ffc45d6fe792a1beb375dd959f124e5b",
+    "tokens_sha256": "2b8f906eca73f03917545dea3c6e19567c8a10d911a52f0830f406efb56266ae"
+  },
+  "bank_train": {
+    "rows": 4096,
+    "digest": "0e0e6888b44643c6108477fb6706a75a6a5b16f1c368ce75743ac60531de3dc0",
+    "tokens_sha256": "16e0b29f2092b2e8faf7c522a841f161495e94edaa00563b95c8368ecaa2d3fb",
+    "labels_sha256": "9ae18805ae1f2a7656a924652b52e94dbe408d01c14f29f4d82f0ed326fbe700"
+  },
+  "boolq": {
+    "rows": 160,
+    "digest": "8660b1ab94b6919472e931231a4aba5cbf21c3ad7ca6f6ebc1e2be481057bbfe",
+    "tokens_sha256": "06fc613e9e7797301bb471d4c1660ffaa9218589d8493daf62a46ce271047757"
+  },
+  "boolq_train": {
+    "rows": 4096,
+    "digest": "523afa48d748fa827da032b3f304504f818a88600b239e1e9edc37856285bd68",
+    "tokens_sha256": "fc66550f8f3465d98cff218ca88d6681757d72bf357459f72abe21aaacdf9a4b",
+    "labels_sha256": "db07016e27203f64d8d992c342b17096fdf5f2c2932bd8e5dcafdcb80e6dbe21"
+  },
+  "rte": {
+    "rows": 160,
+    "digest": "73d4f0f5adfe1cc85a9370b3a05ce1f8c20385aff3c3c97b9d676dd835a6cd74",
+    "tokens_sha256": "33c79010744ec5a930a9547395389bab9b5fbd9c4c046116ae6e18e36e07511f"
+  },
+  "rte_train": {
+    "rows": 1536,
+    "digest": "3809bb9861bab3bdbfed304e6bee690c289c8725116b1d737a0fac3aa13c0f3b",
+    "tokens_sha256": "4a52eadea5e1f5024fef48fca29668f8da7fcf85ed4529fb8b4bbc15841e7e9c",
+    "labels_sha256": "1990ac0559946e4847e8c36dc6f6bfac7b4277d1bcf86624c3317934f8aa68f3"
+  },
+  "science": {
+    "rows": 160,
+    "digest": "88e0f009d468e9c4eec955651e46dbc35f233d3732dcb6611196086f815cc51e",
+    "tokens_sha256": "8ec601618ced49d139f387c8d5b913a3713cb092c8a3ca4f2ee3525c4ccbe276"
+  },
+  "science_train": {
+    "rows": 1024,
+    "digest": "5078b185b2671edac58a4e830c66dd418a2475767da3a9378c25e2b184ff38d4",
+    "tokens_sha256": "2cdc00d984da71ca98bb1895c339e46b20271f8f9fce531580d021d5c47b8a27",
+    "labels_sha256": "990f16174157686dd7415feae1c97a50b9a6cd01c06017e355aae077bcd211fd"
+  },
+  "transfer": {
+    "rows": 640,
+    "tokens": 36264,
+    "at_limit": 0,
+    "digest": "7bb68b198c9f9e95558115f1024d60fc6e2e788e131813feef3bd1b3b878ea6b",
+    "tokens_sha256": "6b3d5e80f058d8a280389c48f9f54a3422ef088bb4e003eb9addc49d0cb8b8a4"
+  },
+  "fresh": {
+    "rows": 640,
+    "distinct": 640,
+    "digest": "139a5ab4d55fb90b105ecd1b5acbc9c16b20c84749942f1870200832b9050a34",
+    "tokens_sha256": "2c3cd99cca138390206ba29a51fecd448d8efbaf924815a0dc133508c730125f"
+  },
+  "probe": {
+    "rows": 1408,
+    "digest": "230838105fdb2a505816f4206933e3aa815a7e0db033430b8bb3c4eaa4562064",
+    "tokens_sha256": "78f7421e2857bb3b2d2e41672b7e78381ec20b3818ef8782c1c1bfc1acf29bb5"
+  },
+  "world": {
+    "rows": 9000,
+    "tokens_sha256": "a1f81ebeb2bf61577120e50996bd446c7c874424886201a3e66a107468b901fe",
+    "labels_sha256": "a97d83df43b560665ef1c6887af4dbb5816322a73e71e731c2584d0a814038d4",
+    "actions_sha256": "4bd21bc497c39b0707bc1869f3f743514d16f547737212404a8555f36b1719ec"
+  }
+}

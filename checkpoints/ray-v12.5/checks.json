@@ -1,0 +1,70 @@
+{
+  "overlap": {
+    "bank": {
+      "pairs": 0,
+      "documents": 0,
+      "questions": 63,
+      "strict": {
+        "n": 160,
+        "positives": 80,
+        "parent": 101,
+        "specialist": 143,
+        "jev": 144
+      }
+    },
+    "boolq": {
+      "pairs": 0,
+      "documents": 25,
+      "questions": 0,
+      "strict": {
+        "n": 135,
+        "positives": 69,
+        "parent": 90,
+        "specialist": 102,
+        "jev": 122
+      }
+    },
+    "rte": {
+      "pairs": 0,
+      "documents": 7,
+      "questions": 35,
+      "strict": {
+        "n": 112,
+        "positives": 57,
+        "parent": 76,
+        "specialist": 79,
+        "jev": 100
+      }
+    },
+    "science": {
+      "pairs": 0,
+      "documents": 68,
+      "questions": 0,
+      "strict": {
+        "n": 52,
+        "positives": 26,
+        "parent": 31,
+        "specialist": 40,
+        "jev": 36
+      }
+    }
+  },
+  "stress": {
+    "4_False_False": {
+      "correct": 10000,
+      "complete": 100
+    },
+    "8_False_False": {
+      "correct": 10000,
+      "complete": 100
+    },
+    "8_True_False": {
+      "correct": 355,
+      "complete": 0
+    },
+    "8_True_True": {
+      "correct": 10000,
+      "complete": 100
+    }
+  }
+}
