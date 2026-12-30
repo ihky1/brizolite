@@ -1,0 +1,894 @@
+{
+  "all": {
+    "models": {
+      "direct": {
+        "n": 1920,
+        "correct": 1235,
+        "accuracy": 0.6432291666666666,
+        "by_task": {
+          "15_yelp": 74,
+          "15_climate": 47,
+          "15_ledgar": 73,
+          "15_social": 50,
+          "145_winogrande": 45,
+          "145_wic": 43,
+          "145_mrpc": 46,
+          "145_openbook": 40,
+          "144_winogrande": 40,
+          "144_wic": 41,
+          "144_mrpc": 51,
+          "144_openbook": 45,
+          "143_winogrande": 41,
+          "143_wic": 45,
+          "143_mrpc": 47,
+          "143_openbook": 38,
+          "142_piqa": 58,
+          "142_sciq": 56,
+          "142_cola": 53,
+          "142_poem": 53,
+          "141_news": 54,
+          "141_entity": 77,
+          "141_trec": 54,
+          "141_wiki": 64
+        },
+        "invalid": 0,
+        "brier": 0.4439152853704514,
+        "confidence": 0.6968713430349119,
+        "ece10": 0.054530473412819185,
+        "nll": 0.7198989014754714
+      },
+      "compat": {
+        "n": 1920,
+        "correct": 1195,
+        "accuracy": 0.6223958333333334,
+        "by_task": {
+          "15_yelp": 72,
+          "15_climate": 42,
+          "15_ledgar": 75,
+          "15_social": 43,
+          "145_winogrande": 46,
+          "145_wic": 43,
+          "145_mrpc": 45,
+          "145_openbook": 38,
+          "144_winogrande": 40,
+          "144_wic": 43,
+          "144_mrpc": 43,
+          "144_openbook": 28,
+          "143_winogrande": 40,
+          "143_wic": 39,
+          "143_mrpc": 46,
+          "143_openbook": 45,
+          "142_piqa": 55,
+          "142_sciq": 60,
+          "142_cola": 57,
+          "142_poem": 44,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 56,
+          "141_wiki": 64
+        },
+        "invalid": 0,
+        "brier": 0.4734043192343055,
+        "confidence": 0.6843016644348608,
+        "ece10": 0.06367437553163291,
+        "nll": 0.7720031065868864
+      },
+      "adapter": {
+        "n": 1920,
+        "correct": 1169,
+        "accuracy": 0.6088541666666667,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 69,
+          "15_social": 37,
+          "145_winogrande": 46,
+          "145_wic": 39,
+          "145_mrpc": 41,
+          "145_openbook": 42,
+          "144_winogrande": 42,
+          "144_wic": 43,
+          "144_mrpc": 42,
+          "144_openbook": 41,
+          "143_winogrande": 36,
+          "143_wic": 40,
+          "143_mrpc": 47,
+          "143_openbook": 44,
+          "142_piqa": 57,
+          "142_sciq": 56,
+          "142_cola": 57,
+          "142_poem": 28,
+          "141_news": 57,
+          "141_entity": 78,
+          "141_trec": 47,
+          "141_wiki": 63
+        },
+        "invalid": 0,
+        "brier": 0.5113124009135585,
+        "confidence": 0.7372075039163116,
+        "ece10": 0.12835333724964493,
+        "nll": 0.8325588143970675
+      },
+      "hyp": {
+        "n": 1920,
+        "correct": 1179,
+        "accuracy": 0.6140625,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 71,
+          "15_social": 37,
+          "145_winogrande": 46,
+          "145_wic": 40,
+          "145_mrpc": 41,
+          "145_openbook": 40,
+          "144_winogrande": 47,
+          "144_wic": 41,
+          "144_mrpc": 40,
+          "144_openbook": 39,
+          "143_winogrande": 38,
+          "143_wic": 40,
+          "143_mrpc": 40,
+          "143_openbook": 41,
+          "142_piqa": 56,
+          "142_sciq": 56,
+          "142_cola": 56,
+          "142_poem": 41,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 55,
+          "141_wiki": 66
+        },
+        "invalid": 0,
+        "brier": 0.5192163040872871,
+        "confidence": 0.7343906150989289,
+        "ece10": 0.12478194887034649,
+        "nll": 0.8380960572533153
+      },
+      "raw": {
+        "n": 1920,
+        "correct": 1179,
+        "accuracy": 0.6140625,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 71,
+          "15_social": 37,
+          "145_winogrande": 46,
+          "145_wic": 40,
+          "145_mrpc": 41,
+          "145_openbook": 40,
+          "144_winogrande": 47,
+          "144_wic": 41,
+          "144_mrpc": 40,
+          "144_openbook": 39,
+          "143_winogrande": 38,
+          "143_wic": 40,
+          "143_mrpc": 40,
+          "143_openbook": 41,
+          "142_piqa": 56,
+          "142_sciq": 56,
+          "142_cola": 56,
+          "142_poem": 41,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 55,
+          "141_wiki": 66
+        },
+        "invalid": 0,
+        "brier": 0.5310697439789015,
+        "confidence": 0.7564081768000946,
+        "ece10": 0.1456425581218431,
+        "nll": 0.8728186433842219
+      },
+      "jev": {
+        "n": 1920,
+        "correct": 1650,
+        "accuracy": 0.859375,
+        "by_task": {
+          "15_yelp": 80,
+          "15_climate": 52,
+          "15_ledgar": 79,
+          "15_social": 68,
+          "145_winogrande": 74,
+          "145_wic": 55,
+          "145_mrpc": 59,
+          "145_openbook": 75,
+          "144_winogrande": 75,
+          "144_wic": 62,
+          "144_mrpc": 57,
+          "144_openbook": 74,
+          "143_winogrande": 73,
+          "143_wic": 58,
+          "143_mrpc": 60,
+          "143_openbook": 77,
+          "142_piqa": 77,
+          "142_sciq": 75,
+          "142_cola": 65,
+          "142_poem": 53,
+          "141_news": 71,
+          "141_entity": 80,
+          "141_trec": 77,
+          "141_wiki": 74
+        },
+        "invalid": 0,
+        "brier": 0.2053065625,
+        "confidence": 0.9163854166666667,
+        "ece10": 0.05742708333333333,
+        "nll": 0.7138337420972688
+      }
+    },
+    "hyp_minus": {
+      "direct": {
+        "pp": -2.9166666666666665,
+        "ci95": [
+          -5.520833333333333,
+          -0.3125
+        ],
+        "wins": 301,
+        "losses": 357,
+        "both": 878,
+        "task_ci95": [
+          -5.364583333333333,
+          -0.625
+        ],
+        "tasks_won": 7,
+        "tasks_lost": 14
+      },
+      "compat": {
+        "pp": -0.8333333333333334,
+        "ci95": [
+          -2.9166666666666665,
+          1.25
+        ],
+        "wins": 204,
+        "losses": 220,
+        "both": 975,
+        "task_ci95": [
+          -2.6041666666666665,
+          1.1979166666666667
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 13
+      },
+      "adapter": {
+        "pp": 0.5208333333333334,
+        "ci95": [
+          -0.625,
+          1.6666666666666667
+        ],
+        "wins": 70,
+        "losses": 60,
+        "both": 1109,
+        "task_ci95": [
+          -1.3541666666666667,
+          2.6041666666666665
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 9
+      },
+      "jev": {
+        "pp": -24.53125,
+        "ci95": [
+          -26.979166666666668,
+          -22.1875
+        ],
+        "wins": 111,
+        "losses": 582,
+        "both": 1068,
+        "task_ci95": [
+          -29.53125,
+          -19.739583333333332
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 24
+      }
+    }
+  },
+  "latest": {
+    "models": {
+      "direct": {
+        "n": 320,
+        "correct": 244,
+        "accuracy": 0.7625,
+        "by_task": {
+          "15_yelp": 74,
+          "15_climate": 47,
+          "15_ledgar": 73,
+          "15_social": 50
+        },
+        "invalid": 0,
+        "brier": 0.3790426246604978,
+        "confidence": 0.8324555177971609,
+        "ece10": 0.1072602408421703,
+        "nll": 0.6854071624066203
+      },
+      "compat": {
+        "n": 320,
+        "correct": 232,
+        "accuracy": 0.725,
+        "by_task": {
+          "15_yelp": 72,
+          "15_climate": 42,
+          "15_ledgar": 75,
+          "15_social": 43
+        },
+        "invalid": 0,
+        "brier": 0.40369951736466925,
+        "confidence": 0.8358405477683997,
+        "ece10": 0.12132063242139506,
+        "nll": 0.7239589798508497
+      },
+      "adapter": {
+        "n": 320,
+        "correct": 223,
+        "accuracy": 0.696875,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 69,
+          "15_social": 37
+        },
+        "invalid": 0,
+        "brier": 0.4495845462970879,
+        "confidence": 0.8351038915599627,
+        "ece10": 0.1457556654767686,
+        "nll": 0.768166780312116
+      },
+      "hyp": {
+        "n": 320,
+        "correct": 225,
+        "accuracy": 0.703125,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 71,
+          "15_social": 37
+        },
+        "invalid": 0,
+        "brier": 0.4280987576238249,
+        "confidence": 0.8013358937472057,
+        "ece10": 0.1059465043285707,
+        "nll": 0.7280911693259569
+      },
+      "raw": {
+        "n": 320,
+        "correct": 225,
+        "accuracy": 0.703125,
+        "by_task": {
+          "15_yelp": 73,
+          "15_climate": 44,
+          "15_ledgar": 71,
+          "15_social": 37
+        },
+        "invalid": 0,
+        "brier": 0.43712445337632555,
+        "confidence": 0.8222283808060252,
+        "ece10": 0.12670785137971805,
+        "nll": 0.7649723920162487
+      },
+      "jev": {
+        "n": 320,
+        "correct": 279,
+        "accuracy": 0.871875,
+        "by_task": {
+          "15_yelp": 80,
+          "15_climate": 52,
+          "15_ledgar": 79,
+          "15_social": 68
+        },
+        "invalid": 0,
+        "brier": 0.20095375,
+        "confidence": 0.9467187499999998,
+        "ece10": 0.07484375000000001,
+        "nll": 1.2291870826329272
+      }
+    },
+    "hyp_minus": {
+      "direct": {
+        "pp": -5.9375,
+        "ci95": [
+          -9.6875,
+          -2.1875
+        ],
+        "wins": 10,
+        "losses": 29,
+        "both": 215,
+        "task_ci95": [
+          -12.8125,
+          -1.875
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 4
+      },
+      "compat": {
+        "pp": -2.1875,
+        "ci95": [
+          -6.25,
+          1.875
+        ],
+        "wins": 18,
+        "losses": 25,
+        "both": 207,
+        "task_ci95": [
+          -6.25,
+          1.875
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 2
+      },
+      "adapter": {
+        "pp": 0.625,
+        "ci95": [
+          -1.875,
+          3.125
+        ],
+        "wins": 9,
+        "losses": 7,
+        "both": 216,
+        "task_ci95": [
+          0.0,
+          1.875
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 0
+      },
+      "jev": {
+        "pp": -16.875,
+        "ci95": [
+          -21.5625,
+          -12.5
+        ],
+        "wins": 9,
+        "losses": 63,
+        "both": 216,
+        "task_ci95": [
+          -31.5625,
+          -9.0625
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 4
+      }
+    }
+  },
+  "earlier": {
+    "models": {
+      "direct": {
+        "n": 1600,
+        "correct": 991,
+        "accuracy": 0.619375,
+        "by_task": {
+          "145_winogrande": 45,
+          "145_wic": 43,
+          "145_mrpc": 46,
+          "145_openbook": 40,
+          "144_winogrande": 40,
+          "144_wic": 41,
+          "144_mrpc": 51,
+          "144_openbook": 45,
+          "143_winogrande": 41,
+          "143_wic": 45,
+          "143_mrpc": 47,
+          "143_openbook": 38,
+          "142_piqa": 58,
+          "142_sciq": 56,
+          "142_cola": 53,
+          "142_poem": 53,
+          "141_news": 54,
+          "141_entity": 77,
+          "141_trec": 54,
+          "141_wiki": 64
+        },
+        "invalid": 0,
+        "brier": 0.4568898175124421,
+        "confidence": 0.6697545080824622,
+        "ece10": 0.05144546453595082,
+        "nll": 0.7267972492892417
+      },
+      "compat": {
+        "n": 1600,
+        "correct": 963,
+        "accuracy": 0.601875,
+        "by_task": {
+          "145_winogrande": 46,
+          "145_wic": 43,
+          "145_mrpc": 45,
+          "145_openbook": 38,
+          "144_winogrande": 40,
+          "144_wic": 43,
+          "144_mrpc": 43,
+          "144_openbook": 28,
+          "143_winogrande": 40,
+          "143_wic": 39,
+          "143_mrpc": 46,
+          "143_openbook": 45,
+          "142_piqa": 55,
+          "142_sciq": 60,
+          "142_cola": 57,
+          "142_poem": 44,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 56,
+          "141_wiki": 64
+        },
+        "invalid": 0,
+        "brier": 0.4873452796082329,
+        "confidence": 0.653993887768153,
+        "ece10": 0.054241141084279555,
+        "nll": 0.7816119319340936
+      },
+      "adapter": {
+        "n": 1600,
+        "correct": 946,
+        "accuracy": 0.59125,
+        "by_task": {
+          "145_winogrande": 46,
+          "145_wic": 39,
+          "145_mrpc": 41,
+          "145_openbook": 42,
+          "144_winogrande": 42,
+          "144_wic": 43,
+          "144_mrpc": 42,
+          "144_openbook": 41,
+          "143_winogrande": 36,
+          "143_wic": 40,
+          "143_mrpc": 47,
+          "143_openbook": 44,
+          "142_piqa": 57,
+          "142_sciq": 56,
+          "142_cola": 57,
+          "142_poem": 28,
+          "141_news": 57,
+          "141_entity": 78,
+          "141_trec": 47,
+          "141_wiki": 63
+        },
+        "invalid": 0,
+        "brier": 0.5236579718368526,
+        "confidence": 0.7176282263875814,
+        "ece10": 0.12637822638758134,
+        "nll": 0.8454372212140577
+      },
+      "hyp": {
+        "n": 1600,
+        "correct": 954,
+        "accuracy": 0.59625,
+        "by_task": {
+          "145_winogrande": 46,
+          "145_wic": 40,
+          "145_mrpc": 41,
+          "145_openbook": 40,
+          "144_winogrande": 47,
+          "144_wic": 41,
+          "144_mrpc": 40,
+          "144_openbook": 39,
+          "143_winogrande": 38,
+          "143_wic": 40,
+          "143_mrpc": 40,
+          "143_openbook": 41,
+          "142_piqa": 56,
+          "142_sciq": 56,
+          "142_cola": 56,
+          "142_poem": 41,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 55,
+          "141_wiki": 66
+        },
+        "invalid": 0,
+        "brier": 0.5374398133799795,
+        "confidence": 0.7210015593692735,
+        "ece10": 0.12854903777870166,
+        "nll": 0.860097034838787
+      },
+      "raw": {
+        "n": 1600,
+        "correct": 954,
+        "accuracy": 0.59625,
+        "by_task": {
+          "145_winogrande": 46,
+          "145_wic": 40,
+          "145_mrpc": 41,
+          "145_openbook": 40,
+          "144_winogrande": 47,
+          "144_wic": 41,
+          "144_mrpc": 40,
+          "144_openbook": 39,
+          "143_winogrande": 38,
+          "143_wic": 40,
+          "143_mrpc": 40,
+          "143_openbook": 41,
+          "142_piqa": 56,
+          "142_sciq": 56,
+          "142_cola": 56,
+          "142_poem": 41,
+          "141_news": 52,
+          "141_entity": 79,
+          "141_trec": 55,
+          "141_wiki": 66
+        },
+        "invalid": 0,
+        "brier": 0.5498588020994165,
+        "confidence": 0.7432441359989085,
+        "ece10": 0.14942949947026812,
+        "nll": 0.8943878936578167
+      },
+      "jev": {
+        "n": 1600,
+        "correct": 1371,
+        "accuracy": 0.856875,
+        "by_task": {
+          "145_winogrande": 74,
+          "145_wic": 55,
+          "145_mrpc": 59,
+          "145_openbook": 75,
+          "144_winogrande": 75,
+          "144_wic": 62,
+          "144_mrpc": 57,
+          "144_openbook": 74,
+          "143_winogrande": 73,
+          "143_wic": 58,
+          "143_mrpc": 60,
+          "143_openbook": 77,
+          "142_piqa": 77,
+          "142_sciq": 75,
+          "142_cola": 65,
+          "142_poem": 53,
+          "141_news": 71,
+          "141_entity": 80,
+          "141_trec": 77,
+          "141_wiki": 74
+        },
+        "invalid": 0,
+        "brier": 0.206177125,
+        "confidence": 0.91031875,
+        "ece10": 0.05394374999999999,
+        "nll": 0.6107630739901372
+      }
+    },
+    "hyp_minus": {
+      "direct": {
+        "pp": -2.3125,
+        "ci95": [
+          -5.3125,
+          0.75
+        ],
+        "wins": 291,
+        "losses": 328,
+        "both": 663,
+        "task_ci95": [
+          -5.0,
+          0.24999999999999992
+        ],
+        "tasks_won": 7,
+        "tasks_lost": 10
+      },
+      "compat": {
+        "pp": -0.5625,
+        "ci95": [
+          -2.9375,
+          1.7515624999999773
+        ],
+        "wins": 186,
+        "losses": 195,
+        "both": 768,
+        "task_ci95": [
+          -2.5,
+          1.6875
+        ],
+        "tasks_won": 6,
+        "tasks_lost": 11
+      },
+      "adapter": {
+        "pp": 0.5,
+        "ci95": [
+          -0.8125,
+          1.8125
+        ],
+        "wins": 61,
+        "losses": 53,
+        "both": 893,
+        "task_ci95": [
+          -1.6875,
+          3.0015624999999773
+        ],
+        "tasks_won": 7,
+        "tasks_lost": 9
+      },
+      "jev": {
+        "pp": -26.0625,
+        "ci95": [
+          -28.75,
+          -23.4375
+        ],
+        "wins": 102,
+        "losses": 519,
+        "both": 852,
+        "task_ci95": [
+          -31.375,
+          -20.75
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 20
+      }
+    }
+  },
+  "probe": {
+    "direct": {
+      "correct": 198,
+      "both_wordings": 69,
+      "both_directions": 75,
+      "all_four": 20,
+      "prompt_flips": 60,
+      "context_flips": 112,
+      "by_task": {
+        "order": {
+          "correct": 25,
+          "all_four": 0
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 42,
+          "all_four": 0
+        },
+        "binding": {
+          "correct": 51,
+          "all_four": 0
+        }
+      }
+    },
+    "compat": {
+      "correct": 160,
+      "both_wordings": 52,
+      "both_directions": 68,
+      "all_four": 21,
+      "prompt_flips": 56,
+      "context_flips": 136,
+      "by_task": {
+        "order": {
+          "correct": 1,
+          "all_four": 0
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 28,
+          "all_four": 0
+        },
+        "binding": {
+          "correct": 51,
+          "all_four": 1
+        }
+      }
+    },
+    "hyp": {
+      "correct": 288,
+      "both_wordings": 128,
+      "both_directions": 139,
+      "all_four": 59,
+      "prompt_flips": 32,
+      "context_flips": 150,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 50,
+          "all_four": 1
+        },
+        "binding": {
+          "correct": 79,
+          "all_four": 19
+        }
+      }
+    }
+  },
+  "transfer": {
+    "direct": {
+      "correct": 302,
+      "both": 120,
+      "flips": 70,
+      "by_task": {
+        "zeroshot/twitter-financial-news-sentiment": {
+          "correct": 142,
+          "both": 66,
+          "original": 72,
+          "alternate": 70
+        },
+        "mteb/amazon_counterfactual": {
+          "correct": 160,
+          "both": 54,
+          "original": 79,
+          "alternate": 81
+        }
+      },
+      "hyp_minus_model_pp": -0.20833333333333334,
+      "ci95": [
+        -6.041666666666666,
+        5.833333333333333
+      ]
+    },
+    "compat": {
+      "correct": 338,
+      "both": 147,
+      "flips": 51,
+      "by_task": {
+        "zeroshot/twitter-financial-news-sentiment": {
+          "correct": 161,
+          "both": 75,
+          "original": 85,
+          "alternate": 76
+        },
+        "mteb/amazon_counterfactual": {
+          "correct": 177,
+          "both": 72,
+          "original": 78,
+          "alternate": 99
+        }
+      },
+      "hyp_minus_model_pp": -7.708333333333333,
+      "ci95": [
+        -13.958333333333332,
+        -1.4583333333333333
+      ]
+    },
+    "compiler": {
+      "correct": 282,
+      "both": 125,
+      "flips": 37,
+      "by_task": {
+        "zeroshot/twitter-financial-news-sentiment": {
+          "correct": 151,
+          "both": 65,
+          "original": 75,
+          "alternate": 76
+        },
+        "mteb/amazon_counterfactual": {
+          "correct": 131,
+          "both": 60,
+          "original": 65,
+          "alternate": 66
+        }
+      },
+      "hyp_minus_model_pp": 3.9583333333333335,
+      "ci95": [
+        -0.6249999999999999,
+        8.541666666666666
+      ]
+    },
+    "hyp": {
+      "correct": 301,
+      "both": 115,
+      "flips": 78,
+      "by_task": {
+        "zeroshot/twitter-financial-news-sentiment": {
+          "correct": 147,
+          "both": 50,
+          "original": 71,
+          "alternate": 76
+        },
+        "mteb/amazon_counterfactual": {
+          "correct": 154,
+          "both": 65,
+          "original": 71,
+          "alternate": 83
+        }
+      },
+      "hyp_minus_model_pp": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

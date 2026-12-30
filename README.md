@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-15.1 · Hypothesis Learning
+
+On 320 synthetic decisions with changed facts and wording, independent
+claim scoring reached **89.38%** versus 61.88% for Nova-15 Direct. Across
+1,920 public choices it fell to **60.36%** versus 64.32% for Nova-15 Direct
+and 85.94% for Jev. The CLI stays unchanged.
+[Study](docs/RAY_V151.md) · [Weights and results](checkpoints/ray-v15.1/)
+
 ### brizolite Ray Nova-15 · Foundation Decision Training
 
 On 320 fresh decisions, checking each answer independently tied Nova-14.5 at
@@ -668,6 +676,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-15.1** | Do rewritten claims transfer across domains? | [Study](docs/RAY_V151.md) · [Scores](checkpoints/ray-v15.1/summary.json) |
 | **Ray Nova-15** | Can independent statement checks improve transfer? | [Study](docs/RAY_V15.md) · [Scores](checkpoints/ray-v15/summary.json) |
 | **Ray Nova-14.5** | Does permutation training reduce answer bias? | [Study](docs/RAY_V145.md) · [Scores](checkpoints/ray-v14.5/summary.json) |
 | **Ray Nova-14.4** | How much progress comes from the decision interface? | [Study](docs/RAY_V144.md) · [Scores](checkpoints/ray-v14.4/summary.json) |

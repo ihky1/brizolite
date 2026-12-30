@@ -1,0 +1,25 @@
+{
+  "base": 596049920,
+  "device": "NVIDIA H100 80GB HBM3",
+  "pairs": 865,
+  "adapter": {
+    "trainable": 1146880,
+    "steps": 542,
+    "seconds": null,
+    "resumed": true
+  },
+  "cache_s": 419.664707093,
+  "compat": {
+    "trainable": 133377,
+    "steps": 2349,
+    "seconds": 2.974706996000009,
+    "initial_T": 1.2523226737976074,
+    "final_T": 1.0253150463104248,
+    "ms": [
+      27.22286349998626,
+      33.18608454996195
+    ]
+  },
+  "seconds": 426.724898608,
+  "peak": 4309287936
+}

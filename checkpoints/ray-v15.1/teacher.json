@@ -1,0 +1,130 @@
+{
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "seconds": 36.539164728,
+  "variants": {
+    "PERSON accepted the offer.": [
+      "PERSON did not accept the offer.",
+      "PERSON did not take the offer."
+    ],
+    "PERSON arrived first.": [
+      "PERSON was the first to arrive.",
+      "PERSON did not arrive late."
+    ],
+    "PERSON arrived last.": [
+      "PERSON arrived very late.",
+      "PERSON got there last."
+    ],
+    "PERSON attended the concert.": [
+      "PERSON did not go to the concert.",
+      "PERSON did not attend the concert."
+    ],
+    "PERSON borrowed the pen.": [
+      "PERSON did not borrow the pen."
+    ],
+    "PERSON caused the delay.": [
+      "PERSON did not cause the delay.",
+      "PERSON didn't cause the delay."
+    ],
+    "PERSON caused the laughter.": [
+      "PERSON did not cause the laughter.",
+      "PERSON didn't cause the laughter."
+    ],
+    "PERSON did not accept the offer.": [
+      "PERSON did not take the offer.",
+      "PERSON didn't accept the offer."
+    ],
+    "PERSON did not attend the concert.": [
+      "PERSON did not go to the concert.",
+      "PERSON didn't go to the concert."
+    ],
+    "PERSON did not go out.": [
+      "PERSON stayed in."
+    ],
+    "PERSON did not sign the form.": [
+      "PERSON didn't sign the form."
+    ],
+    "PERSON gave away the ticket.": [
+      "PERSON did not take the ticket.",
+      "PERSON did not give away the ticket.",
+      "PERSON didn't take the ticket."
+    ],
+    "PERSON got the money.": [
+      "PERSON did not get the money.",
+      "PERSON did not receive the money.",
+      "PERSON received the money."
+    ],
+    "PERSON inspired the other person.": [
+      "PERSON did not inspire the other person.",
+      "PERSON did not motivate the other person."
+    ],
+    "PERSON joined first.": [
+      "PERSON did not join first.",
+      "PERSON didn't join first."
+    ],
+    "PERSON joined last.": [
+      "PERSON did not join last.",
+      "PERSON didn't join last."
+    ],
+    "PERSON laughed.": [
+      "PERSON went laughing."
+    ],
+    "PERSON left first.": [
+      "PERSON did not stay first.",
+      "PERSON did not leave first.",
+      "PERSON didn't leave first.",
+      "PERSON departed first."
+    ],
+    "PERSON left last.": [
+      "PERSON went without leaving last.",
+      "PERSON departed last.",
+      "PERSON went last."
+    ],
+    "PERSON lent the book.": [
+      "PERSON did not lend the book."
+    ],
+    "PERSON owned the pen.": [
+      "PERSON did not own the pen."
+    ],
+    "PERSON paid the money.": [
+      "PERSON did not pay the money.",
+      "PERSON didn't pay the money."
+    ],
+    "PERSON provided help.": [
+      "PERSON did not give help.",
+      "PERSON did not provide help.",
+      "PERSON didn't give help."
+    ],
+    "PERSON received help.": [
+      "PERSON did not get help.",
+      "PERSON did not receive help.",
+      "PERSON didn't get help."
+    ],
+    "PERSON received the book.": [
+      "PERSON did not receive the book.",
+      "PERSON did not get the book."
+    ],
+    "PERSON received the ticket.": [
+      "PERSON did not get the ticket.",
+      "PERSON did not receive the ticket."
+    ],
+    "PERSON signed the form.": [
+      "PERSON did not sign the form.",
+      "PERSON didn't sign the form."
+    ],
+    "PERSON was behind.": [
+      "PERSON was not in front."
+    ],
+    "PERSON was delayed.": [
+      "PERSON was not on time."
+    ],
+    "PERSON was in front.": [
+      "PERSON was not in front."
+    ],
+    "PERSON was inspired.": [
+      "PERSON was not inspired.",
+      "PERSON wasn't inspired."
+    ],
+    "PERSON went out.": []
+  },
+  "pairs": 992
+}
