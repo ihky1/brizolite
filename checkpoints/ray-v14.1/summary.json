@@ -1,0 +1,549 @@
+{
+  "jev": {
+    "total": {
+      "n": 320,
+      "correct": 302,
+      "accuracy": 0.94375,
+      "brier": 0.09353375,
+      "confidence": 0.976,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "Science and technology": 3,
+        "Business": 5,
+        "Sports": 1
+      },
+      "trec": {
+        "Other entity": 1,
+        "Description": 2
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 71,
+        "accuracy": 0.8875,
+        "brier": 0.18502749999999998,
+        "confidence": 0.9481249999999999,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 80,
+        "accuracy": 1.0,
+        "brier": 0.0107325,
+        "confidence": 0.9862500000000001,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 77,
+        "accuracy": 0.9625,
+        "brier": 0.05946999999999999,
+        "confidence": 0.982375,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 74,
+        "accuracy": 0.925,
+        "brier": 0.118905,
+        "confidence": 0.9872500000000001,
+        "chance": 0.5
+      }
+    }
+  },
+  "parent": {
+    "total": {
+      "n": 320,
+      "correct": 231,
+      "accuracy": 0.721875,
+      "brier": 0.38037125987880227,
+      "confidence": 0.6624243389678941,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "World news": 4,
+        "Business": 28,
+        "Sports": 1
+      },
+      "trec": {
+        "Number or date": 10,
+        "Other entity": 10,
+        "Description": 12,
+        "Person or group": 3
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 47,
+        "accuracy": 0.5875,
+        "brier": 0.5462073496680752,
+        "confidence": 0.5427564353629828,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 73,
+        "accuracy": 0.9125,
+        "brier": 0.14099356927826623,
+        "confidence": 0.8172441539599481,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 45,
+        "accuracy": 0.5625,
+        "brier": 0.5961062451314639,
+        "confidence": 0.49510762518258356,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 66,
+        "accuracy": 0.825,
+        "brier": 0.23817787543740382,
+        "confidence": 0.7945891413660617,
+        "chance": 0.5
+      }
+    },
+    "original": {
+      "correct": 523,
+      "accuracy": 0.8171875,
+      "brier": 0.12931935196509617,
+      "by_task": {
+        "bank": 0.93125,
+        "boolq": 0.76875,
+        "rte": 0.75,
+        "science": 0.81875
+      },
+      "bank_both": 0.8625,
+      "science_both": 0.6625
+    },
+    "rewrites": {
+      "correct": 372,
+      "accuracy": 0.58125,
+      "brier": 0.27548028610903963,
+      "by_task": {
+        "bank": 0.60625,
+        "boolq": 0.55,
+        "paws": 0.55625,
+        "sst": 0.6125
+      },
+      "exact_4": 27,
+      "paired": 0.46875
+    }
+  },
+  "visible": {
+    "total": {
+      "n": 320,
+      "correct": 223,
+      "accuracy": 0.696875,
+      "brier": 0.4829556320662246,
+      "confidence": 0.5113677772780691,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "World news": 11,
+        "Business": 14,
+        "Science and technology": 2,
+        "Sports": 2
+      },
+      "trec": {
+        "Description": 19,
+        "Other entity": 8,
+        "Person or group": 2,
+        "Location": 5,
+        "Number or date": 2
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 51,
+        "accuracy": 0.6375,
+        "brier": 0.6096653215731835,
+        "confidence": 0.38603096670495474,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 69,
+        "accuracy": 0.8625,
+        "brier": 0.30526861044815545,
+        "confidence": 0.594141338496865,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 44,
+        "accuracy": 0.55,
+        "brier": 0.6576289015224469,
+        "confidence": 0.3616038860512779,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 59,
+        "accuracy": 0.7375,
+        "brier": 0.3592596947211126,
+        "confidence": 0.7036949178591791,
+        "chance": 0.5
+      }
+    },
+    "original": {
+      "correct": 523,
+      "accuracy": 0.8171875,
+      "brier": 0.1293421467927356,
+      "by_task": {
+        "bank": 0.93125,
+        "boolq": 0.76875,
+        "rte": 0.75,
+        "science": 0.81875
+      },
+      "bank_both": 0.8625,
+      "science_both": 0.6625
+    },
+    "rewrites": {
+      "correct": 370,
+      "accuracy": 0.578125,
+      "brier": 0.27553585075621767,
+      "by_task": {
+        "bank": 0.60625,
+        "boolq": 0.55,
+        "paws": 0.55625,
+        "sst": 0.6
+      },
+      "exact_4": 26,
+      "paired": 0.465625
+    }
+  },
+  "single": {
+    "total": {
+      "n": 320,
+      "correct": 232,
+      "accuracy": 0.725,
+      "brier": 0.3697575179207234,
+      "confidence": 0.7234630796209348,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "World news": 5,
+        "Business": 16,
+        "Sports": 3,
+        "Science and technology": 1
+      },
+      "trec": {
+        "Other entity": 20,
+        "Description": 15,
+        "Person or group": 1,
+        "Number or date": 4
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 55,
+        "accuracy": 0.6875,
+        "brier": 0.43537329228041177,
+        "confidence": 0.62470592607761,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 72,
+        "accuracy": 0.9,
+        "brier": 0.11846207805353215,
+        "confidence": 0.8917914046293658,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 40,
+        "accuracy": 0.5,
+        "brier": 0.6332880757220425,
+        "confidence": 0.5595534617684315,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 65,
+        "accuracy": 0.8125,
+        "brier": 0.2919066256269073,
+        "confidence": 0.817801526008332,
+        "chance": 0.5
+      }
+    },
+    "original": {
+      "correct": 506,
+      "accuracy": 0.790625,
+      "brier": 0.14340880517633342,
+      "by_task": {
+        "bank": 0.9,
+        "boolq": 0.75,
+        "rte": 0.75,
+        "science": 0.7625
+      },
+      "bank_both": 0.8,
+      "science_both": 0.55
+    },
+    "rewrites": {
+      "correct": 380,
+      "accuracy": 0.59375,
+      "brier": 0.28512311764079845,
+      "by_task": {
+        "bank": 0.5875,
+        "boolq": 0.56875,
+        "paws": 0.58125,
+        "sst": 0.6375
+      },
+      "exact_4": 28,
+      "paired": 0.475
+    }
+  },
+  "list": {
+    "total": {
+      "n": 320,
+      "correct": 220,
+      "accuracy": 0.6875,
+      "brier": 0.42881952194658474,
+      "confidence": 0.6975023615823746,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "World news": 19,
+        "Business": 11,
+        "Sports": 1,
+        "Science and technology": 1
+      },
+      "trec": {
+        "Description": 27,
+        "Location": 3,
+        "Other entity": 5,
+        "Number or date": 1
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 48,
+        "accuracy": 0.6,
+        "brier": 0.5585867739762508,
+        "confidence": 0.6200631738806609,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 71,
+        "accuracy": 0.8875,
+        "brier": 0.14739552210527343,
+        "confidence": 0.8628473988680065,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 44,
+        "accuracy": 0.55,
+        "brier": 0.6544766941267259,
+        "confidence": 0.5704924917016839,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 57,
+        "accuracy": 0.7125,
+        "brier": 0.35481909757808866,
+        "confidence": 0.7366063818791468,
+        "chance": 0.5
+      }
+    },
+    "original": {
+      "correct": 513,
+      "accuracy": 0.8015625,
+      "brier": 0.14441003324206714,
+      "by_task": {
+        "bank": 0.90625,
+        "boolq": 0.76875,
+        "rte": 0.74375,
+        "science": 0.7875
+      },
+      "bank_both": 0.8125,
+      "science_both": 0.5875
+    },
+    "rewrites": {
+      "correct": 385,
+      "accuracy": 0.6015625,
+      "brier": 0.27424246370486044,
+      "by_task": {
+        "bank": 0.575,
+        "boolq": 0.575,
+        "paws": 0.59375,
+        "sst": 0.6625
+      },
+      "exact_4": 37,
+      "paired": 0.49375
+    }
+  },
+  "combined": {
+    "total": {
+      "n": 320,
+      "correct": 225,
+      "accuracy": 0.703125,
+      "brier": 0.42937543153128505,
+      "confidence": 0.6983382586770549,
+      "chance": 0.2916666666666667
+    },
+    "wrong_labels": {
+      "news": {
+        "World news": 17,
+        "Business": 11,
+        "Sports": 1,
+        "Science and technology": 1
+      },
+      "trec": {
+        "Description": 27,
+        "Location": 3,
+        "Other entity": 4,
+        "Number or date": 1
+      }
+    },
+    "tasks": {
+      "news": {
+        "n": 80,
+        "correct": 50,
+        "accuracy": 0.625,
+        "brier": 0.5589797360325258,
+        "confidence": 0.6204104907901575,
+        "chance": 0.25
+      },
+      "entity": {
+        "n": 80,
+        "correct": 72,
+        "accuracy": 0.9,
+        "brier": 0.1503333551658807,
+        "confidence": 0.8620303905256146,
+        "chance": 0.25
+      },
+      "trec": {
+        "n": 80,
+        "correct": 45,
+        "accuracy": 0.5625,
+        "brier": 0.6528696072804047,
+        "confidence": 0.5714619690122157,
+        "chance": 0.16666666666666669
+      },
+      "wiki": {
+        "n": 80,
+        "correct": 58,
+        "accuracy": 0.725,
+        "brier": 0.35531902764632883,
+        "confidence": 0.7394501843802321,
+        "chance": 0.5
+      }
+    },
+    "original": {
+      "correct": 514,
+      "accuracy": 0.803125,
+      "brier": 0.14368906161099493,
+      "by_task": {
+        "bank": 0.9125,
+        "boolq": 0.775,
+        "rte": 0.7375,
+        "science": 0.7875
+      },
+      "bank_both": 0.825,
+      "science_both": 0.5875
+    },
+    "rewrites": {
+      "correct": 383,
+      "accuracy": 0.5984375,
+      "brier": 0.2752501579155722,
+      "by_task": {
+        "bank": 0.5625,
+        "boolq": 0.58125,
+        "paws": 0.5875,
+        "sst": 0.6625
+      },
+      "exact_4": 36,
+      "paired": 0.4875
+    }
+  },
+  "effects": {
+    "combined-parent": {
+      "pp": -1.875,
+      "ci95": [
+        -6.5625,
+        3.125
+      ],
+      "wins": 30,
+      "losses": 36,
+      "both": 195
+    },
+    "combined-jev": {
+      "pp": -24.0625,
+      "ci95": [
+        -29.0625,
+        -18.75
+      ],
+      "wins": 9,
+      "losses": 86,
+      "both": 216
+    },
+    "combined-list": {
+      "pp": 1.5625,
+      "ci95": [
+        -0.3125,
+        3.4375
+      ],
+      "wins": 7,
+      "losses": 2,
+      "both": 218
+    },
+    "list-single": {
+      "pp": -3.75,
+      "ci95": [
+        -8.75,
+        1.25
+      ],
+      "wins": 30,
+      "losses": 42,
+      "both": 190
+    },
+    "visible-parent": {
+      "pp": -2.5,
+      "ci95": [
+        -7.5,
+        2.5
+      ],
+      "wins": 30,
+      "losses": 38,
+      "both": 193
+    },
+    "combined-visible": {
+      "pp": 0.625,
+      "ci95": [
+        -2.8125,
+        4.0625
+      ],
+      "wins": 18,
+      "losses": 16,
+      "both": 207
+    },
+    "single-parent": {
+      "pp": 0.3125,
+      "ci95": [
+        -3.4375,
+        3.75
+      ],
+      "wins": 18,
+      "losses": 17,
+      "both": 214
+    }
+  }
+}
