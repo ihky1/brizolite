@@ -1,0 +1,45 @@
+{
+  "splits": [
+    17103,
+    4984,
+    2489,
+    2560
+  ],
+  "counts": [
+    {
+      "public": 11322,
+      "cause": 1428,
+      "binding": 1471,
+      "negation": 1473,
+      "order": 1409
+    },
+    {
+      "public": 3390,
+      "binding": 389,
+      "order": 434,
+      "negation": 388,
+      "cause": 383
+    },
+    {
+      "public": 1672,
+      "cause": 237,
+      "binding": 188,
+      "order": 205,
+      "negation": 187
+    }
+  ],
+  "rules": {
+    "0": 17965,
+    "2": 5634,
+    "1": 2881,
+    "3": 175,
+    "4": 481
+  },
+  "sequences": 119017,
+  "tokens": 8536518,
+  "hashes": {
+    "meta.json": "4b0091361cf5d697c26a5e79fb4698c73f5ec8ac0e275b6ad33fa76480592d9b",
+    "ids.bin": "74c108c1fbfdbcdb078d8ac276519c5df695900607881bf0c87a5d228ed60b26"
+  },
+  "rows_sha256": "efb9e7d44163f6d331ebda53501b33712428f8bb8b4caa447bd2063e298a8533"
+}

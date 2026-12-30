@@ -1,0 +1,41 @@
+{
+  "digest": "1211302ec393e92e3bbc9557c121618dc677fb1f9a03bd0834d24f7af83589b6",
+  "sources": {
+    "movie": {
+      "repo": "cornell-movie-review-data/rotten_tomatoes",
+      "revision": "aa13bc287fa6fcab6daf52f0dfb9994269ffea28",
+      "license": [
+        "unknown"
+      ],
+      "file": "test.parquet",
+      "sha256": "5427a2b59d1b9bed1ea5cc3f963843bd13ea7443f32d27e74a957a3d181cc545"
+    },
+    "paws": {
+      "repo": "google-research-datasets/paws",
+      "revision": "161ece9501cf0a11f3e48bd356eaa82de46d6a09",
+      "license": [
+        "other"
+      ],
+      "file": "labeled_final/test-00000-of-00001.parquet",
+      "sha256": "ae342ff12bb84b84b95f468abf5db6cb7c7bd578271299fe9c99be75b8132f4d"
+    },
+    "emotion": {
+      "repo": "dair-ai/emotion",
+      "revision": "cab853a1dbdf4c42c2b3ef2173804746df8825fe",
+      "license": [
+        "other"
+      ],
+      "file": "split/test-00000-of-00001.parquet",
+      "sha256": "6f8407fa1ca9c310f55781f082ed73812f6551e8dda2c61973123a121869245b"
+    },
+    "intent2": {
+      "repo": "clinc/clinc_oos",
+      "revision": "155b9c710419136e17307b80d0a13e68cd46b4ec",
+      "license": [
+        "cc-by-3.0"
+      ],
+      "file": "imbalanced/test-00000-of-00001.parquet",
+      "sha256": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102"
+    }
+  }
+}

@@ -43,6 +43,13 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-15.2 · Semantic Preservation
+
+On 320 new public decisions the learned router scored **75.31%**, Nova-15
+Direct **75.63%** and Jev **86.56%**. The disagreement filter blocked
+124 valid corrections on the synthetic role-swap test. The CLI stays unchanged.
+[Study](docs/RAY_V152.md) · [Weights and results](checkpoints/ray-v15.2/)
+
 ### brizolite Ray Nova-15.1 · Hypothesis Learning
 
 On 320 synthetic decisions with changed facts and wording, independent
@@ -676,6 +683,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-15.2** | Can a learned mixture preserve semantic transfer? | [Study](docs/RAY_V152.md) · [Scores](checkpoints/ray-v15.2/summary.json) |
 | **Ray Nova-15.1** | Do rewritten claims transfer across domains? | [Study](docs/RAY_V151.md) · [Scores](checkpoints/ray-v15.1/summary.json) |
 | **Ray Nova-15** | Can independent statement checks improve transfer? | [Study](docs/RAY_V15.md) · [Scores](checkpoints/ray-v15/summary.json) |
 | **Ray Nova-14.5** | Does permutation training reduce answer bias? | [Study](docs/RAY_V145.md) · [Scores](checkpoints/ray-v14.5/summary.json) |
