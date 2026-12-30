@@ -190,4 +190,4 @@ done
 HF_HUB_OFFLINE=1 python -m experiments.latency62
 ```
 
-[Ваги й метрики](../checkpoints/nano-v6.2/) · [Швидкість](../README.md#response-time) · [Inspector](http://127.0.0.1:8765/#v62)
+[Ваги й метрики](../checkpoints/nano-v6.2/) · [Швидкість](NANO_COMPARISONS.md#response-time) · [Inspector](http://127.0.0.1:8765/#v62)

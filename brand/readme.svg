@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
-<title>brizolite Nano · System 1 · 17M</title>
+<title>brizolite · Ray and Prism</title>
 <rect width="720" height="480" fill="#030212"/>
 <g font-family="monospace" font-size="17" letter-spacing="2">
-<text x="64" y="72" fill="#CCFF21">NANO   /   17M</text>
-<text x="656" y="72" fill="#b3b0cf" text-anchor="end">SYSTEM 1</text>
+<text x="64" y="72" fill="#CCFF21">RAY   /   PRISM</text>
+<text x="656" y="72" fill="#b3b0cf" text-anchor="end">LOCAL AI</text>
 </g>
 <g transform="translate(60 143) scale(1.58)">
 
@@ -35,5 +35,5 @@
 </g>
 
 </g>
-<text x="64" y="408" fill="#d7ccff" font-family="Helvetica,Arial,sans-serif" font-size="32" letter-spacing="-1">One pass. Many answers.</text>
+<text x="64" y="408" fill="#d7ccff" font-family="Helvetica,Arial,sans-serif" font-size="32" letter-spacing="-1">Decisions and predictions</text>
 </svg>

@@ -1,11 +1,11 @@
-# How to maintain the README comparison
+# Benchmark and reporting conventions
 
 ## Release checklist
 
 1. Before training, name the primary metric, freeze task families and split IDs, and record the control, budget and seed list. Record the input format, license, checkpoint revision, data digest and runnable commands in the release report.
-2. Keep the CLI default explicit and separate from the newest experiment. Add a row in Experiments and a short finding with a regression or limitation. Link weights, report and Inspector. Keep historical rows intact.
+2. Keep the CLI default explicit and separate from the newest experiment. Link the report from the relevant family in the [research index](RESEARCH.md). Include weights, any Inspector support and limitations in the report.
 3. Re-evaluate the previous checkpoint and controls with the same scorer. Add a column only when every row can be measured consistently. Start a new table for changed splits or metrics. Use “unmeasured” for missing values. Report changes in percentage points before rounding.
-4. Keep a compact current scorecard in README. Put per-seed results, per-family results, uncertainty, calibration and timing details in the report. Record failed trials. Promotion requires a clear primary gain and review of regressions, latency and calibration.
+4. Keep scorecards, comparisons, per-seed results, uncertainty, calibration and timing details in the model report. Keep the root README free of experiment updates. Record failed trials. Promotion requires a clear primary gain and review of regressions, latency and calibration.
 5. Label exploratory results when a test informed model selection. Rotate in fresh families for confirmatory runs. Verify CLI and Inspector predictions, run the structural checks and freeze all published artifacts.
 
 ## Required panels
@@ -22,6 +22,6 @@ Use seeds 17, 29 and 43 for Nano. Pair changes by scenario, keep paraphrases and
 
 ## External reference policy
 
-The [README roster](../README.md#how-nano-compares-with-other-system-1-approaches) prioritizes task fit and reproducibility. It is not a popularity ranking. Check primary sources at each release. Record model ID and revision, server version, quantization, prompt adapter, answer order, unsupported items and errors. Distinguish open code from open weights and check individual licenses. Report zero-shot and fine-tuned results separately.
+The [reference roster](NANO_COMPARISONS.md#reference-systems) prioritizes task fit and reproducibility. It is not a popularity ranking. Check primary sources at each release. Record model ID and revision, server version, quantization, prompt adapter, answer order, unsupported items and errors. Distinguish open code from open weights and check individual licenses. Report zero-shot and fine-tuned results separately.
 
 Use Jev as a hosted reference. Identify OpenJev by both server revision and its specific backend. Start local decision comparisons with d1-2B and JevK5, then Clef-Flash and pplx-decider when resources permit. Keep GLiClass and NLI as adjacent baselines for supported tasks. Use identical public inputs and the same split, with no test tuning. Do not copy vendor scores into measured tables or compare hosted time to local time as a speed ratio. Do not send private inputs to external APIs.
