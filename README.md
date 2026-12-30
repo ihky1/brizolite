@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-14 · Universal Decision Foundation
+
+One Qwen3-0.6B scorer handles standalone questions and variable option sets.
+On 670 decisions across eight held families, relative training reached **26.88%**
+macro accuracy, versus 27.46% for the parent and 28.42% for uniform choice.
+The familiar binary panel still reached 81.56%. Research only.
+[Study](docs/RAY_V14.md) · [Weights and results](checkpoints/ray-v14/)
+
 ### brizolite Ray Nova-13 · Factorized Semantic Reasoning
 
 The hybrid solved **14/160** complete groups on fresh public contexts,
@@ -613,6 +621,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-14** | Does relative scoring transfer to unseen decision families? | [Study](docs/RAY_V14.md) · [Scores](checkpoints/ray-v14/summary.json) |
 | **Ray Nova-13** | Does separate encoding of facts and criteria improve transfer? | [Study](docs/RAY_V13.md) · [Scores](checkpoints/ray-v13/summary.json) |
 | **Ray Nova-12.7** | Can Ray preserve answers while recognizing opposite meanings? | [Study](docs/RAY_V127.md) · [Scores](checkpoints/ray-v12.7/summary.json) |
 | **Ray Nova-12.6** | Can Ray select skills from text alone? | [Study](docs/RAY_V126.md) · [Scores](checkpoints/ray-v12.6/summary.json) |

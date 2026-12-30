@@ -1,0 +1,422 @@
+{
+  "jev": {
+    "original": {
+      "correct": 552,
+      "accuracy": 0.8625,
+      "brier": 0.100705,
+      "by_task": {
+        "bank": 0.9,
+        "boolq": 0.91875,
+        "rte": 0.9125,
+        "science": 0.71875
+      },
+      "bank_both": 0.8125,
+      "science_both": 0.45
+    },
+    "rewrites": {
+      "correct": 549,
+      "accuracy": 0.8578125,
+      "brier": 0.10293890624999999,
+      "by_task": {
+        "bank": 0.76875,
+        "boolq": 0.89375,
+        "paws": 0.85625,
+        "sst": 0.9125
+      },
+      "exact_4": 120,
+      "paired": 0.81875
+    }
+  },
+  "parent": {
+    "transfer": {
+      "by_task": {
+        "ring": {
+          "n": 95,
+          "correct": 18,
+          "accuracy": 0.18947368421052632,
+          "chance": 0.19999999999999993,
+          "brier": 0.7924959902548133,
+          "ties": 0,
+          "confidence": 0.2806314053601171
+        },
+        "two_hops": {
+          "n": 95,
+          "correct": 9,
+          "accuracy": 0.09473684210526316,
+          "chance": 0.25,
+          "brier": 0.8845820733789798,
+          "ties": 0,
+          "confidence": 0.4306843602684516
+        },
+        "date_understanding": {
+          "n": 80,
+          "correct": 21,
+          "accuracy": 0.2625,
+          "chance": 0.17375000000000002,
+          "brier": 0.8027143582152119,
+          "ties": 0,
+          "confidence": 0.26246725583210806
+        },
+        "logical_deduction": {
+          "n": 80,
+          "correct": 35,
+          "accuracy": 0.4375,
+          "chance": 0.19999999999999998,
+          "brier": 0.6212964115476478,
+          "ties": 0,
+          "confidence": 0.430277284020789
+        },
+        "navigate": {
+          "n": 80,
+          "correct": 44,
+          "accuracy": 0.55,
+          "chance": 0.5,
+          "brier": 0.6718889745962728,
+          "ties": 0,
+          "confidence": 0.8386044207003176
+        },
+        "ruin_names": {
+          "n": 80,
+          "correct": 8,
+          "accuracy": 0.1,
+          "chance": 0.25,
+          "brier": 0.9269211536964235,
+          "ties": 0,
+          "confidence": 0.39412241844487667
+        },
+        "snarks": {
+          "n": 80,
+          "correct": 35,
+          "accuracy": 0.4375,
+          "chance": 0.5,
+          "brier": 0.6476602102970722,
+          "ties": 0,
+          "confidence": 0.7191057566554256
+        },
+        "tracking_shuffled_objects": {
+          "n": 80,
+          "correct": 10,
+          "accuracy": 0.125,
+          "chance": 0.19999999999999998,
+          "brier": 1.0176656542720723,
+          "ties": 0,
+          "confidence": 0.45894442895405285
+        }
+      },
+      "macro": {
+        "accuracy": 0.2745888157894737,
+        "chance": 0.28421874999999996,
+        "brier": 0.7956531032823118,
+        "confidence": 0.4768546662795173
+      }
+    },
+    "original": {
+      "correct": 523,
+      "accuracy": 0.8171875,
+      "brier": 0.13145995395711224,
+      "by_task": {
+        "bank": 0.90625,
+        "boolq": 0.775,
+        "rte": 0.76875,
+        "science": 0.81875
+      },
+      "bank_both": 0.8125,
+      "science_both": 0.6625
+    },
+    "rewrites": {
+      "correct": 379,
+      "accuracy": 0.5921875,
+      "brier": 0.26609637414054715,
+      "by_task": {
+        "bank": 0.6,
+        "boolq": 0.56875,
+        "paws": 0.6125,
+        "sst": 0.5875
+      },
+      "exact_4": 36,
+      "paired": 0.50625
+    }
+  },
+  "independent": {
+    "transfer": {
+      "by_task": {
+        "ring": {
+          "n": 95,
+          "correct": 15,
+          "accuracy": 0.15789473684210525,
+          "chance": 0.19999999999999993,
+          "brier": 0.7933992432963007,
+          "ties": 0,
+          "confidence": 0.2916306199241655
+        },
+        "two_hops": {
+          "n": 95,
+          "correct": 6,
+          "accuracy": 0.06315789473684211,
+          "chance": 0.25,
+          "brier": 0.9306000106159685,
+          "ties": 0,
+          "confidence": 0.42331089598749866
+        },
+        "date_understanding": {
+          "n": 80,
+          "correct": 23,
+          "accuracy": 0.2875,
+          "chance": 0.17375000000000002,
+          "brier": 0.7724599019584495,
+          "ties": 0,
+          "confidence": 0.2456238049216833
+        },
+        "logical_deduction": {
+          "n": 80,
+          "correct": 38,
+          "accuracy": 0.475,
+          "chance": 0.19999999999999998,
+          "brier": 0.5971224552111616,
+          "ties": 0,
+          "confidence": 0.44940963509136067
+        },
+        "navigate": {
+          "n": 80,
+          "correct": 37,
+          "accuracy": 0.4625,
+          "chance": 0.5,
+          "brier": 0.5569428718675977,
+          "ties": 0,
+          "confidence": 0.6383045653620761
+        },
+        "ruin_names": {
+          "n": 80,
+          "correct": 13,
+          "accuracy": 0.1625,
+          "chance": 0.25,
+          "brier": 0.8970833475812146,
+          "ties": 0,
+          "confidence": 0.3564954748862057
+        },
+        "snarks": {
+          "n": 80,
+          "correct": 37,
+          "accuracy": 0.4625,
+          "chance": 0.5,
+          "brier": 0.5835863633334729,
+          "ties": 0,
+          "confidence": 0.6420349125433751
+        },
+        "tracking_shuffled_objects": {
+          "n": 80,
+          "correct": 7,
+          "accuracy": 0.0875,
+          "chance": 0.19999999999999998,
+          "brier": 1.10659666458205,
+          "ties": 0,
+          "confidence": 0.5223858281322293
+        }
+      },
+      "macro": {
+        "accuracy": 0.26981907894736845,
+        "chance": 0.28421874999999996,
+        "brier": 0.779723857305777,
+        "confidence": 0.4461494671060743
+      }
+    },
+    "original": {
+      "correct": 525,
+      "accuracy": 0.8203125,
+      "brier": 0.1287593257784439,
+      "by_task": {
+        "bank": 0.91875,
+        "boolq": 0.7625,
+        "rte": 0.78125,
+        "science": 0.81875
+      },
+      "bank_both": 0.8375,
+      "science_both": 0.6625
+    },
+    "rewrites": {
+      "correct": 386,
+      "accuracy": 0.603125,
+      "brier": 0.2647662208241516,
+      "by_task": {
+        "bank": 0.60625,
+        "boolq": 0.58125,
+        "paws": 0.60625,
+        "sst": 0.61875
+      },
+      "exact_4": 45,
+      "paired": 0.51875
+    }
+  },
+  "relative": {
+    "transfer": {
+      "by_task": {
+        "ring": {
+          "n": 95,
+          "correct": 19,
+          "accuracy": 0.2,
+          "chance": 0.19999999999999993,
+          "brier": 0.8535948270690278,
+          "ties": 0,
+          "confidence": 0.3667275450508491
+        },
+        "two_hops": {
+          "n": 95,
+          "correct": 6,
+          "accuracy": 0.06315789473684211,
+          "chance": 0.25,
+          "brier": 1.0023206013131407,
+          "ties": 0,
+          "confidence": 0.477406319181538
+        },
+        "date_understanding": {
+          "n": 80,
+          "correct": 26,
+          "accuracy": 0.325,
+          "chance": 0.17375000000000002,
+          "brier": 0.7677694715208583,
+          "ties": 0,
+          "confidence": 0.2796185939135658
+        },
+        "logical_deduction": {
+          "n": 80,
+          "correct": 32,
+          "accuracy": 0.4,
+          "chance": 0.19999999999999998,
+          "brier": 0.6283979995583799,
+          "ties": 0,
+          "confidence": 0.4510805962185659
+        },
+        "navigate": {
+          "n": 80,
+          "correct": 42,
+          "accuracy": 0.525,
+          "chance": 0.5,
+          "brier": 0.5944389780026552,
+          "ties": 0,
+          "confidence": 0.6895788952205762
+        },
+        "ruin_names": {
+          "n": 80,
+          "correct": 12,
+          "accuracy": 0.15,
+          "chance": 0.25,
+          "brier": 0.8752722568281748,
+          "ties": 0,
+          "confidence": 0.36908371819080754
+        },
+        "snarks": {
+          "n": 80,
+          "correct": 36,
+          "accuracy": 0.45,
+          "chance": 0.5,
+          "brier": 0.5822659846100462,
+          "ties": 0,
+          "confidence": 0.6115553857192886
+        },
+        "tracking_shuffled_objects": {
+          "n": 80,
+          "correct": 3,
+          "accuracy": 0.0375,
+          "chance": 0.19999999999999998,
+          "brier": 1.174780613716592,
+          "ties": 0,
+          "confidence": 0.5591696076628014
+        }
+      },
+      "macro": {
+        "accuracy": 0.2688322368421053,
+        "chance": 0.28421874999999996,
+        "brier": 0.8098550915773594,
+        "confidence": 0.4755275826447491
+      }
+    },
+    "original": {
+      "correct": 522,
+      "accuracy": 0.815625,
+      "brier": 0.12927973179017843,
+      "by_task": {
+        "bank": 0.93125,
+        "boolq": 0.76875,
+        "rte": 0.74375,
+        "science": 0.81875
+      },
+      "bank_both": 0.8625,
+      "science_both": 0.6625
+    },
+    "rewrites": {
+      "correct": 373,
+      "accuracy": 0.5828125,
+      "brier": 0.27542120253012836,
+      "by_task": {
+        "bank": 0.6125,
+        "boolq": 0.55,
+        "paws": 0.5625,
+        "sst": 0.60625
+      },
+      "exact_4": 27,
+      "paired": 0.46875
+    }
+  },
+  "paired_pp": {
+    "parent": {
+      "mean": -0.575657894736842,
+      "ci95": [
+        -3.75,
+        2.6568667763157805
+      ]
+    },
+    "independent": {
+      "mean": -0.09868421052631471,
+      "ci95": [
+        -3.1249999999999987,
+        2.829975328947356
+      ]
+    },
+    "original": {
+      "parent": {
+        "mean": -0.15625,
+        "ci95": [
+          -1.71875,
+          1.40625
+        ]
+      },
+      "independent": {
+        "mean": -0.46875,
+        "ci95": [
+          -1.875,
+          0.9375
+        ]
+      },
+      "jev": {
+        "mean": -4.6875,
+        "ci95": [
+          -7.96875,
+          -1.25
+        ]
+      }
+    },
+    "rewrites": {
+      "parent": {
+        "mean": -0.9375,
+        "ci95": [
+          -3.4375,
+          1.5625
+        ]
+      },
+      "independent": {
+        "mean": -2.03125,
+        "ci95": [
+          -4.375,
+          0.46875
+        ]
+      },
+      "jev": {
+        "mean": -27.5,
+        "ci95": [
+          -33.28125,
+          -21.5625
+        ]
+      }
+    }
+  }
+}

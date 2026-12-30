@@ -1,0 +1,47 @@
+{
+  "parent": {
+    "ring": {
+      "offset_from_target_3": 15,
+      "offset_from_target_1": 23,
+      "offset_from_target_4": 19,
+      "offset_from_target_2": 20,
+      "offset_from_target_0": 18
+    },
+    "two_hops": {
+      "dead_end": 66,
+      "first_step": 15,
+      "incoming": 5,
+      "correct": 9
+    }
+  },
+  "independent": {
+    "ring": {
+      "offset_from_target_3": 21,
+      "offset_from_target_0": 15,
+      "offset_from_target_1": 22,
+      "offset_from_target_2": 15,
+      "offset_from_target_4": 22
+    },
+    "two_hops": {
+      "dead_end": 74,
+      "correct": 6,
+      "first_step": 12,
+      "incoming": 3
+    }
+  },
+  "relative": {
+    "ring": {
+      "offset_from_target_3": 22,
+      "offset_from_target_1": 17,
+      "offset_from_target_2": 19,
+      "offset_from_target_0": 19,
+      "offset_from_target_4": 18
+    },
+    "two_hops": {
+      "correct": 6,
+      "first_step": 25,
+      "dead_end": 60,
+      "incoming": 4
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "counts": {
+    "ring": 95,
+    "two_hops": 95,
+    "date_understanding": 80,
+    "logical_deduction": 80,
+    "navigate": 80,
+    "ruin_names": 80,
+    "snarks": 80,
+    "tracking_shuffled_objects": 80,
+    "anachronisms": 72,
+    "analytic_entailment": 54,
+    "causal_judgment": 42,
+    "cause_and_effect": 72,
+    "conceptual_combinations": 72,
+    "disambiguation_qa": 72,
+    "english_proverbs": 16,
+    "entailed_polarity": 72,
+    "epistemic_reasoning": 72,
+    "evaluating_information_essentiality": 17,
+    "fact_checker": 72,
+    "fantasy_reasoning": 72,
+    "formal_fallacies_syllogisms_negation": 72,
+    "goal_step_wikihow": 72,
+    "implicatures": 72,
+    "known_unknowns": 30,
+    "logical_args": 3,
+    "logical_fallacy_detection": 72,
+    "sentence_ambiguity": 44,
+    "sports_understanding": 72,
+    "understanding_fables": 14,
+    "stanfordnlp/snli": 72,
+    "rajpurkar/squad_v2": 72,
+    "allenai/ai2_arc": 72,
+    "tau/commonsense_qa": 72,
+    "allenai/quartz": 72,
+    "abstract_narrative_understanding": 72,
+    "jinaai/negation-dataset": 72,
+    "priority": 2304
+  },
+  "rejected": {
+    "ring": 1,
+    "two_hops": 1,
+    "logical_deduction": 42,
+    "causal_judgment": 110,
+    "evaluating_information_essentiality": 35,
+    "logical_args": 13,
+    "salient_translation_error_detection": 600,
+    "understanding_fables": 138,
+    "rajpurkar/squad_v2": 276,
+    "abstract_narrative_understanding": 4
+  },
+  "held": [
+    "date_understanding",
+    "logical_deduction",
+    "navigate",
+    "ring",
+    "ruin_names",
+    "snarks",
+    "tracking_shuffled_objects",
+    "two_hops"
+  ],
+  "manifest": {
+    "blind": {
+      "rows": 4038,
+      "tokens_sha256": "7b25b12bc344c23dfbd22e662cf1eb1868eee6c192c3d07273bb26b746334409"
+    },
+    "2": {
+      "rows": 3336,
+      "tokens_sha256": "9b890e3d9a539cf56ae7a615560423ecc244a6d9ac8de89b618cc861295ff78c",
+      "labels_sha256": "fd700ba7c52ed4d3bf78b86c2392f85cf30bd4e08addeef9819f6eb7f992a629"
+    },
+    "4": {
+      "rows": 3180,
+      "tokens_sha256": "0c6351f1be035433cdbc16c2d5e79e98471eda4e96d0c06ef1cdfcab5db680f6",
+      "labels_sha256": "738316692ed641e3486c94edb982f77c718b6a780954833544cefb57dd50e0af"
+    },
+    "3": {
+      "rows": 2217,
+      "tokens_sha256": "d2e60641759a12dbfb55347f635e06fb0dc340ed16b526f8f4e970c6889fb00e",
+      "labels_sha256": "7044061587f188a5697430d670023fecd72790534bd719f497f146a891ebd8b8"
+    },
+    "5": {
+      "rows": 3810,
+      "tokens_sha256": "478a216f79bf458b4c0d20cf45202118ee80e07a2e93d9a3b61ea1e296ffc8ac",
+      "labels_sha256": "a0246bbe1427790a4e7475682dcf034d85566ac82aa4861db4cc461a31e8b70e"
+    },
+    "1": {
+      "rows": 3072,
+      "tokens_sha256": "f5ef0a5e07f7e2b3626c0b1d60fd325b5c7b5928e77f0b375a274cb3dea8d237",
+      "labels_sha256": "d3c5b7c4b306a8f42fbf6777756cc2aa8e6777609cf7ffa192bd3fb8f481aae9"
+    }
+  },
+  "frozen": {
+    "docs/RAY_TASKS.json": "cc128d9860beadeb6ad9fccb7cd2383d07cf2c05dac2f515eab109f1aa0c86a5",
+    "docs/RAY_TRAIN.json": "8dabeb17b4c2c07c385dfac7ac6cc58778ab3e1cd966655a6477b2336054b358",
+    "checkpoints/ray-v12.6/supervised.safetensors": "9171591ab9ce7006ec4a755cfb15d35404fb773aab501f35dd2ed669cb1b1234",
+    "checkpoints/ray-v12.5/jev.json": "d7cd30beb741abccbc5747951af255454247ccc5ac361cc5557535dba9e4c003",
+    "checkpoints/ray-v13/jev.json": "4fe70fb25c81f8385cd666fd6b0cd8a8fa1c7dee17f39817a5e9c3ad90de8f9b",
+    "runs/ray125/local.json": "42b8886ac3147208cdb130d0a554381040bc45ea76acd083ebcf6ce89d5f2ef8",
+    "runs/ray13/local.json": "c014d076e37b459ee02ff555c725b473942154c0e56756ca5fbe495e1c96ec0e",
+    "runs/ray14/local.json": "f85ab6411d7a86c0b75b91c099dea7049d670fdda28f005da7786bb53cee8702",
+    "experiments/ray14_data.py": "567ddd31706480d7cb64fdb0738d1ad022983ee720346742a82b3585d8897eb1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "unique_inputs": 15069,
+  "conflicting_binary_labels": 139,
+  "exact_train_test_overlap": 0,
+  "widths": {
+    "5": 272,
+    "4": 175,
+    "6": 63,
+    "2": 160
+  }
+}
