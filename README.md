@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-14.2 · Semantic Decision Distillation
+
+A Qwen3-4B teacher and a candidate comparison head brought frozen
+Nova-14.1 Single from 60.94% to **62.50%** on 320 new decisions.
+Jev reached 84.38%. Accuracy on the previous panel fell from 72.50%
+to 60.94%. Single remains the research reference.
+[Study](docs/RAY_V142.md) · [Weights and results](checkpoints/ray-v14.2/)
+
 ### brizolite Ray Nova-14.1 · Criterion and candidate interaction
 
 On 320 new public decisions across news, entity types, question classification
@@ -629,6 +637,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-14.2** | Does teacher supervision improve cross-task decisions? | [Study](docs/RAY_V142.md) · [Scores](checkpoints/ray-v14.2/summary.json) |
 | **Ray Nova-14.1** | Do criterion changes and full option lists improve transfer? | [Study](docs/RAY_V141.md) · [Scores](checkpoints/ray-v14.1/summary.json) |
 | **Ray Nova-14** | Does relative scoring transfer to unseen decision families? | [Study](docs/RAY_V14.md) · [Scores](checkpoints/ray-v14/summary.json) |
 | **Ray Nova-13** | Does separate encoding of facts and criteria improve transfer? | [Study](docs/RAY_V13.md) · [Scores](checkpoints/ray-v13/summary.json) |

@@ -1,0 +1,9 @@
+{
+  "distilled.safetensors": "be67ad9499f2cf0ccd169e25d0b3dcaca9c9331c9b91ce8d75669e059c3eaa98",
+  "hard.safetensors": "9438b518a1152a916d7de42590bfa306f443cb49be849c91dfa73278a1cdddfd",
+  "predictions.json": "d6da634a57c8271c48487b8afde1488e25c88dadf36a08fd5d3c4b91a855acf7",
+  "set.safetensors": "0aa4995da800fd900efc7e8f252d812d0fda098c65920ccfe105e7af783b8e1f",
+  "soft.safetensors": "f2e62307d4ba7e1ca261411834c5fae8985b1f287f2f1ee3eec557390304f98e",
+  "teacher.json": "79f44e7f3f25fa4d241fd55d2b6373ad2ae938ffbb6014ae4b1cacad92d7005c",
+  "training.json": "5a46d4d6b311153f3819b30c86a4b7ff07a2215f72bbb1765caf9bd90e04624c"
+}

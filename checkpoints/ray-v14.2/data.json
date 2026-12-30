@@ -1,0 +1,82 @@
+{
+  "skipped": {
+    "piqa": 9
+  },
+  "sources": {
+    "piqa": [
+      "ybisk/piqa",
+      "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+      "unknown",
+      "validation",
+      "40e1677bba609c8801deacc171d76f3e24c083f365c95a1cbda7520c923dfea2"
+    ],
+    "sciq": [
+      "allenai/sciq",
+      "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "cc-by-nc-3.0",
+      "test",
+      "3a719356a29b127fc54ef3c7f51a034db4bd105d5717215e8c85d2aa58d60667"
+    ],
+    "cola": [
+      "nyu-mll/glue",
+      "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "other",
+      "cola/validation",
+      "c14b7219a7d9f9fe3dd291fd000f6623ee413805eb108c9c49578ed50873e4ba"
+    ],
+    "poem": [
+      "google-research-datasets/poem_sentiment",
+      "685b95a2787a869b7bae6c4480810f57fe23b48e",
+      "cc-by-4.0",
+      "test",
+      "8d641bfc593a0a35b8af376f76fab573953476eb8affc91d1ae07c16d8479ac0"
+    ]
+  },
+  "digest": "f3ddcefa8c0bb25680ba0953e32983792b2cde18f821ff6740a34656021e2c66",
+  "counts": {
+    "stanfordnlp/snli": 310,
+    "rajpurkar/squad_v2": 64,
+    "allenai/qasc": 320,
+    "allenai/ai2_arc": 320,
+    "tau/commonsense_qa": 320,
+    "allenai/quartz": 250,
+    "abstract_narrative_understanding": 128,
+    "PolyAI/banking77": 320,
+    "google-research-datasets/go_emotions": 320,
+    "jinaai/negation-dataset": 320,
+    "anachronisms": 128,
+    "analytic_entailment": 54,
+    "causal_judgment": 42,
+    "cause_and_effect": 82,
+    "conceptual_combinations": 84,
+    "disambiguation_qa": 128,
+    "english_proverbs": 16,
+    "entailed_polarity": 119,
+    "epistemic_reasoning": 128,
+    "evaluating_information_essentiality": 17,
+    "fact_checker": 128,
+    "fantasy_reasoning": 128,
+    "formal_fallacies_syllogisms_negation": 128,
+    "goal_step_wikihow": 128,
+    "implicatures": 128,
+    "known_unknowns": 30,
+    "logical_args": 3,
+    "logical_fallacy_detection": 128,
+    "sentence_ambiguity": 44,
+    "sports_understanding": 128,
+    "understanding_fables": 14
+  },
+  "train": 4457,
+  "rows": 14776,
+  "hashes": {
+    "train.bin": "11403d17e5f82ec2126ee3075b7f3e94a68d12c75d982898c56453b40a2ff606",
+    "test.bin": "e73ad06b25ff5668d2927db3165797e79b51a2f4855ca0b7efcab54dc81eab8c",
+    "visible.bin": "42ac204b8f9b6e00dae7e3cf2372433dc6db091f461102a33a95585a98b0237d",
+    "teach.json": "07e2ac117c7a8c2b4159820cf3be75c0d8bd8d9cfeae33f9f197864fa6f08468",
+    "meta.json": "5a7c211743dd9595b0890ae60fc8944f38c2e2dc4e35859a47ce0c0817cbce5b"
+  },
+  "parents": {
+    "single": "f50a0f1bd8df5a2b73e92b0432d8ab2bf41c66e00f5327bca4fd406220ffe0d8",
+    "combined": "1e136b1578ca3ff225040b09bac0c32fe8092893637f2e2e7fa7f7aba149e896"
+  }
+}

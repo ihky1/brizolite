@@ -1,0 +1,1113 @@
+{
+  "new": {
+    "jev": {
+      "total": {
+        "n": 320,
+        "correct": 270,
+        "accuracy": 0.84375,
+        "brier": 0.216490625,
+        "confidence": 0.89315625,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 77,
+          "accuracy": 0.9625,
+          "brier": 0.0588425,
+          "confidence": 0.9278749999999999,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 75,
+          "accuracy": 0.9375,
+          "brier": 0.1153,
+          "confidence": 0.9651249999999999,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 65,
+          "accuracy": 0.8125,
+          "brier": 0.23478749999999998,
+          "confidence": 0.883125,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 53,
+              "accuracy": 0.9464285714285714,
+              "brier": 0.06492142857142857,
+              "confidence": 0.9117857142857143,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 12,
+              "accuracy": 0.5,
+              "brier": 0.6311416666666666,
+              "confidence": 0.81625,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.7232142857142857
+        },
+        "poem": {
+          "n": 80,
+          "correct": 53,
+          "accuracy": 0.6625,
+          "brier": 0.45703250000000006,
+          "confidence": 0.7965,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 13,
+              "accuracy": 0.9285714285714286,
+              "brier": 0.06472857142857141,
+              "confidence": 0.9078571428571429,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 27,
+              "accuracy": 0.5094339622641509,
+              "brier": 0.6658528301886792,
+              "confidence": 0.7333962264150943,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 13,
+              "accuracy": 1.0,
+              "brier": 0.028169230769230766,
+              "confidence": 0.9338461538461539,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.8126684636118598
+        }
+      }
+    },
+    "combined": {
+      "total": {
+        "n": 320,
+        "correct": 173,
+        "accuracy": 0.540625,
+        "brier": 0.5702620515625059,
+        "confidence": 0.620517083584561,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 51,
+          "accuracy": 0.6375,
+          "brier": 0.5393089749808413,
+          "confidence": 0.7558403549401279,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 50,
+          "accuracy": 0.625,
+          "brier": 0.516255738838529,
+          "confidence": 0.5686235756692846,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 42,
+          "accuracy": 0.525,
+          "brier": 0.5013321887416485,
+          "confidence": 0.6113138203317281,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 33,
+              "accuracy": 0.5892857142857143,
+              "brier": 0.48294693978321934,
+              "confidence": 0.6124022966647455,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 9,
+              "accuracy": 0.375,
+              "brier": 0.544231102977983,
+              "confidence": 0.6087740422213543,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.48214285714285715
+        },
+        "poem": {
+          "n": 80,
+          "correct": 30,
+          "accuracy": 0.375,
+          "brier": 0.7241513036890046,
+          "confidence": 0.5462905833971037,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 13,
+              "accuracy": 0.9285714285714286,
+              "brier": 0.2977792218151762,
+              "confidence": 0.6531927436899788,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 6,
+              "accuracy": 0.11320754716981132,
+              "brier": 0.9273282139446313,
+              "confidence": 0.5089592648867572,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 11,
+              "accuracy": 0.8461538461538461,
+              "brier": 0.3549846038955726,
+              "confidence": 0.5833620939315733,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.6293109406316953
+        }
+      }
+    },
+    "single": {
+      "total": {
+        "n": 320,
+        "correct": 195,
+        "accuracy": 0.609375,
+        "brier": 0.5199293527221964,
+        "confidence": 0.6917662846851204,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 51,
+          "accuracy": 0.6375,
+          "brier": 0.44547565305390807,
+          "confidence": 0.6910608258832693,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 41,
+          "accuracy": 0.5125,
+          "brier": 0.5949364452227792,
+          "confidence": 0.6122246214112816,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 57,
+          "accuracy": 0.7125,
+          "brier": 0.4904615297062554,
+          "confidence": 0.879182118269048,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 56,
+              "accuracy": 1.0,
+              "brier": 0.04567720437004591,
+              "confidence": 0.8832157402885631,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 1,
+              "accuracy": 0.041666666666666664,
+              "brier": 1.5282916221574105,
+              "confidence": 0.8697703335568464,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.5208333333333334
+        },
+        "poem": {
+          "n": 80,
+          "correct": 46,
+          "accuracy": 0.575,
+          "brier": 0.5488437829058431,
+          "confidence": 0.5845975731768822,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 11,
+              "accuracy": 0.7857142857142857,
+              "brier": 0.2582271265441052,
+              "confidence": 0.6931033624056446,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 25,
+              "accuracy": 0.4716981132075472,
+              "brier": 0.6613413302527194,
+              "confidence": 0.5496127960611521,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 10,
+              "accuracy": 0.7692307692307693,
+              "brier": 0.4031717198042969,
+              "confidence": 0.6103754299408073,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.675547722717534
+        }
+      }
+    },
+    "hard": {
+      "total": {
+        "n": 320,
+        "correct": 186,
+        "accuracy": 0.58125,
+        "brier": 0.5955904543346736,
+        "confidence": 0.7613506102487899,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 45,
+          "accuracy": 0.5625,
+          "brier": 0.5490208037929788,
+          "confidence": 0.6977194534750669,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 33,
+          "accuracy": 0.4125,
+          "brier": 0.6990564006099378,
+          "confidence": 0.6098170562002518,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 56,
+          "accuracy": 0.7,
+          "brier": 0.5551635515016788,
+          "confidence": 0.9649122921888784,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 56,
+              "accuracy": 1.0,
+              "brier": 0.003720625404710329,
+              "confidence": 0.9684679879762496,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 0,
+              "accuracy": 0.0,
+              "brier": 1.8418637123946056,
+              "confidence": 0.9566156686850126,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.5
+        },
+        "poem": {
+          "n": 80,
+          "correct": 52,
+          "accuracy": 0.65,
+          "brier": 0.5791210614340988,
+          "confidence": 0.7729536391309625,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 0,
+              "accuracy": 0.0,
+              "brier": 1.6004192878527561,
+              "confidence": 0.8311854407768823,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 52,
+              "accuracy": 0.9811320754716981,
+              "brier": 0.1144363637962149,
+              "confidence": 0.7550778819023882,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 0,
+              "accuracy": 0.0,
+              "brier": 1.3737452002761485,
+              "confidence": 0.7831205552903131,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.3270440251572327
+        }
+      }
+    },
+    "soft": {
+      "total": {
+        "n": 320,
+        "correct": 197,
+        "accuracy": 0.615625,
+        "brier": 0.5377711985549979,
+        "confidence": 0.695014848241687,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 44,
+          "accuracy": 0.55,
+          "brier": 0.5377932645009197,
+          "confidence": 0.6916090460686019,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 41,
+          "accuracy": 0.5125,
+          "brier": 0.6113586390775961,
+          "confidence": 0.5917806616709547,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 57,
+          "accuracy": 0.7125,
+          "brier": 0.5266675170111241,
+          "confidence": 0.9386524186942544,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 56,
+              "accuracy": 1.0,
+              "brier": 0.012197268212742803,
+              "confidence": 0.9410769695274759,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 1,
+              "accuracy": 0.041666666666666664,
+              "brier": 1.7270980975406804,
+              "confidence": 0.932995133416738,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.5208333333333334
+        },
+        "poem": {
+          "n": 80,
+          "correct": 55,
+          "accuracy": 0.6875,
+          "brier": 0.4752653736303515,
+          "confidence": 0.5580172665329372,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 6,
+              "accuracy": 0.42857142857142855,
+              "brier": 0.6750208925937959,
+              "confidence": 0.6041635472782879,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 44,
+              "accuracy": 0.8301886792452831,
+              "brier": 0.3632351775854256,
+              "confidence": 0.5442640166993591,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 5,
+              "accuracy": 0.38461538461538464,
+              "brier": 0.7168825370836476,
+              "confidence": 0.5643922135133013,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.5477918308106987
+        }
+      }
+    },
+    "set": {
+      "total": {
+        "n": 320,
+        "correct": 193,
+        "accuracy": 0.603125,
+        "brier": 0.579222510101871,
+        "confidence": 0.750290000794558,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 45,
+          "accuracy": 0.5625,
+          "brier": 0.5499414293073482,
+          "confidence": 0.6870150715973307,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 38,
+          "accuracy": 0.475,
+          "brier": 0.6782345217420771,
+          "confidence": 0.5772252803788838,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 57,
+          "accuracy": 0.7125,
+          "brier": 0.53697168644277,
+          "confidence": 0.9459125772285091,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 56,
+              "accuracy": 1.0,
+              "brier": 0.010119466484147494,
+              "confidence": 0.9480190258817324,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 1,
+              "accuracy": 0.041666666666666664,
+              "brier": 1.7662935330128893,
+              "confidence": 0.9409975303709882,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.5208333333333334
+        },
+        "poem": {
+          "n": 80,
+          "correct": 53,
+          "accuracy": 0.6625,
+          "brier": 0.5517424029152885,
+          "confidence": 0.7910070739735083,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 0,
+              "accuracy": 0.0,
+              "brier": 1.5333338635740883,
+              "confidence": 0.8242519191328317,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 53,
+              "accuracy": 1.0,
+              "brier": 0.0912991028406845,
+              "confidence": 0.7797147640137586,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 0,
+              "accuracy": 0.0,
+              "brier": 1.371835822509967,
+              "confidence": 0.8012428120993703,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "distilled": {
+      "total": {
+        "n": 320,
+        "correct": 200,
+        "accuracy": 0.625,
+        "brier": 0.5473829523794971,
+        "confidence": 0.6806766848047124,
+        "chance": 0.375
+      },
+      "tasks": {
+        "piqa": {
+          "n": 80,
+          "correct": 46,
+          "accuracy": 0.575,
+          "brier": 0.5461528659791113,
+          "confidence": 0.6916464676372064,
+          "chance": 0.5
+        },
+        "sciq": {
+          "n": 80,
+          "correct": 43,
+          "accuracy": 0.5375,
+          "brier": 0.6279285711491824,
+          "confidence": 0.5638214303453081,
+          "chance": 0.25
+        },
+        "cola": {
+          "n": 80,
+          "correct": 57,
+          "accuracy": 0.7125,
+          "brier": 0.5154631417771887,
+          "confidence": 0.9201048569505993,
+          "chance": 0.5,
+          "classes": {
+            "Acceptable": {
+              "n": 56,
+              "correct": 56,
+              "accuracy": 1.0,
+              "brier": 0.023453623168556575,
+              "confidence": 0.9202254850366359,
+              "chance": 0.5
+            },
+            "Unacceptable": {
+              "n": 24,
+              "correct": 1,
+              "accuracy": 0.041666666666666664,
+              "brier": 1.6634853518639965,
+              "confidence": 0.9198233914165139,
+              "chance": 0.5
+            }
+          },
+          "balanced_accuracy": 0.5208333333333334
+        },
+        "poem": {
+          "n": 80,
+          "correct": 54,
+          "accuracy": 0.675,
+          "brier": 0.49998723061250583,
+          "confidence": 0.5471339842857362,
+          "chance": 0.25,
+          "classes": {
+            "Negative": {
+              "n": 14,
+              "correct": 6,
+              "accuracy": 0.42857142857142855,
+              "brier": 0.7218391875405852,
+              "confidence": 0.5909292835366804,
+              "chance": 0.25
+            },
+            "Neutral": {
+              "n": 53,
+              "correct": 44,
+              "accuracy": 0.8301886792452831,
+              "brier": 0.3741403577129028,
+              "confidence": 0.5349841448675203,
+              "chance": 0.25
+            },
+            "Positive": {
+              "n": 13,
+              "correct": 4,
+              "accuracy": 0.3076923076923077,
+              "brier": 0.7741377588191092,
+              "confidence": 0.5495037765666766,
+              "chance": 0.25
+            }
+          },
+          "balanced_accuracy": 0.5221508051696732
+        }
+      }
+    },
+    "effects": {
+      "distilled-single": {
+        "pp": 1.5625,
+        "ci95": [
+          -3.75,
+          6.875
+        ],
+        "wins": 40,
+        "losses": 35,
+        "both": 160
+      },
+      "distilled-combined": {
+        "pp": 8.4375,
+        "ci95": [
+          1.25,
+          15.3125
+        ],
+        "wins": 89,
+        "losses": 62,
+        "both": 111
+      },
+      "distilled-jev": {
+        "pp": -21.875,
+        "ci95": [
+          -27.8125,
+          -15.9375
+        ],
+        "wins": 29,
+        "losses": 99,
+        "both": 171
+      },
+      "distilled-soft": {
+        "pp": 0.9375,
+        "ci95": [
+          -1.25,
+          2.8125
+        ],
+        "wins": 7,
+        "losses": 4,
+        "both": 193
+      },
+      "distilled-set": {
+        "pp": 2.1875,
+        "ci95": [
+          -1.25,
+          5.625
+        ],
+        "wins": 20,
+        "losses": 13,
+        "both": 180
+      },
+      "set-hard": {
+        "pp": 2.1875,
+        "ci95": [
+          0.0,
+          4.375
+        ],
+        "wins": 10,
+        "losses": 3,
+        "both": 183
+      },
+      "soft-hard": {
+        "pp": 3.4375,
+        "ci95": [
+          -0.3125,
+          7.1875
+        ],
+        "wins": 24,
+        "losses": 13,
+        "both": 173
+      },
+      "hard-single": {
+        "pp": -2.8125,
+        "ci95": [
+          -8.75,
+          3.125
+        ],
+        "wins": 42,
+        "losses": 51,
+        "both": 144
+      }
+    },
+    "majority": {
+      "cola": 56,
+      "poem": 53
+    }
+  },
+  "retention": {
+    "jev": {
+      "total": {
+        "n": 320,
+        "correct": 302,
+        "accuracy": 0.94375,
+        "brier": 0.09353375,
+        "confidence": 0.976,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 71,
+          "accuracy": 0.8875,
+          "brier": 0.18502749999999998,
+          "confidence": 0.9481249999999999,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 80,
+          "accuracy": 1.0,
+          "brier": 0.0107325,
+          "confidence": 0.9862500000000001,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 77,
+          "accuracy": 0.9625,
+          "brier": 0.05946999999999999,
+          "confidence": 0.982375,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 74,
+          "accuracy": 0.925,
+          "brier": 0.118905,
+          "confidence": 0.9872500000000001,
+          "chance": 0.5
+        }
+      }
+    },
+    "combined": {
+      "total": {
+        "n": 320,
+        "correct": 227,
+        "accuracy": 0.709375,
+        "brier": 0.42888836463959923,
+        "confidence": 0.6985530373875248,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 50,
+          "accuracy": 0.625,
+          "brier": 0.5589531778313829,
+          "confidence": 0.6195837335836251,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 72,
+          "accuracy": 0.9,
+          "brier": 0.14915626839692964,
+          "confidence": 0.8629800592582338,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 45,
+          "accuracy": 0.5625,
+          "brier": 0.6520503056132836,
+          "confidence": 0.5719770587200718,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 60,
+          "accuracy": 0.75,
+          "brier": 0.3553937067168006,
+          "confidence": 0.7396712979881684,
+          "chance": 0.5
+        }
+      }
+    },
+    "single": {
+      "total": {
+        "n": 320,
+        "correct": 232,
+        "accuracy": 0.725,
+        "brier": 0.36999175037674487,
+        "confidence": 0.7236839009446334,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 55,
+          "accuracy": 0.6875,
+          "brier": 0.4354497939011478,
+          "confidence": 0.6249656017599036,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 72,
+          "accuracy": 0.9,
+          "brier": 0.1186837368017533,
+          "confidence": 0.8915520128202712,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 40,
+          "accuracy": 0.5,
+          "brier": 0.633224224209218,
+          "confidence": 0.5603403358945275,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 65,
+          "accuracy": 0.8125,
+          "brier": 0.29260924659486054,
+          "confidence": 0.8178776533038313,
+          "chance": 0.5
+        }
+      }
+    },
+    "hard": {
+      "total": {
+        "n": 320,
+        "correct": 196,
+        "accuracy": 0.6125,
+        "brier": 0.5127435856197786,
+        "confidence": 0.7179061800550582,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 36,
+          "accuracy": 0.45,
+          "brier": 0.7110488380163387,
+          "confidence": 0.6976255962082367,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 71,
+          "accuracy": 0.8875,
+          "brier": 0.17511157235141334,
+          "confidence": 0.860092044545083,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 30,
+          "accuracy": 0.375,
+          "brier": 0.8127393736475883,
+          "confidence": 0.5023825522199526,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 59,
+          "accuracy": 0.7375,
+          "brier": 0.3520745584637742,
+          "confidence": 0.8115245272469604,
+          "chance": 0.5
+        }
+      }
+    },
+    "soft": {
+      "total": {
+        "n": 320,
+        "correct": 201,
+        "accuracy": 0.628125,
+        "brier": 0.4631787915943347,
+        "confidence": 0.6917142717787056,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 38,
+          "accuracy": 0.475,
+          "brier": 0.6369048989355988,
+          "confidence": 0.6152598974708768,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 70,
+          "accuracy": 0.875,
+          "brier": 0.15384727458389805,
+          "confidence": 0.8463150679866251,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 35,
+          "accuracy": 0.4375,
+          "brier": 0.7143072938105179,
+          "confidence": 0.4946491000530163,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 58,
+          "accuracy": 0.725,
+          "brier": 0.3476556990473242,
+          "confidence": 0.8106330216043041,
+          "chance": 0.5
+        }
+      }
+    },
+    "set": {
+      "total": {
+        "n": 320,
+        "correct": 205,
+        "accuracy": 0.640625,
+        "brier": 0.470260649713531,
+        "confidence": 0.6746734543720863,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 44,
+          "accuracy": 0.55,
+          "brier": 0.5643030472033177,
+          "confidence": 0.622550378656227,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 72,
+          "accuracy": 0.9,
+          "brier": 0.17181306118510214,
+          "confidence": 0.8400097438372963,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 29,
+          "accuracy": 0.3625,
+          "brier": 0.8172962807062923,
+          "confidence": 0.4367410508120484,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 60,
+          "accuracy": 0.75,
+          "brier": 0.32763020975941193,
+          "confidence": 0.7993926441827728,
+          "chance": 0.5
+        }
+      }
+    },
+    "distilled": {
+      "total": {
+        "n": 320,
+        "correct": 195,
+        "accuracy": 0.609375,
+        "brier": 0.46948755438381945,
+        "confidence": 0.6689806000014513,
+        "chance": 0.2916666666666667
+      },
+      "tasks": {
+        "news": {
+          "n": 80,
+          "correct": 34,
+          "accuracy": 0.425,
+          "brier": 0.6494626608179125,
+          "confidence": 0.5811263070426955,
+          "chance": 0.25
+        },
+        "entity": {
+          "n": 80,
+          "correct": 71,
+          "accuracy": 0.8875,
+          "brier": 0.14755787987582034,
+          "confidence": 0.8431459111808838,
+          "chance": 0.25
+        },
+        "trec": {
+          "n": 80,
+          "correct": 31,
+          "accuracy": 0.3875,
+          "brier": 0.7537853215933455,
+          "confidence": 0.41834323796646855,
+          "chance": 0.16666666666666669
+        },
+        "wiki": {
+          "n": 80,
+          "correct": 59,
+          "accuracy": 0.7375,
+          "brier": 0.3271443552481995,
+          "confidence": 0.8333069438157574,
+          "chance": 0.5
+        }
+      }
+    },
+    "effects": {
+      "distilled-single": {
+        "pp": -11.5625,
+        "ci95": [
+          -17.1875,
+          -6.25
+        ],
+        "wins": 24,
+        "losses": 61,
+        "both": 171
+      },
+      "distilled-combined": {
+        "pp": -10.0,
+        "ci95": [
+          -15.625,
+          -4.375
+        ],
+        "wins": 28,
+        "losses": 60,
+        "both": 167
+      },
+      "distilled-jev": {
+        "pp": -33.4375,
+        "ci95": [
+          -38.75,
+          -28.125
+        ],
+        "wins": 7,
+        "losses": 114,
+        "both": 188
+      },
+      "distilled-soft": {
+        "pp": -1.875,
+        "ci95": [
+          -4.6875,
+          0.625
+        ],
+        "wins": 6,
+        "losses": 12,
+        "both": 189
+      },
+      "distilled-set": {
+        "pp": -3.125,
+        "ci95": [
+          -5.9375,
+          -0.3125
+        ],
+        "wins": 7,
+        "losses": 17,
+        "both": 188
+      },
+      "set-hard": {
+        "pp": 2.8125,
+        "ci95": [
+          -0.3125,
+          5.9375
+        ],
+        "wins": 18,
+        "losses": 9,
+        "both": 187
+      },
+      "soft-hard": {
+        "pp": 1.5625,
+        "ci95": [
+          -1.875,
+          5.0
+        ],
+        "wins": 18,
+        "losses": 13,
+        "both": 183
+      },
+      "hard-single": {
+        "pp": -11.25,
+        "ci95": [
+          -16.875,
+          -5.625
+        ],
+        "wins": 27,
+        "losses": 63,
+        "both": 169
+      }
+    },
+    "majority": {}
+  }
+}
