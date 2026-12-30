@@ -1,0 +1,30 @@
+{
+  "wic": {
+    "binary": {
+      "correct": 41,
+      "yes": 71,
+      "true_positive": 36,
+      "true_negative": 5
+    },
+    "choice": {
+      "correct": 41,
+      "yes": 77,
+      "true_positive": 39,
+      "true_negative": 2
+    }
+  },
+  "mrpc": {
+    "binary": {
+      "correct": 50,
+      "yes": 50,
+      "true_positive": 30,
+      "true_negative": 20
+    },
+    "choice": {
+      "correct": 41,
+      "yes": 75,
+      "true_positive": 38,
+      "true_negative": 3
+    }
+  }
+}

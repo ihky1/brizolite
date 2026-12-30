@@ -137,6 +137,6 @@ Single 33.89/38.38 ms. Fixed measurement order with shared GPU warmup
 does not establish a speedup. Jev network p50/p95 203.52/276.09 ms,
 not hardware matched. [API rate](https://docs.typesafe.ai/models.md)
 implies about $0.0023 for 110,879 input tokens. Modal app
-ap-qJxZjrP6y6XBin2lqaxDQm metered $0.08112869, billed $0.
+ap-qJxZjrP6y6XBin2lqaxDQm metered $0.12265095 after billing settled (initial report $0.08112869), billed $0.
 All output checksums verified. Local CPU inference chose Damage
 with the same probability after reversing the options.

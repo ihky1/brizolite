@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-14.3 · Knowledge Preservation
+
+Direct LoRA distillation and replay preserved **67.66%** across 640 earlier
+decisions versus 67.03% for Single and 61.72% for Nova-14.2. New-task
+accuracy reached 48.44% versus Jev’s 83.75%. The matched control without
+parent KL tied on transfer. No CLI change.
+[Study](docs/RAY_V143.md) · [Weights and results](checkpoints/ray-v14.3/)
+
 ### brizolite Ray Nova-14.2 · Semantic Decision Distillation
 
 A Qwen3-4B teacher and a candidate comparison head brought frozen
@@ -637,6 +645,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-14.3** | Does direct distillation preserve prior skills? | [Study](docs/RAY_V143.md) · [Scores](checkpoints/ray-v14.3/summary.json) |
 | **Ray Nova-14.2** | Does teacher supervision improve cross-task decisions? | [Study](docs/RAY_V142.md) · [Scores](checkpoints/ray-v14.2/summary.json) |
 | **Ray Nova-14.1** | Do criterion changes and full option lists improve transfer? | [Study](docs/RAY_V141.md) · [Scores](checkpoints/ray-v14.1/summary.json) |
 | **Ray Nova-14** | Does relative scoring transfer to unseen decision families? | [Study](docs/RAY_V14.md) · [Scores](checkpoints/ray-v14/summary.json) |
