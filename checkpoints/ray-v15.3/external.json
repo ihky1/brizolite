@@ -1,0 +1,35 @@
+{
+  "digest": "7545a80bf2371f25cdd881d0c2d5052c54cdaa924c278ae751345822d2c4052f",
+  "sources": {
+    "subject": {
+      "repo": "SetFit/subj",
+      "revision": "f3c1162e678417f664d76b21864fdb87b0615fcf",
+      "license": "unspecified",
+      "file": "test.jsonl",
+      "sha256": "d8fafc2b8d3a3b25f8db737915acece988421ee2d2461080f926ceab26ff96f6"
+    },
+    "tweet": {
+      "repo": "cardiffnlp/tweet_eval",
+      "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+      "license": [
+        "unknown"
+      ],
+      "file": "irony/test-00000-of-00001.parquet",
+      "sha256": "d6bcf4eae70637cacc9239773684a37cbfa3ef98fde5f173355651afee477862"
+    },
+    "bbc": {
+      "repo": "SetFit/bbc-news",
+      "revision": "9c31f7087a8c225be8b4c420d70216ef1f121eb0",
+      "license": "unspecified",
+      "file": "test.jsonl",
+      "sha256": "8d8c05767052607390c92a219f4c90bc571a4b005472b0aaa5bcafcd5cc08bed"
+    },
+    "hella": {
+      "repo": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "license": "unspecified",
+      "file": "data/validation-00000-of-00001.parquet",
+      "sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+    }
+  }
+}

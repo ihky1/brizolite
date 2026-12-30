@@ -1,0 +1,38 @@
+{
+  "subject": {
+    "original": {
+      "compat": 80
+    },
+    "alternate": {
+      "direct": 80
+    },
+    "changes": 80
+  },
+  "tweet": {
+    "original": {
+      "rewritten": 80
+    },
+    "alternate": {
+      "direct": 80
+    },
+    "changes": 80
+  },
+  "bbc": {
+    "original": {
+      "compat": 80
+    },
+    "alternate": {
+      "direct": 80
+    },
+    "changes": 80
+  },
+  "hella": {
+    "original": {
+      "direct": 80
+    },
+    "alternate": {
+      "direct": 80
+    },
+    "changes": 0
+  }
+}
