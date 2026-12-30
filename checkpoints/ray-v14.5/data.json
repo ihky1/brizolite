@@ -1,0 +1,14 @@
+{
+  "digest": "19ec9035059f8f65993816a7f0ad3804ddd45079e831769a73fed31ca0bba1b0",
+  "counts": {
+    "contrast": 192,
+    "pair": 256,
+    "list": 176
+  },
+  "rows": 2240,
+  "hashes": {
+    "train.bin": "6b89b8d6558571698b8ab5f1f99e0e54fe14cd2345d9f1996bf825c9c1af4f3f",
+    "eval.bin": "64176a28771e6cd18a69c8c88eb22df853f38a3bb7d33ec5a992b97830f3e9de",
+    "meta.json": "4110d3fa3f50411ac43fada35e3c3118a4facba9df660853cb34e90bf65a2802"
+  }
+}

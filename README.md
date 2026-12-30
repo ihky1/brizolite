@@ -43,6 +43,13 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-14.5 · Bias-Free Decision Learning
+
+On 320 additional examples, reversing option order changed 95 decisions
+after calibration versus 134 for Nova-14.4. Accuracy reached **55.31%**
+versus 53.44% for Nova-14.4 and 82.19% for Jev. Binary bias persists.
+[Study](docs/RAY_V145.md) · [Weights and results](checkpoints/ray-v14.5/)
+
 ### brizolite Ray Nova-14.4 · Unified Decision Representation
 
 Across 960 historical decisions, Nova-12 LoRA reached 46.56%, Nova-14.3
@@ -653,6 +660,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-14.5** | Does permutation training reduce answer bias? | [Study](docs/RAY_V145.md) · [Scores](checkpoints/ray-v14.5/summary.json) |
 | **Ray Nova-14.4** | How much progress comes from the decision interface? | [Study](docs/RAY_V144.md) · [Scores](checkpoints/ray-v14.4/summary.json) |
 | **Ray Nova-14.3** | Does direct distillation preserve prior skills? | [Study](docs/RAY_V143.md) · [Scores](checkpoints/ray-v14.3/summary.json) |
 | **Ray Nova-14.2** | Does teacher supervision improve cross-task decisions? | [Study](docs/RAY_V142.md) · [Scores](checkpoints/ray-v14.2/summary.json) |

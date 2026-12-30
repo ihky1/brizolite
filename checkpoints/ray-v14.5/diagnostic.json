@@ -1,0 +1,56 @@
+{
+  "wic": {
+    "qwen": {
+      "auc": 0.665,
+      "mean_positive": 0.19774253777625966,
+      "mean_negative": 0.15771286992791675
+    },
+    "nova144": {
+      "auc": 0.665,
+      "mean_positive": 0.38942811719976095,
+      "mean_negative": 0.368471427113824
+    },
+    "nova145": {
+      "auc": 0.650625,
+      "mean_positive": 0.25738181623794354,
+      "mean_negative": 0.23140143106847405
+    },
+    "calibrated": {
+      "auc": 0.64875,
+      "mean_positive": 0.4072247120128923,
+      "mean_negative": 0.3707659049476627
+    },
+    "jev": {
+      "auc": 0.7693749999999999,
+      "mean_positive": 0.692,
+      "mean_negative": 0.31375000000000003
+    }
+  },
+  "mrpc": {
+    "qwen": {
+      "auc": 0.6025,
+      "mean_positive": 0.6097302643551388,
+      "mean_negative": 0.5664562575190208
+    },
+    "nova144": {
+      "auc": 0.640625,
+      "mean_positive": 0.4872355325238741,
+      "mean_negative": 0.45427795161719187
+    },
+    "nova145": {
+      "auc": 0.67,
+      "mean_positive": 0.45087338839803814,
+      "mean_negative": 0.3791562548173512
+    },
+    "calibrated": {
+      "auc": 0.67,
+      "mean_positive": 0.3357583999281393,
+      "mean_negative": 0.2730649621651106
+    },
+    "jev": {
+      "auc": 0.8084375,
+      "mean_positive": 0.7002499999999999,
+      "mean_negative": 0.32525000000000004
+    }
+  }
+}
