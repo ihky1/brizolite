@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-14.4 · Unified Decision Representation
+
+Across 960 historical decisions, Nova-12 LoRA reached 46.56%, Nova-14.3
+60.94% and Nova-14.4 **65.52%**. On 320 new examples Nova-14.4 reached
+54.38%, unmodified Qwen3-0.6B 46.56% and Jev 83.75%. Reading the older
+14.3 adapter through the same letter interface already recovered 52.19%.
+[Matched study](docs/RAY_V144.md) · [Weights and results](checkpoints/ray-v14.4/)
+
 ### brizolite Ray Nova-14.3 · Knowledge Preservation
 
 Direct LoRA distillation and replay preserved **67.66%** across 640 earlier
@@ -645,6 +653,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-14.4** | How much progress comes from the decision interface? | [Study](docs/RAY_V144.md) · [Scores](checkpoints/ray-v14.4/summary.json) |
 | **Ray Nova-14.3** | Does direct distillation preserve prior skills? | [Study](docs/RAY_V143.md) · [Scores](checkpoints/ray-v14.3/summary.json) |
 | **Ray Nova-14.2** | Does teacher supervision improve cross-task decisions? | [Study](docs/RAY_V142.md) · [Scores](checkpoints/ray-v14.2/summary.json) |
 | **Ray Nova-14.1** | Do criterion changes and full option lists improve transfer? | [Study](docs/RAY_V141.md) · [Scores](checkpoints/ray-v14.1/summary.json) |
