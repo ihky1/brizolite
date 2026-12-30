@@ -1,0 +1,19 @@
+{
+  "train": 11104,
+  "natural_groups": 2008,
+  "eval": 2080,
+  "texts": "90f32be3098ad55d8bf2ec8aadf188f290af9a62fe3a639ef5e204c605b53591",
+  "joint": {
+    "rows": 13184,
+    "tokens_sha256": "67b47c5d30cc298bf28da0e6628c6a9cca1a9e4bcf06f3e17da26a51e09f09d1"
+  },
+  "state": {
+    "rows": 3998,
+    "tokens_sha256": "94f7e1fb5aab2dd1a608d54300284ae02e9d2b41624f8506d6f4bd55138cf46e"
+  },
+  "criterion": {
+    "rows": 7683,
+    "tokens_sha256": "9d7e0150ec2c5fc221fa121bccd7c50dc3a8394de931dd636e95fb1100d2b682"
+  },
+  "labels": "395242c96cccbb8232e457dc2f2c0ac57b0eb6ae21f3b844d00482fa3daaec88"
+}

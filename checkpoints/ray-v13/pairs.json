@@ -1,0 +1,51 @@
+{
+  "parent": {
+    "correct": 438,
+    "exact": 92,
+    "ties": 0,
+    "unchanged": 163
+  },
+  "joint": {
+    "correct": 390,
+    "exact": 70,
+    "ties": 0,
+    "unchanged": 182
+  },
+  "separate": {
+    "correct": 324,
+    "exact": 38,
+    "ties": 0,
+    "unchanged": 220
+  },
+  "no_polarity": {
+    "correct": 404,
+    "exact": 80,
+    "ties": 0,
+    "unchanged": 185
+  },
+  "no_pair": {
+    "correct": 388,
+    "exact": 59,
+    "ties": 0,
+    "unchanged": 217
+  },
+  "hybrid": {
+    "correct": 398,
+    "exact": 69,
+    "ties": 0,
+    "unchanged": 217
+  },
+  "jev": {
+    "correct": 562,
+    "exact": 137,
+    "ties": 0,
+    "unchanged": 35
+  },
+  "oracle_histogram": [
+    71,
+    8,
+    6,
+    1,
+    74
+  ]
+}
