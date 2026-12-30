@@ -1,0 +1,8 @@
+{
+  "compat.safetensors": "7005edec067605f20382e6a2fd84a2aac808a32bcf1a47b965d5f96cc45244d6",
+  "direct.safetensors": "b89f03b63ca40a711b86a608fe7e839edb6964a8ccd641a1915b55930fa86695",
+  "foundation.safetensors": "961b0091fcbb4628eac333d32593b01071f77eea7027531ed4ac13454c4e0c51",
+  "predictions.json": "4d21308937287330112cfffdbf98049d3604388eccd59a332beadf002fcf3042",
+  "teacher.json": "58bcdbb4fecbb7548cc55042295c528f30cd369e81889b356aa2e8a458a9cb9d",
+  "training.json": "c8ca0eb46956e183fe54ca79ab1905d03601ccd37cc473a19e2f450c46590e70"
+}

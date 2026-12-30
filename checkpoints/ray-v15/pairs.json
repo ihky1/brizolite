@@ -1,0 +1,38 @@
+{
+  "n_pairs": 40,
+  "results": {
+    "direct": {
+      "correct": 56,
+      "both": 26,
+      "flips": 36,
+      "by_task_both": {
+        "transfer": 7,
+        "negation": 9,
+        "order": 0,
+        "assignment": 10
+      }
+    },
+    "generic": {
+      "correct": 35,
+      "both": 12,
+      "flips": 29,
+      "by_task_both": {
+        "transfer": 0,
+        "negation": 2,
+        "order": 0,
+        "assignment": 10
+      }
+    },
+    "filled": {
+      "correct": 64,
+      "both": 30,
+      "flips": 36,
+      "by_task_both": {
+        "transfer": 10,
+        "negation": 10,
+        "order": 0,
+        "assignment": 10
+      }
+    }
+  }
+}

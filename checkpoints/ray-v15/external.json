@@ -1,0 +1,38 @@
+{
+  "digest": "def186f8c7ef7af6ddc55e8acfa783197a2e7bf6e47b866363db4219ed222128",
+  "skipped": {
+    "yelp": 33,
+    "climate": 5,
+    "ledgar": 28
+  },
+  "sources": {
+    "yelp": [
+      "fancyzhx/yelp_polarity",
+      "bbf1c97a1f0cf005e5aded43839fd814654a1557",
+      "unspecified",
+      "plain_text/test",
+      "43f89639c05b9a91634c8c972979e074942f59df15f6369ccb81a7f402af1a25"
+    ],
+    "climate": [
+      "climatebert/climate_commitments_actions",
+      "8a0ef1e0a06b976f143050fbba4c8658f2c7245f",
+      "cc-by-nc-sa-4.0",
+      "test",
+      "a2eeb796ecec73568c52061ac2ba034217635fe4f8bd2fc4e19812c355d0d1d6"
+    ],
+    "ledgar": [
+      "coastalcph/lex_glue",
+      "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+      "cc-by-4.0",
+      "ledgar/test",
+      "af9ed0ec09545d39449ffddca3996a1a7774e2bd0a9d6fc09d4e9dd067892a7a"
+    ],
+    "social": [
+      "allenai/social_i_qa",
+      "8835ceb9141d7896d9d968634a9b21ae440e3ec5",
+      "unspecified",
+      "validation",
+      "23c22ee065bf57b77b775f1c90e7a277a39fd39d386bd7bcc9e3f212e3f35197"
+    ]
+  }
+}

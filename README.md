@@ -43,6 +43,14 @@ The English and Ukrainian interfaces share the same English rule input. Phrases 
 
 On four held-out order actions, Ray reached 65.15% accuracy and Ray + Prism reached 64.67%. With reworded requests they reached 67.84% and 67.97%. Both took about 4.9 ms per request on one Mac CPU thread. We found no consistent advantage from the auxiliary objective across three seeds. [Weights and measurements](checkpoints/ray-prism/)
 
+### brizolite Ray Nova-15 · Foundation Decision Training
+
+On 320 fresh decisions, checking each answer independently tied Nova-14.5 at
+**72.50%**. Direct choice reached **76.25%** versus Jev’s **87.19%**.
+On 1,600 earlier decisions direct choice scored 61.94% versus 62.25% for
+Nova-14.5. The research checkpoint leaves the CLI unchanged.
+[Study](docs/RAY_V15.md) · [Weights and results](checkpoints/ray-v15/)
+
 ### brizolite Ray Nova-14.5 · Bias-Free Decision Learning
 
 On 320 additional examples, reversing option order changed 95 decisions
@@ -660,6 +668,7 @@ Full tables rose from 43.12% to 59.53% on familiar topics and from
 
 | Version | Research question | Resources |
 |---|---|---|
+| **Ray Nova-15** | Can independent statement checks improve transfer? | [Study](docs/RAY_V15.md) · [Scores](checkpoints/ray-v15/summary.json) |
 | **Ray Nova-14.5** | Does permutation training reduce answer bias? | [Study](docs/RAY_V145.md) · [Scores](checkpoints/ray-v14.5/summary.json) |
 | **Ray Nova-14.4** | How much progress comes from the decision interface? | [Study](docs/RAY_V144.md) · [Scores](checkpoints/ray-v14.4/summary.json) |
 | **Ray Nova-14.3** | Does direct distillation preserve prior skills? | [Study](docs/RAY_V143.md) · [Scores](checkpoints/ray-v14.3/summary.json) |
