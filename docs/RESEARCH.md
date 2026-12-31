@@ -10,6 +10,7 @@ Ray studies how a model chooses an answer when the facts, wording or rules chang
 
 | Focus | Reports |
 |---|---|
+| Model size and speed | [16 Scaling study](RAY_V16.md) |
 | Choosing how to answer | [15.3 Semantic routing](RAY_V153.md) · [15.2 Semantic preservation](RAY_V152.md) · [15.1 Hypotheses](RAY_V151.md) · [15 Foundation training](RAY_V15.md) |
 | Comparing possible answers | [14.5 Bias](RAY_V145.md) · [14.4 Shared representation](RAY_V144.md) · [14.3 Knowledge preservation](RAY_V143.md) · [14.2 Distillation](RAY_V142.md) · [14.1 Criteria](RAY_V141.md) · [14 Decisions](RAY_V14.md) |
 | Reasoning and memory | [13 Factorization](RAY_V13.md) · [12.7 Invariance](RAY_V127.md) · [12.6 Routing](RAY_V126.md) · [12.5 Persistent state](RAY_V125.md) · [12.4 Adaptation](RAY_V124.md) · [12.3 Causality](RAY_V123.md) |

@@ -1,0 +1,14 @@
+{
+  "splits": [
+    8192,
+    1024,
+    3200
+  ],
+  "maximum": 235,
+  "train_tokens": 702708,
+  "hashes": {
+    "meta.json": "b96dee23d516ba0b189c7f5b765b6b5e7309904725c9fb577f752623f5b80dc4",
+    "direct.bin": "360e0c4fec31d1a218d3541ba0434a87561181eb15489e523a08d471209650c7"
+  },
+  "test_sha256": "e444dff533abfa5caf591d54f2906174fd749efc747cf5a005f30eed6a340568"
+}

@@ -1,0 +1,1311 @@
+{
+  "results": {
+    "jev": {
+      "n": 2560,
+      "correct": 2187,
+      "accuracy": 0.854296875,
+      "by_task": {
+        "153_subject": 49,
+        "153_tweet": 70,
+        "153_bbc": 78,
+        "153_hella": 63,
+        "152_movie": 75,
+        "152_paws": 71,
+        "152_emotion": 51,
+        "152_intent2": 80,
+        "15_yelp": 80,
+        "15_climate": 52,
+        "15_ledgar": 79,
+        "15_social": 68,
+        "145_winogrande": 74,
+        "145_wic": 55,
+        "145_mrpc": 59,
+        "145_openbook": 75,
+        "144_winogrande": 75,
+        "144_wic": 62,
+        "144_mrpc": 57,
+        "144_openbook": 74,
+        "143_winogrande": 73,
+        "143_wic": 58,
+        "143_mrpc": 60,
+        "143_openbook": 77,
+        "142_piqa": 77,
+        "142_sciq": 75,
+        "142_cola": 65,
+        "142_poem": 53,
+        "141_news": 71,
+        "141_entity": 80,
+        "141_trec": 77,
+        "141_wiki": 74
+      },
+      "invalid": 0,
+      "brier": 0.217202421875,
+      "confidence": 0.9188515624999999,
+      "ece10": 0.0645546875,
+      "nll": 0.8608088134230399,
+      "by_family": {
+        "bbc": 0.975,
+        "climate": 0.65,
+        "cola": 0.8125,
+        "emotion": 0.6375,
+        "entity": 1.0,
+        "hella": 0.7875,
+        "intent2": 1.0,
+        "ledgar": 0.9875,
+        "movie": 0.9375,
+        "mrpc": 0.7333333333333333,
+        "news": 0.8875,
+        "openbook": 0.9416666666666667,
+        "paws": 0.8875,
+        "piqa": 0.9625,
+        "poem": 0.6625,
+        "sciq": 0.9375,
+        "social": 0.85,
+        "subject": 0.6125,
+        "trec": 0.9625,
+        "tweet": 0.875,
+        "wic": 0.7291666666666666,
+        "wiki": 0.925,
+        "winogrande": 0.925,
+        "yelp": 1.0
+      },
+      "macro24": 0.8616319444444445,
+      "recent640": 0.8390625,
+      "retention1920": 0.859375
+    },
+    "base0.6B": {
+      "n": 2560,
+      "correct": 1403,
+      "accuracy": 0.548046875,
+      "by_task": {
+        "153_subject": 42,
+        "153_tweet": 44,
+        "153_bbc": 66,
+        "153_hella": 22,
+        "152_movie": 57,
+        "152_paws": 41,
+        "152_emotion": 25,
+        "152_intent2": 72,
+        "15_yelp": 71,
+        "15_climate": 38,
+        "15_ledgar": 54,
+        "15_social": 36,
+        "145_winogrande": 42,
+        "145_wic": 44,
+        "145_mrpc": 43,
+        "145_openbook": 26,
+        "144_winogrande": 47,
+        "144_wic": 34,
+        "144_mrpc": 40,
+        "144_openbook": 25,
+        "143_winogrande": 45,
+        "143_wic": 45,
+        "143_mrpc": 43,
+        "143_openbook": 25,
+        "142_piqa": 46,
+        "142_sciq": 41,
+        "142_cola": 50,
+        "142_poem": 29,
+        "141_news": 47,
+        "141_entity": 60,
+        "141_trec": 52,
+        "141_wiki": 51
+      },
+      "invalid": 0,
+      "brier": 0.5556556023159562,
+      "confidence": 0.47771489424982966,
+      "ece10": 0.07434967532445046,
+      "nll": 0.9183804492094216,
+      "by_family": {
+        "bbc": 0.825,
+        "climate": 0.475,
+        "cola": 0.625,
+        "emotion": 0.3125,
+        "entity": 0.75,
+        "hella": 0.275,
+        "intent2": 0.9,
+        "ledgar": 0.675,
+        "movie": 0.7125,
+        "mrpc": 0.525,
+        "news": 0.5875,
+        "openbook": 0.31666666666666665,
+        "paws": 0.5125,
+        "piqa": 0.575,
+        "poem": 0.3625,
+        "sciq": 0.5125,
+        "social": 0.45,
+        "subject": 0.525,
+        "trec": 0.65,
+        "tweet": 0.55,
+        "wic": 0.5125,
+        "wiki": 0.6375,
+        "winogrande": 0.5583333333333333,
+        "yelp": 0.8875
+      },
+      "macro24": 0.5713541666666667,
+      "recent640": 0.5765625,
+      "retention1920": 0.5385416666666667,
+      "temperature_used": 7.389056205749512,
+      "probe151": {
+        "correct": 197,
+        "both_wordings": 69,
+        "both_contexts": 39,
+        "all_four": 4,
+        "rephrase_flips": 59,
+        "context_flips": 41,
+        "by_task": {
+          "order": {
+            "correct": 43,
+            "all_four": 0
+          },
+          "cause": {
+            "correct": 61,
+            "all_four": 4
+          },
+          "negation": {
+            "correct": 40,
+            "all_four": 0
+          },
+          "binding": {
+            "correct": 53,
+            "all_four": 0
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 39
+      },
+      "probe153": {
+        "correct": 230,
+        "both_wordings": 111,
+        "both_contexts": 70,
+        "all_four": 31,
+        "rephrase_flips": 8,
+        "context_flips": 36,
+        "by_task": {
+          "negation": {
+            "correct": 40,
+            "all_four": 0
+          },
+          "ambiguity": {
+            "correct": 73,
+            "all_four": 14
+          },
+          "causality": {
+            "correct": 40,
+            "all_four": 0
+          },
+          "uncertain": {
+            "correct": 77,
+            "all_four": 17
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 33
+      }
+    },
+    "ray0.6B": {
+      "n": 2560,
+      "correct": 1592,
+      "accuracy": 0.621875,
+      "by_task": {
+        "153_subject": 48,
+        "153_tweet": 45,
+        "153_bbc": 68,
+        "153_hella": 32,
+        "152_movie": 60,
+        "152_paws": 51,
+        "152_emotion": 50,
+        "152_intent2": 72,
+        "15_yelp": 73,
+        "15_climate": 40,
+        "15_ledgar": 75,
+        "15_social": 41,
+        "145_winogrande": 42,
+        "145_wic": 40,
+        "145_mrpc": 44,
+        "145_openbook": 38,
+        "144_winogrande": 38,
+        "144_wic": 40,
+        "144_mrpc": 42,
+        "144_openbook": 36,
+        "143_winogrande": 47,
+        "143_wic": 40,
+        "143_mrpc": 39,
+        "143_openbook": 34,
+        "142_piqa": 53,
+        "142_sciq": 56,
+        "142_cola": 56,
+        "142_poem": 43,
+        "141_news": 54,
+        "141_entity": 75,
+        "141_trec": 55,
+        "141_wiki": 65
+      },
+      "invalid": 0,
+      "brier": 0.47080352632007755,
+      "confidence": 0.692474220341686,
+      "ece10": 0.07059922034168604,
+      "nll": 0.7734855843389846,
+      "by_family": {
+        "bbc": 0.85,
+        "climate": 0.5,
+        "cola": 0.7,
+        "emotion": 0.625,
+        "entity": 0.9375,
+        "hella": 0.4,
+        "intent2": 0.9,
+        "ledgar": 0.9375,
+        "movie": 0.75,
+        "mrpc": 0.5208333333333334,
+        "news": 0.675,
+        "openbook": 0.45,
+        "paws": 0.6375,
+        "piqa": 0.6625,
+        "poem": 0.5375,
+        "sciq": 0.7,
+        "social": 0.5125,
+        "subject": 0.6,
+        "trec": 0.6875,
+        "tweet": 0.5625,
+        "wic": 0.5,
+        "wiki": 0.8125,
+        "winogrande": 0.5291666666666667,
+        "yelp": 0.9125
+      },
+      "macro24": 0.6625,
+      "recent640": 0.665625,
+      "retention1920": 0.6072916666666667,
+      "temperature_used": 1.1618342399597168,
+      "probe151": {
+        "correct": 207,
+        "both_wordings": 83,
+        "both_contexts": 68,
+        "all_four": 20,
+        "rephrase_flips": 41,
+        "context_flips": 89,
+        "by_task": {
+          "order": {
+            "correct": 19,
+            "all_four": 0
+          },
+          "cause": {
+            "correct": 73,
+            "all_four": 13
+          },
+          "negation": {
+            "correct": 48,
+            "all_four": 0
+          },
+          "binding": {
+            "correct": 67,
+            "all_four": 7
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 68
+      },
+      "probe153": {
+        "correct": 269,
+        "both_wordings": 128,
+        "both_contexts": 109,
+        "all_four": 49,
+        "rephrase_flips": 13,
+        "context_flips": 69,
+        "by_task": {
+          "negation": {
+            "correct": 49,
+            "all_four": 1
+          },
+          "ambiguity": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "causality": {
+            "correct": 61,
+            "all_four": 9
+          },
+          "uncertain": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 69
+      }
+    },
+    "base1.7B": {
+      "n": 2560,
+      "correct": 1727,
+      "accuracy": 0.674609375,
+      "by_task": {
+        "153_subject": 40,
+        "153_tweet": 41,
+        "153_bbc": 74,
+        "153_hella": 34,
+        "152_movie": 67,
+        "152_paws": 59,
+        "152_emotion": 42,
+        "152_intent2": 76,
+        "15_yelp": 77,
+        "15_climate": 44,
+        "15_ledgar": 77,
+        "15_social": 60,
+        "145_winogrande": 40,
+        "145_wic": 39,
+        "145_mrpc": 48,
+        "145_openbook": 56,
+        "144_winogrande": 41,
+        "144_wic": 34,
+        "144_mrpc": 47,
+        "144_openbook": 48,
+        "143_winogrande": 35,
+        "143_wic": 50,
+        "143_mrpc": 52,
+        "143_openbook": 58,
+        "142_piqa": 53,
+        "142_sciq": 62,
+        "142_cola": 59,
+        "142_poem": 37,
+        "141_news": 64,
+        "141_entity": 79,
+        "141_trec": 62,
+        "141_wiki": 72
+      },
+      "invalid": 0,
+      "brier": 0.4532030664251673,
+      "confidence": 0.7732955126915078,
+      "ece10": 0.10063175526718167,
+      "nll": 0.748372187018671,
+      "by_family": {
+        "bbc": 0.925,
+        "climate": 0.55,
+        "cola": 0.7375,
+        "emotion": 0.525,
+        "entity": 0.9875,
+        "hella": 0.425,
+        "intent2": 0.95,
+        "ledgar": 0.9625,
+        "movie": 0.8375,
+        "mrpc": 0.6125,
+        "news": 0.8,
+        "openbook": 0.675,
+        "paws": 0.7375,
+        "piqa": 0.6625,
+        "poem": 0.4625,
+        "sciq": 0.775,
+        "social": 0.75,
+        "subject": 0.5,
+        "trec": 0.775,
+        "tweet": 0.5125,
+        "wic": 0.5125,
+        "wiki": 0.9,
+        "winogrande": 0.48333333333333334,
+        "yelp": 0.9625
+      },
+      "macro24": 0.709201388888889,
+      "recent640": 0.6765625,
+      "retention1920": 0.6739583333333333,
+      "temperature_used": 7.389056205749512,
+      "probe151": {
+        "correct": 275,
+        "both_wordings": 115,
+        "both_contexts": 129,
+        "all_four": 49,
+        "rephrase_flips": 45,
+        "context_flips": 143,
+        "by_task": {
+          "order": {
+            "correct": 71,
+            "all_four": 11
+          },
+          "cause": {
+            "correct": 78,
+            "all_four": 18
+          },
+          "negation": {
+            "correct": 46,
+            "all_four": 0
+          },
+          "binding": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 129
+      },
+      "probe153": {
+        "correct": 312,
+        "both_wordings": 152,
+        "both_contexts": 152,
+        "all_four": 72,
+        "rephrase_flips": 8,
+        "context_flips": 112,
+        "by_task": {
+          "negation": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "ambiguity": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "causality": {
+            "correct": 73,
+            "all_four": 13
+          },
+          "uncertain": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 112
+      }
+    },
+    "ray1.7B": {
+      "n": 2560,
+      "correct": 1628,
+      "accuracy": 0.6359375,
+      "by_task": {
+        "153_subject": 41,
+        "153_tweet": 43,
+        "153_bbc": 74,
+        "153_hella": 24,
+        "152_movie": 56,
+        "152_paws": 49,
+        "152_emotion": 45,
+        "152_intent2": 75,
+        "15_yelp": 73,
+        "15_climate": 42,
+        "15_ledgar": 76,
+        "15_social": 56,
+        "145_winogrande": 38,
+        "145_wic": 36,
+        "145_mrpc": 56,
+        "145_openbook": 46,
+        "144_winogrande": 39,
+        "144_wic": 32,
+        "144_mrpc": 44,
+        "144_openbook": 42,
+        "143_winogrande": 37,
+        "143_wic": 45,
+        "143_mrpc": 42,
+        "143_openbook": 49,
+        "142_piqa": 49,
+        "142_sciq": 58,
+        "142_cola": 57,
+        "142_poem": 32,
+        "141_news": 62,
+        "141_entity": 78,
+        "141_trec": 63,
+        "141_wiki": 69
+      },
+      "invalid": 0,
+      "brier": 0.4516417436792506,
+      "confidence": 0.708148526756023,
+      "ece10": 0.0796692509247821,
+      "nll": 0.7742493238364071,
+      "by_family": {
+        "bbc": 0.925,
+        "climate": 0.525,
+        "cola": 0.7125,
+        "emotion": 0.5625,
+        "entity": 0.975,
+        "hella": 0.3,
+        "intent2": 0.9375,
+        "ledgar": 0.95,
+        "movie": 0.7,
+        "mrpc": 0.5916666666666667,
+        "news": 0.775,
+        "openbook": 0.5708333333333333,
+        "paws": 0.6125,
+        "piqa": 0.6125,
+        "poem": 0.4,
+        "sciq": 0.725,
+        "social": 0.7,
+        "subject": 0.5125,
+        "trec": 0.7875,
+        "tweet": 0.5375,
+        "wic": 0.4708333333333333,
+        "wiki": 0.8625,
+        "winogrande": 0.475,
+        "yelp": 0.9125
+      },
+      "macro24": 0.6722222222222222,
+      "recent640": 0.6359375,
+      "retention1920": 0.6359375,
+      "temperature_used": 1.6080142259597778,
+      "probe151": {
+        "correct": 265,
+        "both_wordings": 124,
+        "both_contexts": 106,
+        "all_four": 45,
+        "rephrase_flips": 17,
+        "context_flips": 107,
+        "by_task": {
+          "order": {
+            "correct": 60,
+            "all_four": 7
+          },
+          "cause": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "negation": {
+            "correct": 47,
+            "all_four": 0
+          },
+          "binding": {
+            "correct": 79,
+            "all_four": 19
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 106
+      },
+      "probe153": {
+        "correct": 286,
+        "both_wordings": 140,
+        "both_contexts": 126,
+        "all_four": 60,
+        "rephrase_flips": 6,
+        "context_flips": 86,
+        "by_task": {
+          "negation": {
+            "correct": 47,
+            "all_four": 1
+          },
+          "ambiguity": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "causality": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "uncertain": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 86
+      }
+    },
+    "base4B": {
+      "n": 2560,
+      "correct": 1869,
+      "accuracy": 0.730078125,
+      "by_task": {
+        "153_subject": 42,
+        "153_tweet": 41,
+        "153_bbc": 73,
+        "153_hella": 55,
+        "152_movie": 67,
+        "152_paws": 63,
+        "152_emotion": 48,
+        "152_intent2": 76,
+        "15_yelp": 79,
+        "15_climate": 45,
+        "15_ledgar": 78,
+        "15_social": 61,
+        "145_winogrande": 46,
+        "145_wic": 42,
+        "145_mrpc": 46,
+        "145_openbook": 63,
+        "144_winogrande": 55,
+        "144_wic": 44,
+        "144_mrpc": 49,
+        "144_openbook": 70,
+        "143_winogrande": 52,
+        "143_wic": 40,
+        "143_mrpc": 48,
+        "143_openbook": 66,
+        "142_piqa": 69,
+        "142_sciq": 67,
+        "142_cola": 61,
+        "142_poem": 30,
+        "141_news": 71,
+        "141_entity": 78,
+        "141_trec": 67,
+        "141_wiki": 77
+      },
+      "invalid": 0,
+      "brier": 0.43040515404980867,
+      "confidence": 0.8833006986697927,
+      "ece10": 0.15322257366979253,
+      "nll": 0.7790450550080941,
+      "by_family": {
+        "bbc": 0.9125,
+        "climate": 0.5625,
+        "cola": 0.7625,
+        "emotion": 0.6,
+        "entity": 0.975,
+        "hella": 0.6875,
+        "intent2": 0.95,
+        "ledgar": 0.975,
+        "movie": 0.8375,
+        "mrpc": 0.5958333333333333,
+        "news": 0.8875,
+        "openbook": 0.8291666666666667,
+        "paws": 0.7875,
+        "piqa": 0.8625,
+        "poem": 0.375,
+        "sciq": 0.8375,
+        "social": 0.7625,
+        "subject": 0.525,
+        "trec": 0.8375,
+        "tweet": 0.5125,
+        "wic": 0.525,
+        "wiki": 0.9625,
+        "winogrande": 0.6375,
+        "yelp": 0.9875
+      },
+      "macro24": 0.7578125,
+      "recent640": 0.7265625,
+      "retention1920": 0.73125,
+      "temperature_used": 7.389056205749512,
+      "probe151": {
+        "correct": 320,
+        "both_wordings": 160,
+        "both_contexts": 160,
+        "all_four": 80,
+        "rephrase_flips": 0,
+        "context_flips": 160,
+        "by_task": {
+          "order": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "cause": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "negation": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "binding": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 160
+      },
+      "probe153": {
+        "correct": 319,
+        "both_wordings": 159,
+        "both_contexts": 159,
+        "all_four": 79,
+        "rephrase_flips": 1,
+        "context_flips": 119,
+        "by_task": {
+          "negation": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "ambiguity": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "causality": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "uncertain": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 119
+      }
+    },
+    "ray4B": {
+      "n": 2560,
+      "correct": 1902,
+      "accuracy": 0.74296875,
+      "by_task": {
+        "153_subject": 49,
+        "153_tweet": 44,
+        "153_bbc": 73,
+        "153_hella": 54,
+        "152_movie": 70,
+        "152_paws": 65,
+        "152_emotion": 44,
+        "152_intent2": 76,
+        "15_yelp": 79,
+        "15_climate": 45,
+        "15_ledgar": 79,
+        "15_social": 61,
+        "145_winogrande": 47,
+        "145_wic": 44,
+        "145_mrpc": 48,
+        "145_openbook": 62,
+        "144_winogrande": 54,
+        "144_wic": 47,
+        "144_mrpc": 47,
+        "144_openbook": 66,
+        "143_winogrande": 53,
+        "143_wic": 46,
+        "143_mrpc": 49,
+        "143_openbook": 66,
+        "142_piqa": 67,
+        "142_sciq": 68,
+        "142_cola": 64,
+        "142_poem": 40,
+        "141_news": 70,
+        "141_entity": 78,
+        "141_trec": 70,
+        "141_wiki": 77
+      },
+      "invalid": 0,
+      "brier": 0.36502084732120255,
+      "confidence": 0.8271555957967003,
+      "ece10": 0.08570383850635752,
+      "nll": 0.6320106088526691,
+      "by_family": {
+        "bbc": 0.9125,
+        "climate": 0.5625,
+        "cola": 0.8,
+        "emotion": 0.55,
+        "entity": 0.975,
+        "hella": 0.675,
+        "intent2": 0.95,
+        "ledgar": 0.9875,
+        "movie": 0.875,
+        "mrpc": 0.6,
+        "news": 0.875,
+        "openbook": 0.8083333333333333,
+        "paws": 0.8125,
+        "piqa": 0.8375,
+        "poem": 0.5,
+        "sciq": 0.85,
+        "social": 0.7625,
+        "subject": 0.6125,
+        "trec": 0.875,
+        "tweet": 0.55,
+        "wic": 0.5708333333333333,
+        "wiki": 0.9625,
+        "winogrande": 0.6416666666666667,
+        "yelp": 0.9875
+      },
+      "macro24": 0.7722222222222221,
+      "recent640": 0.7421875,
+      "retention1920": 0.7432291666666667,
+      "temperature_used": 1.2214027643203735,
+      "probe151": {
+        "correct": 319,
+        "both_wordings": 159,
+        "both_contexts": 159,
+        "all_four": 79,
+        "rephrase_flips": 1,
+        "context_flips": 159,
+        "by_task": {
+          "order": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "cause": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "negation": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "binding": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 159
+      },
+      "probe153": {
+        "correct": 319,
+        "both_wordings": 159,
+        "both_contexts": 159,
+        "all_four": 79,
+        "rephrase_flips": 1,
+        "context_flips": 119,
+        "by_task": {
+          "negation": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "ambiguity": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "causality": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "uncertain": {
+            "correct": 80,
+            "all_four": 20
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 119
+      }
+    },
+    "nova15": {
+      "n": 2560,
+      "correct": 1676,
+      "accuracy": 0.6546875,
+      "by_task": {
+        "153_subject": 54,
+        "153_tweet": 45,
+        "153_bbc": 69,
+        "153_hella": 31,
+        "152_movie": 63,
+        "152_paws": 59,
+        "152_emotion": 49,
+        "152_intent2": 71,
+        "15_yelp": 74,
+        "15_climate": 47,
+        "15_ledgar": 73,
+        "15_social": 50,
+        "145_winogrande": 45,
+        "145_wic": 43,
+        "145_mrpc": 46,
+        "145_openbook": 40,
+        "144_winogrande": 40,
+        "144_wic": 41,
+        "144_mrpc": 51,
+        "144_openbook": 45,
+        "143_winogrande": 41,
+        "143_wic": 45,
+        "143_mrpc": 47,
+        "143_openbook": 38,
+        "142_piqa": 58,
+        "142_sciq": 56,
+        "142_cola": 53,
+        "142_poem": 53,
+        "141_news": 54,
+        "141_entity": 77,
+        "141_trec": 54,
+        "141_wiki": 64
+      },
+      "invalid": 0,
+      "brier": 0.43032484878023086,
+      "confidence": 0.7026207728482887,
+      "ece10": 0.048390353865327085,
+      "nll": 0.708842773528662,
+      "by_family": {
+        "bbc": 0.8625,
+        "climate": 0.5875,
+        "cola": 0.6625,
+        "emotion": 0.6125,
+        "entity": 0.9625,
+        "hella": 0.3875,
+        "intent2": 0.8875,
+        "ledgar": 0.9125,
+        "movie": 0.7875,
+        "mrpc": 0.6,
+        "news": 0.675,
+        "openbook": 0.5125,
+        "paws": 0.7375,
+        "piqa": 0.725,
+        "poem": 0.6625,
+        "sciq": 0.7,
+        "social": 0.625,
+        "subject": 0.675,
+        "trec": 0.675,
+        "tweet": 0.5625,
+        "wic": 0.5375,
+        "wiki": 0.8,
+        "winogrande": 0.525,
+        "yelp": 0.925
+      },
+      "macro24": 0.6916666666666668,
+      "recent640": 0.6890625,
+      "retention1920": 0.6432291666666666,
+      "temperature_used": 1.0253150463104248,
+      "probe151": {
+        "correct": 198,
+        "both_wordings": 69,
+        "both_contexts": 75,
+        "all_four": 20,
+        "rephrase_flips": 60,
+        "context_flips": 112,
+        "by_task": {
+          "order": {
+            "correct": 25,
+            "all_four": 0
+          },
+          "cause": {
+            "correct": 80,
+            "all_four": 20
+          },
+          "negation": {
+            "correct": 42,
+            "all_four": 0
+          },
+          "binding": {
+            "correct": 51,
+            "all_four": 0
+          }
+        },
+        "change_pairs": 160,
+        "changed_correct": 75
+      },
+      "probe153": {
+        "correct": 262,
+        "both_wordings": 107,
+        "both_contexts": 122,
+        "all_four": 46,
+        "rephrase_flips": 48,
+        "context_flips": 113,
+        "by_task": {
+          "negation": {
+            "correct": 69,
+            "all_four": 9
+          },
+          "ambiguity": {
+            "correct": 79,
+            "all_four": 19
+          },
+          "causality": {
+            "correct": 78,
+            "all_four": 18
+          },
+          "uncertain": {
+            "correct": 36,
+            "all_four": 0
+          }
+        },
+        "change_pairs": 120,
+        "changed_correct": 106
+      }
+    }
+  },
+  "delta": {
+    "base0.6B-jev": {
+      "pp": -30.625,
+      "ci95": [
+        -32.6953125,
+        -28.59375
+      ],
+      "wins": 139,
+      "losses": 923,
+      "both": 1264,
+      "task_ci95": [
+        -35.5078125,
+        -25.703125
+      ],
+      "tasks_won": 0,
+      "tasks_lost": 32
+    },
+    "ray0.6B-jev": {
+      "pp": -23.2421875,
+      "ci95": [
+        -25.1962890625,
+        -21.25
+      ],
+      "wins": 146,
+      "losses": 741,
+      "both": 1446,
+      "task_ci95": [
+        -28.0078125,
+        -18.4765625
+      ],
+      "tasks_won": 0,
+      "tasks_lost": 32
+    },
+    "base1.7B-jev": {
+      "pp": -17.96875,
+      "ci95": [
+        -19.7265625,
+        -16.1328125
+      ],
+      "wins": 114,
+      "losses": 574,
+      "both": 1613,
+      "task_ci95": [
+        -22.7734375,
+        -13.553710937500014
+      ],
+      "tasks_won": 0,
+      "tasks_lost": 32
+    },
+    "ray1.7B-jev": {
+      "pp": -21.8359375,
+      "ci95": [
+        -23.7109375,
+        -19.9609375
+      ],
+      "wins": 120,
+      "losses": 679,
+      "both": 1508,
+      "task_ci95": [
+        -26.8359375,
+        -17.03125
+      ],
+      "tasks_won": 0,
+      "tasks_lost": 32
+    },
+    "base4B-jev": {
+      "pp": -12.421875,
+      "ci95": [
+        -14.1015625,
+        -10.7421875
+      ],
+      "wins": 108,
+      "losses": 426,
+      "both": 1761,
+      "task_ci95": [
+        -15.9765625,
+        -9.178710937500014
+      ],
+      "tasks_won": 1,
+      "tasks_lost": 30
+    },
+    "ray4B-jev": {
+      "pp": -11.1328125,
+      "ci95": [
+        -12.8515625,
+        -9.4921875
+      ],
+      "wins": 118,
+      "losses": 403,
+      "both": 1784,
+      "task_ci95": [
+        -14.453125,
+        -8.125
+      ],
+      "tasks_won": 1,
+      "tasks_lost": 29
+    },
+    "nova15-jev": {
+      "pp": -19.9609375,
+      "ci95": [
+        -21.9140625,
+        -18.0078125
+      ],
+      "wins": 154,
+      "losses": 665,
+      "both": 1522,
+      "task_ci95": [
+        -24.84375,
+        -15.234375
+      ],
+      "tasks_won": 1,
+      "tasks_lost": 30
+    },
+    "ray0.6B-base0.6B": {
+      "pp": 7.3828125,
+      "ci95": [
+        5.5078125,
+        9.4140625
+      ],
+      "wins": 446,
+      "losses": 257,
+      "both": 1146,
+      "task_ci95": [
+        4.1796875,
+        10.703125
+      ],
+      "tasks_won": 26,
+      "tasks_lost": 4
+    },
+    "ray1.7B-base1.7B": {
+      "pp": -3.8671875,
+      "ci95": [
+        -5.2734375,
+        -2.5390625
+      ],
+      "wins": 119,
+      "losses": 218,
+      "both": 1509,
+      "task_ci95": [
+        -5.6640625,
+        -1.9921875
+      ],
+      "tasks_won": 6,
+      "tasks_lost": 25
+    },
+    "ray4B-base4B": {
+      "pp": 1.2890625,
+      "ci95": [
+        0.4296875,
+        2.1484375
+      ],
+      "wins": 83,
+      "losses": 50,
+      "both": 1819,
+      "task_ci95": [
+        0.1171875,
+        2.6171875
+      ],
+      "tasks_won": 16,
+      "tasks_lost": 8
+    },
+    "ray1.7B-ray0.6B": {
+      "pp": 1.40625,
+      "ci95": [
+        -0.7421875,
+        3.59375
+      ],
+      "wins": 434,
+      "losses": 398,
+      "both": 1194,
+      "task_ci95": [
+        -1.4453125,
+        4.2578125
+      ],
+      "tasks_won": 19,
+      "tasks_lost": 12
+    },
+    "ray4B-ray1.7B": {
+      "pp": 10.703125,
+      "ci95": [
+        8.5546875,
+        12.7734375
+      ],
+      "wins": 533,
+      "losses": 259,
+      "both": 1369,
+      "task_ci95": [
+        7.4599609375,
+        14.0625
+      ],
+      "tasks_won": 28,
+      "tasks_lost": 3
+    },
+    "ray4B-ray0.6B": {
+      "pp": 12.109375,
+      "ci95": [
+        10.078125,
+        14.1015625
+      ],
+      "wins": 534,
+      "losses": 224,
+      "both": 1368,
+      "task_ci95": [
+        8.4375,
+        15.977539062499986
+      ],
+      "tasks_won": 29,
+      "tasks_lost": 3
+    },
+    "base1.7B-base0.6B": {
+      "pp": 12.65625,
+      "ci95": [
+        10.390625,
+        14.8828125
+      ],
+      "wins": 640,
+      "losses": 316,
+      "both": 1087,
+      "task_ci95": [
+        8.1630859375,
+        17.34375
+      ],
+      "tasks_won": 25,
+      "tasks_lost": 6
+    },
+    "base4B-base1.7B": {
+      "pp": 5.546875,
+      "ci95": [
+        3.59375,
+        7.421875
+      ],
+      "wins": 404,
+      "losses": 262,
+      "both": 1465,
+      "task_ci95": [
+        2.5,
+        8.6328125
+      ],
+      "tasks_won": 23,
+      "tasks_lost": 6
+    },
+    "base4B-base0.6B": {
+      "pp": 18.203125,
+      "ci95": [
+        16.09375,
+        20.3515625
+      ],
+      "wins": 708,
+      "losses": 242,
+      "both": 1161,
+      "task_ci95": [
+        12.8115234375,
+        23.9453125
+      ],
+      "tasks_won": 28,
+      "tasks_lost": 3
+    },
+    "ray0.6B-nova15": {
+      "pp": -3.28125,
+      "ci95": [
+        -4.921875,
+        -1.5625
+      ],
+      "wins": 212,
+      "losses": 296,
+      "both": 1380,
+      "task_ci95": [
+        -4.9609375,
+        -1.6015625
+      ],
+      "tasks_won": 8,
+      "tasks_lost": 21
+    },
+    "ray1.7B-nova15": {
+      "pp": -1.875,
+      "ci95": [
+        -3.984375,
+        0.234375
+      ],
+      "wins": 376,
+      "losses": 424,
+      "both": 1252,
+      "task_ci95": [
+        -5.0390625,
+        1.171875
+      ],
+      "tasks_won": 13,
+      "tasks_lost": 18
+    },
+    "ray4B-nova15": {
+      "pp": 8.828125,
+      "ci95": [
+        6.8359375,
+        10.78125
+      ],
+      "wins": 468,
+      "losses": 242,
+      "both": 1434,
+      "task_ci95": [
+        4.9609375,
+        12.734375
+      ],
+      "tasks_won": 26,
+      "tasks_lost": 6
+    },
+    "base0.6B-nova15": {
+      "pp": -10.6640625,
+      "ci95": [
+        -12.7734375,
+        -8.671875
+      ],
+      "wins": 255,
+      "losses": 528,
+      "both": 1148,
+      "task_ci95": [
+        -14.140625,
+        -7.265625
+      ],
+      "tasks_won": 4,
+      "tasks_lost": 27
+    }
+  },
+  "uniform": 0.38645833333333335,
+  "majority_position": 0.44218749999999996
+}

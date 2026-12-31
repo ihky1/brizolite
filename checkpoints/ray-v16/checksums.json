@@ -1,0 +1,13 @@
+{
+  "base0.6B.json": "2474576fe53bd54da2e1eae7595bc874850790716fa4e4f85561438de7196b93",
+  "base1.7B.json": "bdb51e8b8283f1c0a6ad12bf07120b4a27ce40740ba6be80d2386b38114d8f02",
+  "base4B.json": "3c79267551ba383ebedc57e6ab22527bc9e553f8834849da4eb847db265c07c9",
+  "nova15.json": "8ed072ae6c50d5a00ddac812d313da48b5641ec3c510077ce59971dba42c1edb",
+  "ray0.6B.json": "74d2a3e09e08d84d4e5c2fe4d9a964c3e267f1e5be240be808a49e3c31c73d88",
+  "ray0.6B.safetensors": "3ae36ecbbeca5bf589ccdea41a1ee38c674b9b39b28a68c472c771d4fd93bbbb",
+  "ray1.7B.json": "99528a4514dd732516a1c01d887a98ea0dcfe3e5c6b63eae1dbaf066cfaf4bf1",
+  "ray1.7B.safetensors": "221e2da947553c32336477793a141d39402aa556098a60ad5257c9fd16e0f2c3",
+  "ray4B.json": "f695cc289ea0bfc25afe7cb0d1bbf507cac33708ba58930e662dbaadadad2896",
+  "ray4B.safetensors": "bc788c566750e73c1e8cbf59e3ce940af0880c8841870e4f64624cf4e57b781d",
+  "training.json": "2b26f3be640ce57eb0cd27f411f0907bd0e5205bb45b58992f1dceee68cfeadd"
+}
