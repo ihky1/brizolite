@@ -1,0 +1,67 @@
+{
+  "digest": "e399075ba3c6e44785ecce1c67b35ec8a4140389618c8d2aeeccd522ec45f781",
+  "sources": {
+    "tweet": {
+      "manifest": "ray-v15.3/external.json",
+      "sha256": "d6bcf4eae70637cacc9239773684a37cbfa3ef98fde5f173355651afee477862"
+    },
+    "winogrande": {
+      "manifest": "ray-v14.3/data.json",
+      "sha256": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+    },
+    "wic": {
+      "manifest": "ray-v14.3/data.json",
+      "sha256": "22cc5df62bf76c8ed47ea0c92b4bb1bce698984ac1c10493250365d3419ac6da"
+    },
+    "copa": {
+      "repo": "aps/super_glue",
+      "revision": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+      "license": [
+        "other"
+      ],
+      "file": "copa/validation-00000-of-00001.parquet",
+      "sha256": "247a7f586c5cc706eb18a15ad20f1a5b543b9c7af0df4161df138a25edc95d67"
+    },
+    "piqa": {
+      "manifest": "ray-v14.2/data.json",
+      "sha256": "40e1677bba609c8801deacc171d76f3e24c083f365c95a1cbda7520c923dfea2"
+    },
+    "hella": {
+      "manifest": "ray-v15.3/external.json",
+      "sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+    },
+    "social": {
+      "manifest": "ray-v15/external.json",
+      "sha256": "23c22ee065bf57b77b775f1c90e7a277a39fd39d386bd7bcc9e3f212e3f35197"
+    },
+    "openbook": {
+      "manifest": "ray-v14.3/data.json",
+      "sha256": "35370b9cfee8c1ff325ccc74adc434d12c47ca0ac3244aa87f3fa77069285206"
+    },
+    "irony": {
+      "repo": "cardiffnlp/tweet_eval",
+      "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+      "license": [
+        "unknown"
+      ],
+      "file": "irony/train-00000-of-00001.parquet",
+      "sha256": "541de8c14f53024660fa5ae1534489b51106c5f4905da294e47ded7e09d73ad0"
+    },
+    "word": {
+      "repo": "aps/super_glue",
+      "revision": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+      "license": [
+        "other"
+      ],
+      "file": "wic/train-00000-of-00001.parquet",
+      "sha256": "d6d2231730f52800dba48219790ee9b76381bbba7c99ea76047081631877ec80"
+    },
+    "wino": {
+      "repo": "allenai/winogrande",
+      "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "license": "unspecified",
+      "file": "winogrande_xl/train-00000-of-00001.parquet",
+      "sha256": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399"
+    }
+  }
+}

@@ -1,0 +1,1942 @@
+{
+  "fresh": {
+    "models": {
+      "jev": {
+        "n": 640,
+        "correct": 573,
+        "accuracy": 0.8953125,
+        "by_task": {
+          "tweet": 71,
+          "winogrande": 74,
+          "wic": 58,
+          "copa": 80,
+          "piqa": 76,
+          "hella": 70,
+          "social": 70,
+          "openbook": 74
+        },
+        "invalid": 0,
+        "brier": 0.1534709375,
+        "confidence": 0.913484375,
+        "ece10": 0.027421874999999995,
+        "nll": 0.37053397482069633
+      },
+      "nova16": {
+        "n": 640,
+        "correct": 452,
+        "accuracy": 0.70625,
+        "by_task": {
+          "tweet": 47,
+          "winogrande": 47,
+          "wic": 42,
+          "copa": 75,
+          "piqa": 67,
+          "hella": 54,
+          "social": 56,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.40945841747954104,
+        "confidence": 0.7607622478792526,
+        "ece10": 0.06377160494121088,
+        "nll": 0.6669664786328963
+      },
+      "combined": {
+        "n": 640,
+        "correct": 453,
+        "accuracy": 0.7078125,
+        "by_task": {
+          "tweet": 45,
+          "winogrande": 49,
+          "wic": 44,
+          "copa": 75,
+          "piqa": 67,
+          "hella": 53,
+          "social": 57,
+          "openbook": 63
+        },
+        "invalid": 0,
+        "brier": 0.3945756202066465,
+        "confidence": 0.7612147253538325,
+        "ece10": 0.05340222535383243,
+        "nll": 0.6334233355253167,
+        "transitions": {
+          "tweet": {
+            "fixed": 0,
+            "lost": 2,
+            "retained": 45
+          },
+          "winogrande": {
+            "fixed": 4,
+            "lost": 2,
+            "retained": 45
+          },
+          "wic": {
+            "fixed": 3,
+            "lost": 1,
+            "retained": 41
+          },
+          "copa": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 75
+          },
+          "piqa": {
+            "fixed": 1,
+            "lost": 1,
+            "retained": 66
+          },
+          "hella": {
+            "fixed": 1,
+            "lost": 2,
+            "retained": 52
+          },
+          "social": {
+            "fixed": 1,
+            "lost": 0,
+            "retained": 56
+          },
+          "openbook": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 63
+          }
+        },
+        "preserved_fraction": 0.9800884955752213,
+        "recovered_fraction": 0.05319148936170213
+      },
+      "gold": {
+        "n": 640,
+        "correct": 467,
+        "accuracy": 0.7296875,
+        "by_task": {
+          "tweet": 52,
+          "winogrande": 49,
+          "wic": 54,
+          "copa": 73,
+          "piqa": 64,
+          "hella": 54,
+          "social": 57,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.3571293666159931,
+        "confidence": 0.7055207017081642,
+        "ece10": 0.033360078514393536,
+        "nll": 0.5800000605737703,
+        "preserved_fraction": 0.915929203539823,
+        "recovered_fraction": 0.28191489361702127
+      },
+      "distill": {
+        "n": 640,
+        "correct": 456,
+        "accuracy": 0.7125,
+        "by_task": {
+          "tweet": 44,
+          "winogrande": 51,
+          "wic": 47,
+          "copa": 73,
+          "piqa": 67,
+          "hella": 52,
+          "social": 58,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.3842636831010039,
+        "confidence": 0.7545198808780574,
+        "ece10": 0.04648984080983035,
+        "nll": 0.6198921260819533,
+        "preserved_fraction": 0.9557522123893806,
+        "recovered_fraction": 0.1276595744680851
+      },
+      "protect": {
+        "n": 640,
+        "correct": 456,
+        "accuracy": 0.7125,
+        "by_task": {
+          "tweet": 46,
+          "winogrande": 49,
+          "wic": 48,
+          "copa": 75,
+          "piqa": 66,
+          "hella": 53,
+          "social": 56,
+          "openbook": 63
+        },
+        "invalid": 0,
+        "brier": 0.3697050842654777,
+        "confidence": 0.7281889467800549,
+        "ece10": 0.022974279048824934,
+        "nll": 0.5958476996709002,
+        "preserved_fraction": 0.9823008849557522,
+        "recovered_fraction": 0.06382978723404255
+      }
+    },
+    "delta": {
+      "combined-nova16": {
+        "pp": 0.15625,
+        "ci95": [
+          -1.09375,
+          1.40625
+        ],
+        "wins": 10,
+        "losses": 9,
+        "both": 443,
+        "task_ci95": [
+          -0.9375,
+          1.40625
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 3
+      },
+      "combined-jev": {
+        "pp": -18.75,
+        "ci95": [
+          -22.34375,
+          -15.3125
+        ],
+        "wins": 19,
+        "losses": 139,
+        "both": 434,
+        "task_ci95": [
+          -25.0,
+          -12.96875
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 8
+      },
+      "nova16-jev": {
+        "pp": -18.90625,
+        "ci95": [
+          -22.5,
+          -15.46875
+        ],
+        "wins": 20,
+        "losses": 141,
+        "both": 432,
+        "task_ci95": [
+          -25.15625,
+          -13.125
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 8
+      },
+      "combined-gold": {
+        "pp": -2.1875,
+        "ci95": [
+          -4.84375,
+          0.625
+        ],
+        "wins": 33,
+        "losses": 47,
+        "both": 420,
+        "task_ci95": [
+          -6.25,
+          1.09375
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 4
+      },
+      "gold-nova16": {
+        "pp": 2.34375,
+        "ci95": [
+          -0.47265624999999867,
+          5.15625
+        ],
+        "wins": 53,
+        "losses": 38,
+        "both": 414,
+        "task_ci95": [
+          -1.09375,
+          6.71875
+        ],
+        "tasks_won": 4,
+        "tasks_lost": 2
+      },
+      "gold-jev": {
+        "pp": -16.5625,
+        "ci95": [
+          -20.0,
+          -13.121093750000057
+        ],
+        "wins": 20,
+        "losses": 126,
+        "both": 447,
+        "task_ci95": [
+          -22.1875,
+          -11.40625
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 8
+      },
+      "protect-nova16": {
+        "pp": 0.625,
+        "ci95": [
+          -0.78125,
+          1.875
+        ],
+        "wins": 12,
+        "losses": 8,
+        "both": 444,
+        "task_ci95": [
+          -0.9375,
+          2.96875
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 4
+      },
+      "distill-nova16": {
+        "pp": 0.625,
+        "ci95": [
+          -1.40625,
+          2.65625
+        ],
+        "wins": 24,
+        "losses": 20,
+        "both": 432,
+        "task_ci95": [
+          -1.5625,
+          3.125
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 3
+      },
+      "combined-protect": {
+        "pp": -0.46875,
+        "ci95": [
+          -1.40625,
+          0.46875
+        ],
+        "wins": 3,
+        "losses": 6,
+        "both": 450,
+        "task_ci95": [
+          -1.875,
+          0.625
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 2
+      },
+      "combined-distill": {
+        "pp": -0.46875,
+        "ci95": [
+          -2.03125,
+          1.09375
+        ],
+        "wins": 12,
+        "losses": 15,
+        "both": 441,
+        "task_ci95": [
+          -1.875,
+          0.78125
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 4
+      },
+      "protect-gold": {
+        "pp": -1.71875,
+        "ci95": [
+          -4.21875,
+          0.9375
+        ],
+        "wins": 31,
+        "losses": 42,
+        "both": 425,
+        "task_ci95": [
+          -4.375,
+          0.625
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 5
+      },
+      "distill-gold": {
+        "pp": -1.71875,
+        "ci95": [
+          -4.21875,
+          0.78125
+        ],
+        "wins": 29,
+        "losses": 40,
+        "both": 427,
+        "task_ci95": [
+          -5.3125,
+          1.25
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 3
+      }
+    },
+    "uniform": 0.4166666666666667,
+    "majority_position": 0.4703125
+  },
+  "retention": {
+    "models": {
+      "jev": {
+        "n": 2560,
+        "correct": 2187,
+        "accuracy": 0.854296875,
+        "by_task": {
+          "153_subject": 49,
+          "153_tweet": 70,
+          "153_bbc": 78,
+          "153_hella": 63,
+          "152_movie": 75,
+          "152_paws": 71,
+          "152_emotion": 51,
+          "152_intent2": 80,
+          "15_yelp": 80,
+          "15_climate": 52,
+          "15_ledgar": 79,
+          "15_social": 68,
+          "145_winogrande": 74,
+          "145_wic": 55,
+          "145_mrpc": 59,
+          "145_openbook": 75,
+          "144_winogrande": 75,
+          "144_wic": 62,
+          "144_mrpc": 57,
+          "144_openbook": 74,
+          "143_winogrande": 73,
+          "143_wic": 58,
+          "143_mrpc": 60,
+          "143_openbook": 77,
+          "142_piqa": 77,
+          "142_sciq": 75,
+          "142_cola": 65,
+          "142_poem": 53,
+          "141_news": 71,
+          "141_entity": 80,
+          "141_trec": 77,
+          "141_wiki": 74
+        },
+        "invalid": 0,
+        "brier": 0.217202421875,
+        "confidence": 0.9188515624999999,
+        "ece10": 0.0645546875,
+        "nll": 0.8608088134230399
+      },
+      "nova16": {
+        "n": 2560,
+        "correct": 1902,
+        "accuracy": 0.74296875,
+        "by_task": {
+          "153_subject": 49,
+          "153_tweet": 44,
+          "153_bbc": 73,
+          "153_hella": 54,
+          "152_movie": 70,
+          "152_paws": 65,
+          "152_emotion": 44,
+          "152_intent2": 76,
+          "15_yelp": 79,
+          "15_climate": 45,
+          "15_ledgar": 79,
+          "15_social": 61,
+          "145_winogrande": 47,
+          "145_wic": 44,
+          "145_mrpc": 48,
+          "145_openbook": 62,
+          "144_winogrande": 54,
+          "144_wic": 47,
+          "144_mrpc": 47,
+          "144_openbook": 66,
+          "143_winogrande": 53,
+          "143_wic": 46,
+          "143_mrpc": 49,
+          "143_openbook": 66,
+          "142_piqa": 67,
+          "142_sciq": 68,
+          "142_cola": 64,
+          "142_poem": 40,
+          "141_news": 70,
+          "141_entity": 78,
+          "141_trec": 70,
+          "141_wiki": 77
+        },
+        "invalid": 0,
+        "brier": 0.36502079099336554,
+        "confidence": 0.8271556139907925,
+        "ece10": 0.0857038637981409,
+        "nll": 0.6320105545269663
+      },
+      "combined": {
+        "n": 2560,
+        "correct": 1897,
+        "accuracy": 0.741015625,
+        "by_task": {
+          "153_subject": 51,
+          "153_tweet": 44,
+          "153_bbc": 73,
+          "153_hella": 53,
+          "152_movie": 70,
+          "152_paws": 62,
+          "152_emotion": 44,
+          "152_intent2": 77,
+          "15_yelp": 79,
+          "15_climate": 45,
+          "15_ledgar": 79,
+          "15_social": 62,
+          "145_winogrande": 49,
+          "145_wic": 42,
+          "145_mrpc": 46,
+          "145_openbook": 62,
+          "144_winogrande": 54,
+          "144_wic": 47,
+          "144_mrpc": 47,
+          "144_openbook": 66,
+          "143_winogrande": 54,
+          "143_wic": 46,
+          "143_mrpc": 49,
+          "143_openbook": 65,
+          "142_piqa": 66,
+          "142_sciq": 68,
+          "142_cola": 63,
+          "142_poem": 40,
+          "141_news": 70,
+          "141_entity": 78,
+          "141_trec": 70,
+          "141_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.3557465320342936,
+        "confidence": 0.8246752477734202,
+        "ece10": 0.08526413183613749,
+        "nll": 0.6057473389765916,
+        "transitions": {
+          "153_subject": {
+            "fixed": 2,
+            "lost": 0,
+            "retained": 49
+          },
+          "153_tweet": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 44
+          },
+          "153_bbc": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 73
+          },
+          "153_hella": {
+            "fixed": 1,
+            "lost": 2,
+            "retained": 52
+          },
+          "152_movie": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 70
+          },
+          "152_paws": {
+            "fixed": 0,
+            "lost": 3,
+            "retained": 62
+          },
+          "152_emotion": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 44
+          },
+          "152_intent2": {
+            "fixed": 1,
+            "lost": 0,
+            "retained": 76
+          },
+          "15_yelp": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 79
+          },
+          "15_climate": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 45
+          },
+          "15_ledgar": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 79
+          },
+          "15_social": {
+            "fixed": 1,
+            "lost": 0,
+            "retained": 61
+          },
+          "145_winogrande": {
+            "fixed": 4,
+            "lost": 2,
+            "retained": 45
+          },
+          "145_wic": {
+            "fixed": 2,
+            "lost": 4,
+            "retained": 40
+          },
+          "145_mrpc": {
+            "fixed": 1,
+            "lost": 3,
+            "retained": 45
+          },
+          "145_openbook": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 62
+          },
+          "144_winogrande": {
+            "fixed": 2,
+            "lost": 2,
+            "retained": 52
+          },
+          "144_wic": {
+            "fixed": 3,
+            "lost": 3,
+            "retained": 44
+          },
+          "144_mrpc": {
+            "fixed": 2,
+            "lost": 2,
+            "retained": 45
+          },
+          "144_openbook": {
+            "fixed": 1,
+            "lost": 1,
+            "retained": 65
+          },
+          "143_winogrande": {
+            "fixed": 1,
+            "lost": 0,
+            "retained": 53
+          },
+          "143_wic": {
+            "fixed": 3,
+            "lost": 3,
+            "retained": 43
+          },
+          "143_mrpc": {
+            "fixed": 1,
+            "lost": 1,
+            "retained": 48
+          },
+          "143_openbook": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 65
+          },
+          "142_piqa": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 66
+          },
+          "142_sciq": {
+            "fixed": 1,
+            "lost": 1,
+            "retained": 67
+          },
+          "142_cola": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 63
+          },
+          "142_poem": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 40
+          },
+          "141_news": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 70
+          },
+          "141_entity": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 78
+          },
+          "141_trec": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 70
+          },
+          "141_wiki": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 76
+          }
+        },
+        "preserved_fraction": 0.9837013669821241,
+        "recovered_fraction": 0.03951367781155015
+      },
+      "gold": {
+        "n": 2560,
+        "correct": 1925,
+        "accuracy": 0.751953125,
+        "by_task": {
+          "153_subject": 56,
+          "153_tweet": 53,
+          "153_bbc": 73,
+          "153_hella": 57,
+          "152_movie": 69,
+          "152_paws": 61,
+          "152_emotion": 44,
+          "152_intent2": 77,
+          "15_yelp": 79,
+          "15_climate": 43,
+          "15_ledgar": 79,
+          "15_social": 59,
+          "145_winogrande": 51,
+          "145_wic": 53,
+          "145_mrpc": 46,
+          "145_openbook": 61,
+          "144_winogrande": 55,
+          "144_wic": 49,
+          "144_mrpc": 46,
+          "144_openbook": 66,
+          "143_winogrande": 54,
+          "143_wic": 52,
+          "143_mrpc": 49,
+          "143_openbook": 65,
+          "142_piqa": 64,
+          "142_sciq": 69,
+          "142_cola": 57,
+          "142_poem": 44,
+          "141_news": 70,
+          "141_entity": 78,
+          "141_trec": 70,
+          "141_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.33478259716819914,
+        "confidence": 0.7727853596821872,
+        "ece10": 0.028905898290646638,
+        "nll": 0.5637643761432322,
+        "preserved_fraction": 0.9363827549947423,
+        "recovered_fraction": 0.2188449848024316
+      },
+      "distill": {
+        "n": 2560,
+        "correct": 1902,
+        "accuracy": 0.74296875,
+        "by_task": {
+          "153_subject": 50,
+          "153_tweet": 45,
+          "153_bbc": 73,
+          "153_hella": 53,
+          "152_movie": 69,
+          "152_paws": 61,
+          "152_emotion": 43,
+          "152_intent2": 77,
+          "15_yelp": 79,
+          "15_climate": 46,
+          "15_ledgar": 79,
+          "15_social": 62,
+          "145_winogrande": 50,
+          "145_wic": 43,
+          "145_mrpc": 46,
+          "145_openbook": 63,
+          "144_winogrande": 54,
+          "144_wic": 47,
+          "144_mrpc": 49,
+          "144_openbook": 68,
+          "143_winogrande": 54,
+          "143_wic": 46,
+          "143_mrpc": 49,
+          "143_openbook": 64,
+          "142_piqa": 65,
+          "142_sciq": 69,
+          "142_cola": 60,
+          "142_poem": 45,
+          "141_news": 70,
+          "141_entity": 78,
+          "141_trec": 69,
+          "141_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.35140854621609136,
+        "confidence": 0.8170416171278536,
+        "ece10": 0.07881981392887602,
+        "nll": 0.6005232314467623,
+        "preserved_fraction": 0.9605678233438486,
+        "recovered_fraction": 0.11398176291793313
+      },
+      "protect": {
+        "n": 2560,
+        "correct": 1911,
+        "accuracy": 0.746484375,
+        "by_task": {
+          "153_subject": 50,
+          "153_tweet": 47,
+          "153_bbc": 73,
+          "153_hella": 53,
+          "152_movie": 70,
+          "152_paws": 63,
+          "152_emotion": 44,
+          "152_intent2": 77,
+          "15_yelp": 79,
+          "15_climate": 44,
+          "15_ledgar": 79,
+          "15_social": 62,
+          "145_winogrande": 49,
+          "145_wic": 48,
+          "145_mrpc": 46,
+          "145_openbook": 62,
+          "144_winogrande": 55,
+          "144_wic": 48,
+          "144_mrpc": 48,
+          "144_openbook": 66,
+          "143_winogrande": 54,
+          "143_wic": 47,
+          "143_mrpc": 50,
+          "143_openbook": 65,
+          "142_piqa": 64,
+          "142_sciq": 68,
+          "142_cola": 63,
+          "142_poem": 42,
+          "141_news": 70,
+          "141_entity": 78,
+          "141_trec": 70,
+          "141_wiki": 77
+        },
+        "invalid": 0,
+        "brier": 0.339951203303806,
+        "confidence": 0.7978054733926261,
+        "ece10": 0.05469009320677594,
+        "nll": 0.5740626555471231,
+        "preserved_fraction": 0.9837013669821241,
+        "recovered_fraction": 0.060790273556231005
+      }
+    },
+    "delta": {
+      "combined-nova16": {
+        "pp": -0.1953125,
+        "ci95": [
+          -0.7421875,
+          0.390625
+        ],
+        "wins": 26,
+        "losses": 31,
+        "both": 1871,
+        "task_ci95": [
+          -0.625,
+          0.234375
+        ],
+        "tasks_won": 5,
+        "tasks_lost": 8
+      },
+      "combined-jev": {
+        "pp": -11.328125,
+        "ci95": [
+          -13.0078125,
+          -9.6484375
+        ],
+        "wins": 117,
+        "losses": 407,
+        "both": 1780,
+        "task_ci95": [
+          -14.53125,
+          -8.359375
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 29
+      },
+      "nova16-jev": {
+        "pp": -11.1328125,
+        "ci95": [
+          -12.8515625,
+          -9.4921875
+        ],
+        "wins": 118,
+        "losses": 403,
+        "both": 1784,
+        "task_ci95": [
+          -14.453125,
+          -8.125
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 29
+      },
+      "combined-gold": {
+        "pp": -1.09375,
+        "ci95": [
+          -2.2265625,
+          0.078125
+        ],
+        "wins": 103,
+        "losses": 131,
+        "both": 1794,
+        "task_ci95": [
+          -2.6171875,
+          0.234375
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 10
+      },
+      "gold-nova16": {
+        "pp": 0.8984375,
+        "ci95": [
+          -0.3125,
+          2.109375
+        ],
+        "wins": 144,
+        "losses": 121,
+        "both": 1781,
+        "task_ci95": [
+          -0.5859375,
+          2.4609375
+        ],
+        "tasks_won": 12,
+        "tasks_lost": 11
+      },
+      "gold-jev": {
+        "pp": -10.234375,
+        "ci95": [
+          -11.8359375,
+          -8.5546875
+        ],
+        "wins": 126,
+        "losses": 388,
+        "both": 1799,
+        "task_ci95": [
+          -13.0859375,
+          -7.421875
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 29
+      },
+      "protect-nova16": {
+        "pp": 0.3515625,
+        "ci95": [
+          -0.2734375,
+          0.9765625
+        ],
+        "wins": 40,
+        "losses": 31,
+        "both": 1871,
+        "task_ci95": [
+          -0.234375,
+          0.9765625
+        ],
+        "tasks_won": 13,
+        "tasks_lost": 7
+      },
+      "distill-nova16": {
+        "pp": 0.0,
+        "ci95": [
+          -0.9375,
+          0.9375
+        ],
+        "wins": 75,
+        "losses": 75,
+        "both": 1827,
+        "task_ci95": [
+          -0.78125,
+          0.78125
+        ],
+        "tasks_won": 12,
+        "tasks_lost": 11
+      },
+      "combined-protect": {
+        "pp": -0.546875,
+        "ci95": [
+          -1.09375,
+          0.0
+        ],
+        "wins": 19,
+        "losses": 33,
+        "both": 1878,
+        "task_ci95": [
+          -1.171875,
+          -0.0390625
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 10
+      },
+      "combined-distill": {
+        "pp": -0.1953125,
+        "ci95": [
+          -0.9375,
+          0.546875
+        ],
+        "wins": 44,
+        "losses": 49,
+        "both": 1853,
+        "task_ci95": [
+          -0.78125,
+          0.3515625
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 9
+      },
+      "protect-gold": {
+        "pp": -0.546875,
+        "ci95": [
+          -1.6015625,
+          0.546875
+        ],
+        "wins": 91,
+        "losses": 105,
+        "both": 1820,
+        "task_ci95": [
+          -1.6796875,
+          0.5087890624999858
+        ],
+        "tasks_won": 9,
+        "tasks_lost": 9
+      },
+      "distill-gold": {
+        "pp": -0.8984375,
+        "ci95": [
+          -2.03125,
+          0.234375
+        ],
+        "wins": 100,
+        "losses": 123,
+        "both": 1802,
+        "task_ci95": [
+          -2.3046875,
+          0.3515625
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 11
+      }
+    },
+    "uniform": 0.38645833333333335,
+    "majority_position": 0.44218749999999996
+  },
+  "probe151": {
+    "nova16": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "combined": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "gold": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "distill": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "protect": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    }
+  },
+  "probe153": {
+    "nova16": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "combined": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "gold": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "distill": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "protect": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    }
+  },
+  "focus": {
+    "models": {
+      "jev": {
+        "n": 240,
+        "correct": 203,
+        "accuracy": 0.8458333333333333,
+        "by_task": {
+          "tweet": 71,
+          "winogrande": 74,
+          "wic": 58
+        },
+        "invalid": 0,
+        "brier": 0.23447500000000004,
+        "confidence": 0.8885833333333333,
+        "ece10": 0.04291666666666665,
+        "nll": 0.4020568587569116
+      },
+      "nova16": {
+        "n": 240,
+        "correct": 136,
+        "accuracy": 0.5666666666666667,
+        "by_task": {
+          "tweet": 47,
+          "winogrande": 47,
+          "wic": 42
+        },
+        "invalid": 0,
+        "brier": 0.5921295645061095,
+        "confidence": 0.8038364035563662,
+        "ece10": 0.23716973688969958,
+        "nll": 0.8885268140134686
+      },
+      "combined": {
+        "n": 240,
+        "correct": 138,
+        "accuracy": 0.575,
+        "by_task": {
+          "tweet": 45,
+          "winogrande": 49,
+          "wic": 44
+        },
+        "invalid": 0,
+        "brier": 0.5593576326611974,
+        "confidence": 0.7929322015370672,
+        "ece10": 0.21793220153706727,
+        "nll": 0.8115461259277361,
+        "transitions": {
+          "tweet": {
+            "fixed": 0,
+            "lost": 2,
+            "retained": 45
+          },
+          "winogrande": {
+            "fixed": 4,
+            "lost": 2,
+            "retained": 45
+          },
+          "wic": {
+            "fixed": 3,
+            "lost": 1,
+            "retained": 41
+          }
+        },
+        "preserved_fraction": 0.9632352941176471,
+        "recovered_fraction": 0.0673076923076923
+      },
+      "gold": {
+        "n": 240,
+        "correct": 155,
+        "accuracy": 0.6458333333333334,
+        "by_task": {
+          "tweet": 52,
+          "winogrande": 49,
+          "wic": 54
+        },
+        "invalid": 0,
+        "brier": 0.44911722723370884,
+        "confidence": 0.6609511828618264,
+        "ece10": 0.03816604569294544,
+        "nll": 0.6507840500442781,
+        "preserved_fraction": 0.8088235294117647,
+        "recovered_fraction": 0.4326923076923077
+      },
+      "distill": {
+        "n": 240,
+        "correct": 142,
+        "accuracy": 0.5916666666666667,
+        "by_task": {
+          "tweet": 44,
+          "winogrande": 51,
+          "wic": 47
+        },
+        "invalid": 0,
+        "brier": 0.5328888537189815,
+        "confidence": 0.7798776603373565,
+        "ece10": 0.18821099367068986,
+        "nll": 0.7763395594302581,
+        "preserved_fraction": 0.9191176470588235,
+        "recovered_fraction": 0.16346153846153846
+      },
+      "protect": {
+        "n": 240,
+        "correct": 143,
+        "accuracy": 0.5958333333333333,
+        "by_task": {
+          "tweet": 46,
+          "winogrande": 49,
+          "wic": 48
+        },
+        "invalid": 0,
+        "brier": 0.4878175112177749,
+        "confidence": 0.714420136184273,
+        "ece10": 0.11858680285093974,
+        "nll": 0.7014133393373082,
+        "preserved_fraction": 0.9779411764705882,
+        "recovered_fraction": 0.09615384615384616
+      }
+    },
+    "delta": {
+      "combined-nova16": {
+        "pp": 0.8333333333333334,
+        "ci95": [
+          -2.0833333333333335,
+          3.75
+        ],
+        "wins": 7,
+        "losses": 5,
+        "both": 131,
+        "task_ci95": [
+          -2.5,
+          2.5
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 1
+      },
+      "combined-jev": {
+        "pp": -27.083333333333332,
+        "ci95": [
+          -34.166666666666664,
+          -20.416666666666668
+        ],
+        "wins": 13,
+        "losses": 78,
+        "both": 125,
+        "task_ci95": [
+          -32.5,
+          -17.5
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 3
+      },
+      "nova16-jev": {
+        "pp": -27.916666666666668,
+        "ci95": [
+          -35.0,
+          -20.833333333333332
+        ],
+        "wins": 13,
+        "losses": 80,
+        "both": 123,
+        "task_ci95": [
+          -33.75,
+          -20.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 3
+      },
+      "combined-gold": {
+        "pp": -7.083333333333333,
+        "ci95": [
+          -13.333333333333334,
+          -0.4166666666666667
+        ],
+        "wins": 25,
+        "losses": 42,
+        "both": 113,
+        "task_ci95": [
+          -12.5,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "gold-nova16": {
+        "pp": 7.916666666666667,
+        "ci95": [
+          1.25,
+          14.583333333333334
+        ],
+        "wins": 45,
+        "losses": 26,
+        "both": 110,
+        "task_ci95": [
+          2.5,
+          15.0
+        ],
+        "tasks_won": 3,
+        "tasks_lost": 0
+      },
+      "gold-jev": {
+        "pp": -20.0,
+        "ci95": [
+          -26.25,
+          -13.75
+        ],
+        "wins": 12,
+        "losses": 60,
+        "both": 143,
+        "task_ci95": [
+          -31.25,
+          -5.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 3
+      },
+      "protect-nova16": {
+        "pp": 2.9166666666666665,
+        "ci95": [
+          0.0,
+          5.833333333333333
+        ],
+        "wins": 10,
+        "losses": 3,
+        "both": 133,
+        "task_ci95": [
+          -1.25,
+          7.5
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 1
+      },
+      "distill-nova16": {
+        "pp": 2.5,
+        "ci95": [
+          -1.6666666666666667,
+          6.666666666666667
+        ],
+        "wins": 17,
+        "losses": 11,
+        "both": 125,
+        "task_ci95": [
+          -3.75,
+          6.25
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 1
+      },
+      "combined-protect": {
+        "pp": -2.0833333333333335,
+        "ci95": [
+          -4.166666666666667,
+          0.0
+        ],
+        "wins": 1,
+        "losses": 6,
+        "both": 137,
+        "task_ci95": [
+          -5.0,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "combined-distill": {
+        "pp": -1.6666666666666667,
+        "ci95": [
+          -5.0,
+          1.6666666666666667
+        ],
+        "wins": 6,
+        "losses": 10,
+        "both": 132,
+        "task_ci95": [
+          -3.75,
+          1.25
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 2
+      },
+      "protect-gold": {
+        "pp": -5.0,
+        "ci95": [
+          -10.833333333333334,
+          1.25
+        ],
+        "wins": 24,
+        "losses": 36,
+        "both": 119,
+        "task_ci95": [
+          -7.5,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "distill-gold": {
+        "pp": -5.416666666666667,
+        "ci95": [
+          -11.666666666666666,
+          0.8333333333333334
+        ],
+        "wins": 24,
+        "losses": 37,
+        "both": 118,
+        "task_ci95": [
+          -10.0,
+          2.5
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 2
+      }
+    },
+    "uniform": 0.5,
+    "majority_position": 0.5666666666666668
+  },
+  "other": {
+    "models": {
+      "jev": {
+        "n": 400,
+        "correct": 370,
+        "accuracy": 0.925,
+        "by_task": {
+          "copa": 80,
+          "piqa": 76,
+          "hella": 70,
+          "social": 70,
+          "openbook": 74
+        },
+        "invalid": 0,
+        "brier": 0.10486849999999999,
+        "confidence": 0.9284250000000001,
+        "ece10": 0.030425000000000004,
+        "nll": 0.3516202444589673
+      },
+      "nova16": {
+        "n": 400,
+        "correct": 316,
+        "accuracy": 0.79,
+        "by_task": {
+          "copa": 75,
+          "piqa": 67,
+          "hella": 54,
+          "social": 56,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.2998557292635999,
+        "confidence": 0.7349177544729844,
+        "ece10": 0.055082245527015516,
+        "nll": 0.5340302774045529
+      },
+      "combined": {
+        "n": 400,
+        "correct": 315,
+        "accuracy": 0.7875,
+        "by_task": {
+          "copa": 75,
+          "piqa": 67,
+          "hella": 53,
+          "social": 57,
+          "openbook": 63
+        },
+        "invalid": 0,
+        "brier": 0.29570641273391585,
+        "confidence": 0.7421842396438915,
+        "ece10": 0.048002263805540984,
+        "nll": 0.5265496612838649,
+        "transitions": {
+          "copa": {
+            "fixed": 0,
+            "lost": 0,
+            "retained": 75
+          },
+          "piqa": {
+            "fixed": 1,
+            "lost": 1,
+            "retained": 66
+          },
+          "hella": {
+            "fixed": 1,
+            "lost": 2,
+            "retained": 52
+          },
+          "social": {
+            "fixed": 1,
+            "lost": 0,
+            "retained": 56
+          },
+          "openbook": {
+            "fixed": 0,
+            "lost": 1,
+            "retained": 63
+          }
+        },
+        "preserved_fraction": 0.9873417721518988,
+        "recovered_fraction": 0.03571428571428571
+      },
+      "gold": {
+        "n": 400,
+        "correct": 312,
+        "accuracy": 0.78,
+        "by_task": {
+          "copa": 73,
+          "piqa": 64,
+          "hella": 54,
+          "social": 57,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.30193665024536365,
+        "confidence": 0.7322624130159668,
+        "ece10": 0.06781879848679528,
+        "nll": 0.5375296668914656,
+        "preserved_fraction": 0.9620253164556962,
+        "recovered_fraction": 0.09523809523809523
+      },
+      "distill": {
+        "n": 400,
+        "correct": 314,
+        "accuracy": 0.785,
+        "by_task": {
+          "copa": 73,
+          "piqa": 67,
+          "hella": 52,
+          "social": 58,
+          "openbook": 64
+        },
+        "invalid": 0,
+        "brier": 0.2950885807302173,
+        "confidence": 0.7393052132024778,
+        "ece10": 0.06044010794140208,
+        "nll": 0.5260236660729705,
+        "preserved_fraction": 0.9715189873417721,
+        "recovered_fraction": 0.08333333333333333
+      },
+      "protect": {
+        "n": 400,
+        "correct": 313,
+        "accuracy": 0.7825,
+        "by_task": {
+          "copa": 75,
+          "piqa": 66,
+          "hella": 53,
+          "social": 56,
+          "openbook": 63
+        },
+        "invalid": 0,
+        "brier": 0.29883762809409936,
+        "confidence": 0.7364502331375239,
+        "ece10": 0.05076581511440973,
+        "nll": 0.5325083158710556,
+        "preserved_fraction": 0.9841772151898734,
+        "recovered_fraction": 0.023809523809523808
+      }
+    },
+    "delta": {
+      "combined-nova16": {
+        "pp": -0.25,
+        "ci95": [
+          -1.5,
+          1.0
+        ],
+        "wins": 3,
+        "losses": 4,
+        "both": 312,
+        "task_ci95": [
+          -1.0,
+          0.5
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 2
+      },
+      "combined-jev": {
+        "pp": -13.75,
+        "ci95": [
+          -17.5,
+          -10.0
+        ],
+        "wins": 6,
+        "losses": 61,
+        "both": 309,
+        "task_ci95": [
+          -18.25,
+          -9.25
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 5
+      },
+      "nova16-jev": {
+        "pp": -13.5,
+        "ci95": [
+          -17.25,
+          -9.75
+        ],
+        "wins": 7,
+        "losses": 61,
+        "both": 309,
+        "task_ci95": [
+          -17.75,
+          -9.25
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 5
+      },
+      "combined-gold": {
+        "pp": 0.75,
+        "ci95": [
+          -1.0,
+          2.5
+        ],
+        "wins": 8,
+        "losses": 5,
+        "both": 307,
+        "task_ci95": [
+          -1.0,
+          2.5
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 2
+      },
+      "gold-nova16": {
+        "pp": -1.0,
+        "ci95": [
+          -3.25,
+          1.25
+        ],
+        "wins": 8,
+        "losses": 12,
+        "both": 304,
+        "task_ci95": [
+          -2.75,
+          0.5
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 2
+      },
+      "gold-jev": {
+        "pp": -14.5,
+        "ci95": [
+          -18.5,
+          -10.5
+        ],
+        "wins": 8,
+        "losses": 66,
+        "both": 304,
+        "task_ci95": [
+          -17.75,
+          -11.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 5
+      },
+      "protect-nova16": {
+        "pp": -0.75,
+        "ci95": [
+          -2.0,
+          0.5
+        ],
+        "wins": 2,
+        "losses": 5,
+        "both": 311,
+        "task_ci95": [
+          -1.25,
+          -0.25
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 3
+      },
+      "distill-nova16": {
+        "pp": -0.5,
+        "ci95": [
+          -2.5,
+          1.5
+        ],
+        "wins": 7,
+        "losses": 9,
+        "both": 307,
+        "task_ci95": [
+          -2.0,
+          1.0
+        ],
+        "tasks_won": 1,
+        "tasks_lost": 2
+      },
+      "combined-protect": {
+        "pp": 0.5,
+        "ci95": [
+          0.0,
+          1.25
+        ],
+        "wins": 2,
+        "losses": 0,
+        "both": 313,
+        "task_ci95": [
+          0.0,
+          1.0
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 0
+      },
+      "combined-distill": {
+        "pp": 0.25,
+        "ci95": [
+          -1.5,
+          2.0
+        ],
+        "wins": 6,
+        "losses": 5,
+        "both": 309,
+        "task_ci95": [
+          -1.0,
+          1.5
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 2
+      },
+      "protect-gold": {
+        "pp": 0.25,
+        "ci95": [
+          -1.5,
+          2.0
+        ],
+        "wins": 7,
+        "losses": 6,
+        "both": 306,
+        "task_ci95": [
+          -1.25,
+          1.75
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 3
+      },
+      "distill-gold": {
+        "pp": 0.5,
+        "ci95": [
+          -0.75,
+          2.0
+        ],
+        "wins": 5,
+        "losses": 3,
+        "both": 309,
+        "task_ci95": [
+          -1.25,
+          2.25
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 1
+      }
+    },
+    "uniform": 0.3666666666666667,
+    "majority_position": 0.4125
+  }
+}

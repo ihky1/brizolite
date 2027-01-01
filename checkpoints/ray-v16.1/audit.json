@@ -1,0 +1,11 @@
+{
+  "unique_train": 100000,
+  "unique_cal": 2048,
+  "unique_fresh": 640,
+  "train_cal": 0,
+  "train_fresh": 0,
+  "cal_fresh": 0,
+  "train_prior": 0,
+  "cal_prior": 0,
+  "fresh_prior": 0
+}
