@@ -1,0 +1,69 @@
+{
+  "splits": [
+    16384,
+    512,
+    3080
+  ],
+  "sources": {
+    "science": {
+      "repo": "allenai/sciq",
+      "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "file": "data/train-00000-of-00001.parquet",
+      "license": [
+        "cc-by-nc-3.0"
+      ],
+      "sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167"
+    },
+    "grammar": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "cola/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "2e7538afa2000e63f5343f16a758d75c452661a384208399d2035cd2fce45c33"
+    },
+    "duplicates": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "qqp/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "4d6f02e643f7c36e9a4f7d4971a5ee9bd74063a319452fe6c87850c739774cd7"
+    },
+    "sentiment": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "sst2/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229"
+    },
+    "stsb": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "stsb/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "bbd93bbb988fd18437e02185fe3b2bd9a18350376c392e7820de9df1b247ed1f"
+    }
+  },
+  "families": [
+    "handoff",
+    "exception",
+    "schedule",
+    "codebook",
+    "ukrainian",
+    "inventory"
+  ],
+  "test_sha256": "ee5309da912627c7a50d5b2684637189a6a5b1aa9979e949964ae0c12de366fd",
+  "hashes": {
+    "once.bin": "b8126e06e216b2df9d6b3af55b832e73b236de3417dc7ede729664a8559f8eaf",
+    "twice.bin": "b9e8bacc493227fe8f21cea8adf28df24ea9bffd3cd36187c4cc66fb1715816c",
+    "flash.bin": "eeeb058f9c1c4b3f822dc21ed4b6df4d1bff65aeb0ac3b52c5cea6a6df181316",
+    "meta.json": "b6bb18e56b25e909bf48c06b73cd07065d57dff1f6ee824baf09c9c0ba19dc2b"
+  }
+}

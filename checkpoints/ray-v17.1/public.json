@@ -1,0 +1,1234 @@
+{
+  "sha256": "558a452fc12b63caa72c635bbd7cada7b3f052cb9303ba44328d54004bf56ed0",
+  "matched": 137,
+  "groups": {
+    "all": {
+      "choice": {
+        "count": 57,
+        "know": 0.8535557081831008,
+        "jev": 0.7942872671847181,
+        "wins": 32,
+        "ties": 5,
+        "lead": 0.05926844099838266,
+        "leave_one_out": [
+          0.04581787744478235,
+          0.06423194660127199
+        ],
+        "tasks": {
+          "aqua-rat-choice-test-v1": [
+            0.63,
+            0.84
+          ],
+          "arc-choice-test-v1": [
+            0.97,
+            0.98
+          ],
+          "arct-choice-test-v1": [
+            0.89,
+            0.95
+          ],
+          "argument-quality-choice-test-v1": [
+            0.92,
+            0.93
+          ],
+          "banking77-choice-test-v1": [
+            0.91,
+            0.77
+          ],
+          "bbq-choice-test-v1": [
+            0.94,
+            0.96
+          ],
+          "boardgameqa-choice-test-v1": [
+            0.92,
+            0.61
+          ],
+          "clinc-choice-test-v1": [
+            0.9668874172185431,
+            0.9139072847682119
+          ],
+          "contract-nli-choice-test-v1": [
+            0.8811764705882353,
+            0.7529411764705882
+          ],
+          "corr2cause-choice-test-v1": [
+            0.86,
+            0.4
+          ],
+          "crows-pairs-choice-test-v1": [
+            0.84,
+            0.85
+          ],
+          "dbpedia-choice-test-v1": [
+            0.99,
+            0.99
+          ],
+          "defeasible-nli-choice-test-v1": [
+            0.88,
+            0.91
+          ],
+          "esci-choice-test-v1": [
+            0.59,
+            0.51
+          ],
+          "ethics-choice-test-v1": [
+            0.9444444444444444,
+            0.7777777777777778
+          ],
+          "few-nerd-choice-test-v1": [
+            0.7625698324022346,
+            0.8016759776536313
+          ],
+          "fol-nli-choice-test-v1": [
+            0.7,
+            0.53
+          ],
+          "gretel-pii-choice-test-v1": [
+            0.8470254957507082,
+            0.8810198300283286
+          ],
+          "gsm8k-choice-test-v1": [
+            0.8,
+            0.85
+          ],
+          "hh-rlhf-choice-test-v1": [
+            0.53,
+            0.68
+          ],
+          "hwu64-choice-test-v1": [
+            0.89,
+            0.85
+          ],
+          "laya--ag-news-choice-test-v1": [
+            0.89,
+            0.87
+          ],
+          "laya--typed-decisions-choice-test-v1": [
+            0.5125372567567569,
+            0.4967489662162163
+          ],
+          "lonli-choice-test-v1": [
+            0.93,
+            0.91
+          ],
+          "massive-choice-test-v1": [
+            0.9,
+            0.885
+          ],
+          "miqa-choice-test-v1": [
+            0.95,
+            0.94
+          ],
+          "mtop-choice-test-v1": [
+            0.91,
+            0.855
+          ],
+          "open-jev--amount-extraction-control-v1-choice-test-v1": [
+            0.8333333333333334,
+            0.8888888888888888
+          ],
+          "open-jev--browser-control-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--citation-control-v1-choice-test-v1": [
+            1,
+            0.99
+          ],
+          "open-jev--customer-control-v1-choice-test-v1": [
+            0.8823529411764706,
+            0.8529411764705882
+          ],
+          "open-jev--drone-control-v1-choice-test-v1": [
+            1,
+            0.1875
+          ],
+          "open-jev--email-selection-control-v1-choice-test-v1": [
+            1,
+            0.9375
+          ],
+          "open-jev--ir-control-v1-choice-test-v1": [
+            0.9117647058823529,
+            0.8823529411764706
+          ],
+          "open-jev--mailroom-control-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--painting-geometry-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--phone-extraction-control-v1-choice-test-v1": [
+            1,
+            0.7721518987341772
+          ],
+          "open-jev--reasoning-control-v1-choice-test-v1": [
+            0.9393939393939394,
+            0.9090909090909091
+          ],
+          "open-jev--snake-v1-choice-test-v1": [
+            0.7533333333333334,
+            0.4133333333333333
+          ],
+          "open-jev--sponsor-segment-control-v1-choice-test-v1": [
+            0.98,
+            1
+          ],
+          "open-jev--tic-tac-toe-v1-choice-test-v1": [
+            0.375,
+            0.405
+          ],
+          "openbookqa-choice-test-v1": [
+            0.94,
+            0.98
+          ],
+          "poem-sentiment-choice-test-v1": [
+            0.64,
+            0.59
+          ],
+          "quartz-choice-test-v1": [
+            0.93,
+            0.95
+          ],
+          "robust-lr-choice-test-v1": [
+            0.92,
+            0.79
+          ],
+          "s1mb-generalization-contextual-choice-choice-test-v1": [
+            1,
+            1
+          ],
+          "s1mb-generalization-diverse-choice-choice-test-v1": [
+            0.97,
+            0.98
+          ],
+          "scicite-choice-test-v1": [
+            0.79,
+            0.76
+          ],
+          "scone-choice-test-v1": [
+            0.9,
+            0.94
+          ],
+          "sgd-choice-test-v1": [
+            0.66,
+            0.59
+          ],
+          "snli-choice-test-v1": [
+            0.95,
+            0.83
+          ],
+          "spartqa-choice-test-v1": [
+            0.89,
+            0.62
+          ],
+          "stepgame-choice-test-v1": [
+            0.61,
+            0.53
+          ],
+          "temporal-nli-choice-test-v1": [
+            0.94,
+            0.68
+          ],
+          "ud-ewt-choice-test-v1": [
+            0.41285619615639496,
+            0.6315440689198144
+          ],
+          "winobias-choice-test-v1": [
+            0.88,
+            0.94
+          ],
+          "wiqa-choice-test-v1": [
+            0.79,
+            0.53
+          ]
+        }
+      },
+      "noul": {
+        "count": 59,
+        "know": 0.0827806844333706,
+        "jev": 0.08879869538234039,
+        "wins": 32,
+        "ties": 0,
+        "lead": 0.006018010948969779,
+        "leave_one_out": [
+          0.004369455345556792,
+          0.008898514488060097
+        ],
+        "tasks": {
+          "aegis2-noul-test-v1": [
+            0.13654568344890783,
+            0.1552358108108108
+          ],
+          "argument-quality-noul-test-v1": [
+            0.10072598837720374,
+            0.06469459586066086
+          ],
+          "babi-nli-noul-test-v1": [
+            0.09201956412674671,
+            0.07095699999999998
+          ],
+          "canttalk-noul-test-v1": [
+            0.13652275060113697,
+            0.140154
+          ],
+          "civil-comments-noul-test-v1": [
+            0.05314849799251589,
+            0.10720192402267151
+          ],
+          "cladder-noul-test-v1": [
+            0.07837635992390492,
+            0.150767
+          ],
+          "creak-noul-test-v1": [
+            0.11405317819700196,
+            0.06458499999999999
+          ],
+          "ethics-noul-test-v1": [
+            0.185507453535473,
+            0.13094146341463428
+          ],
+          "ethos-noul-test-v1": [
+            0.12579146813980535,
+            0.11322800000000001
+          ],
+          "followir-core17-noul-test-v1": [
+            0.17900498906332338,
+            0.17136699999999996
+          ],
+          "followir-news21-noul-test-v1": [
+            0.15791240323487413,
+            0.15801700000000005
+          ],
+          "followir-robust04-noul-test-v1": [
+            0.03095674539226213,
+            0.043945000000000005
+          ],
+          "go-emotions-noul-test-v1": [
+            0.0745100882024095,
+            0.08970067460317553
+          ],
+          "hans-noul-test-v1": [
+            0.09254747680132237,
+            0.094617
+          ],
+          "hatecheck-noul-test-v1": [
+            0.06531771173348987,
+            0.017464999999999998
+          ],
+          "impli-noul-test-v1": [
+            0.07792561305783369,
+            0.05863299999999999
+          ],
+          "laya--enron-spam-noul-test-v1": [
+            0.011560554863777462,
+            0.03568799999999999
+          ],
+          "laya--typed-decisions-noul-test-v1": [
+            0.023921779601932425,
+            0.029884204429888168
+          ],
+          "lexcomp-noul-test-v1": [
+            0.24099534571494047,
+            0.1963209999999999
+          ],
+          "logical-entailment-noul-test-v1": [
+            0.18313308817228027,
+            0.16882900000000003
+          ],
+          "nlsat-noul-test-v1": [
+            0.25759696480863076,
+            0.28644099999999995
+          ],
+          "open-jev--amount-extraction-control-v1-noul-test-v1": [
+            0.050957269118918694,
+            0.09820312499999997
+          ],
+          "open-jev--context-retention-control-v1-noul-test-v1": [
+            0.05768591286319202,
+            0.04621199999999998
+          ],
+          "open-jev--customer-control-v1-noul-test-v1": [
+            0.0002647833066225282,
+            0.004396969696969698
+          ],
+          "open-jev--drone-control-v1-noul-test-v1": [
+            4.261519463162575e-06,
+            0.09869999999999997
+          ],
+          "open-jev--email-selection-control-v1-noul-test-v1": [
+            2.317727413586838e-05,
+            0.02467884615384614
+          ],
+          "open-jev--entity-alignment-control-v1-noul-test-v1": [
+            2.5717075220123192e-05,
+            0.059199999999999996
+          ],
+          "open-jev--ir-control-v1-noul-test-v1": [
+            1.994358740055158e-05,
+            0.017617857142857147
+          ],
+          "open-jev--mailroom-control-v1-noul-test-v1": [
+            0.010086120593429592,
+            0.023594117647058793
+          ],
+          "open-jev--painting-geometry-v1-noul-test-v1": [
+            0.0142699045246,
+            0.093174
+          ],
+          "open-jev--phone-extraction-control-v1-noul-test-v1": [
+            1.4439207532598105e-06,
+            0.015447619047619052
+          ],
+          "open-jev--reasoning-control-v1-noul-test-v1": [
+            0.12222401838355504,
+            0.17287575757575754
+          ],
+          "open-jev--silent-failure-control-v1-noul-test-v1": [
+            0.20394919431826863,
+            0.04289799999999997
+          ],
+          "open-jev--snake-v1-noul-test-v1": [
+            0.18136476353872044,
+            0.22862
+          ],
+          "open-jev--vizdoom-basic-v1-noul-test-v1": [
+            0.029797577879384397,
+            0.033690909090909084
+          ],
+          "open-jev--workflow-controls-v1--agent-trace-observability-noul-test-v1": [
+            0.04997964807916011,
+            0.10635599999999995
+          ],
+          "open-jev--workflow-controls-v1--customer-service-noul-test-v1": [
+            0.009126720834435425,
+            0.09144099999999997
+          ],
+          "open-jev--workflow-controls-v1--invoice-processing-noul-test-v1": [
+            0.05446401714746462,
+            0.062021999999999994
+          ],
+          "open-jev--workflow-controls-v1--security-incidents-noul-test-v1": [
+            0.014759973152432096,
+            0.069098
+          ],
+          "paws-noul-test-v1": [
+            0.11798056940132755,
+            0.11428900000000004
+          ],
+          "plane-noul-test-v1": [
+            0.3019732567386492,
+            0.279461
+          ],
+          "qasper-noul-test-v1": [
+            0.09716506619076525,
+            0.09146299999999999
+          ],
+          "ruletaker-noul-test-v1": [
+            0.06176867565653531,
+            0.026444000000000002
+          ],
+          "s1mb-generalization-contextual-noul-noul-test-v1": [
+            0.02486612910888257,
+            0.025942999999999997
+          ],
+          "s1mb-generalization-diverse-noul-noul-test-v1": [
+            0.013983229638291947,
+            0.009075000000000001
+          ],
+          "scitail-noul-test-v1": [
+            0.04993819270356827,
+            0.062463999999999985
+          ],
+          "sdoh-nli-noul-test-v1": [
+            0.052968173828242614,
+            0.05874099999999996
+          ],
+          "synthetic-relevance--nanobeir--nanoarguana-noul-test-v1": [
+            0.06662618748776457,
+            0.052575000000000004
+          ],
+          "synthetic-relevance--nanobeir--nanodbpedia-noul-test-v1": [
+            0.08125722958529537,
+            0.05797099999999994
+          ],
+          "synthetic-relevance--nanobeir--nanofiqa2018-noul-test-v1": [
+            0.05522378406013721,
+            0.051395249999999955
+          ],
+          "synthetic-relevance--nanobeir--nanohotpotqa-noul-test-v1": [
+            0.07536093904764049,
+            0.03422574999999995
+          ],
+          "synthetic-relevance--nanobeir--nanomsmarco-noul-test-v1": [
+            0.03434067186453374,
+            0.04230775000000001
+          ],
+          "synthetic-relevance--nanobeir--nanonfcorpus-noul-test-v1": [
+            0.06633140412224134,
+            0.06555775000000007
+          ],
+          "synthetic-relevance--nanobeir--nanonq-noul-test-v1": [
+            0.04185179601138298,
+            0.041832749999999974
+          ],
+          "synthetic-relevance--nanobeir--nanoscidocs-noul-test-v1": [
+            0.07051142991314725,
+            0.05717125
+          ],
+          "synthetic-relevance--nanobeir--nanotouche2020-noul-test-v1": [
+            0.07189722535314548,
+            0.07187015306122448
+          ],
+          "synthetic-relevance--nanocoir-noul-test-v1": [
+            0.03514868440945707,
+            0.03293849999999996
+          ],
+          "tracie-noul-test-v1": [
+            0.15598176405307684,
+            0.2576159999999999
+          ],
+          "winowhy-noul-test-v1": [
+            0.19180782028785107,
+            0.168883
+          ]
+        }
+      },
+      "score": {
+        "count": 21,
+        "know": 0.09454963758675568,
+        "jev": 0.13501128713856178,
+        "wins": 13,
+        "ties": 0,
+        "lead": 0.0404616495518061,
+        "leave_one_out": [
+          0.023630110142180825,
+          0.04730422402446823
+        ],
+        "tasks": {
+          "laya--typed-decisions-score-test-v1": [
+            0.07030364130105525,
+            0.13127269102272732
+          ],
+          "open-jev--customer-control-v1-score-test-v1": [
+            0.041874954027019566,
+            0.13570000000000002
+          ],
+          "open-jev--drone-control-v1-score-test-v1": [
+            0.028164543836199343,
+            0.405256981580511
+          ],
+          "open-jev--entity-alignment-control-v1-score-test-v1": [
+            0.017546572982594835,
+            0.26180000000000003
+          ],
+          "open-jev--ir-control-v1-score-test-v1": [
+            0.0008124393164567467,
+            0.03557575757575758
+          ],
+          "open-jev--painting-geometry-v1-score-test-v1": [
+            0.0046226397682767595,
+            0.1562
+          ],
+          "open-jev--reasoning-control-v1-score-test-v1": [
+            0.03817442628462873,
+            0.04887254901960784
+          ],
+          "open-jev--vizdoom-basic-v1-score-test-v1": [
+            0.01500377044842819,
+            0.013333333333333336
+          ],
+          "patent-similarity-score-test-v1": [
+            0.12498581220600798,
+            0.1383739898989899
+          ],
+          "s1mb-generalization-contextual-score-score-test-v1": [
+            0.03350670561027582,
+            0.039125505050505056
+          ],
+          "s1mb-generalization-diverse-score-score-test-v1": [
+            0.03914463721614615,
+            0.014213333333333335
+          ],
+          "synthetic-relevance--nanobeir--nanoarguana-score-test-v1": [
+            0.23457525656810327,
+            0.13818541666666675
+          ],
+          "synthetic-relevance--nanobeir--nanodbpedia-score-test-v1": [
+            0.16191399505434073,
+            0.15126748737373727
+          ],
+          "synthetic-relevance--nanobeir--nanofiqa2018-score-test-v1": [
+            0.15982299644152953,
+            0.1641426767676768
+          ],
+          "synthetic-relevance--nanobeir--nanohotpotqa-score-test-v1": [
+            0.12878842562367943,
+            0.1026013257575758
+          ],
+          "synthetic-relevance--nanobeir--nanomsmarco-score-test-v1": [
+            0.1306327503639733,
+            0.14472178030303037
+          ],
+          "synthetic-relevance--nanobeir--nanonfcorpus-score-test-v1": [
+            0.14111269477856872,
+            0.14376584595959596
+          ],
+          "synthetic-relevance--nanobeir--nanonq-score-test-v1": [
+            0.1416185178701353,
+            0.1374868055555555
+          ],
+          "synthetic-relevance--nanobeir--nanoscidocs-score-test-v1": [
+            0.16559733392581052,
+            0.15146249999999994
+          ],
+          "synthetic-relevance--nanobeir--nanotouche2020-score-test-v1": [
+            0.17011249899258019,
+            0.20427766182230475
+          ],
+          "synthetic-relevance--nanocoir-score-test-v1": [
+            0.1372277767060589,
+            0.11760138888888878
+          ]
+        }
+      }
+    },
+    "declared": {
+      "choice": {
+        "count": 42,
+        "know": 0.8489374934722834,
+        "jev": 0.7636917234007463,
+        "wins": 27,
+        "ties": 4,
+        "lead": 0.08524577007153725,
+        "leave_one_out": [
+          0.06750786202450157,
+          0.09244688641474547
+        ],
+        "tasks": {
+          "aqua-rat-choice-test-v1": [
+            0.63,
+            0.84
+          ],
+          "arc-choice-test-v1": [
+            0.97,
+            0.98
+          ],
+          "argument-quality-choice-test-v1": [
+            0.92,
+            0.93
+          ],
+          "banking77-choice-test-v1": [
+            0.91,
+            0.77
+          ],
+          "boardgameqa-choice-test-v1": [
+            0.92,
+            0.61
+          ],
+          "clinc-choice-test-v1": [
+            0.9668874172185431,
+            0.9139072847682119
+          ],
+          "contract-nli-choice-test-v1": [
+            0.8811764705882353,
+            0.7529411764705882
+          ],
+          "corr2cause-choice-test-v1": [
+            0.86,
+            0.4
+          ],
+          "dbpedia-choice-test-v1": [
+            0.99,
+            0.99
+          ],
+          "esci-choice-test-v1": [
+            0.59,
+            0.51
+          ],
+          "few-nerd-choice-test-v1": [
+            0.7625698324022346,
+            0.8016759776536313
+          ],
+          "fol-nli-choice-test-v1": [
+            0.7,
+            0.53
+          ],
+          "gretel-pii-choice-test-v1": [
+            0.8470254957507082,
+            0.8810198300283286
+          ],
+          "gsm8k-choice-test-v1": [
+            0.8,
+            0.85
+          ],
+          "hh-rlhf-choice-test-v1": [
+            0.53,
+            0.68
+          ],
+          "hwu64-choice-test-v1": [
+            0.89,
+            0.85
+          ],
+          "laya--typed-decisions-choice-test-v1": [
+            0.5125372567567569,
+            0.4967489662162163
+          ],
+          "massive-choice-test-v1": [
+            0.9,
+            0.885
+          ],
+          "mtop-choice-test-v1": [
+            0.91,
+            0.855
+          ],
+          "open-jev--amount-extraction-control-v1-choice-test-v1": [
+            0.8333333333333334,
+            0.8888888888888888
+          ],
+          "open-jev--browser-control-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--citation-control-v1-choice-test-v1": [
+            1,
+            0.99
+          ],
+          "open-jev--customer-control-v1-choice-test-v1": [
+            0.8823529411764706,
+            0.8529411764705882
+          ],
+          "open-jev--drone-control-v1-choice-test-v1": [
+            1,
+            0.1875
+          ],
+          "open-jev--email-selection-control-v1-choice-test-v1": [
+            1,
+            0.9375
+          ],
+          "open-jev--ir-control-v1-choice-test-v1": [
+            0.9117647058823529,
+            0.8823529411764706
+          ],
+          "open-jev--mailroom-control-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--painting-geometry-v1-choice-test-v1": [
+            1,
+            1
+          ],
+          "open-jev--phone-extraction-control-v1-choice-test-v1": [
+            1,
+            0.7721518987341772
+          ],
+          "open-jev--reasoning-control-v1-choice-test-v1": [
+            0.9393939393939394,
+            0.9090909090909091
+          ],
+          "open-jev--snake-v1-choice-test-v1": [
+            0.7533333333333334,
+            0.4133333333333333
+          ],
+          "open-jev--sponsor-segment-control-v1-choice-test-v1": [
+            0.98,
+            1
+          ],
+          "open-jev--tic-tac-toe-v1-choice-test-v1": [
+            0.375,
+            0.405
+          ],
+          "openbookqa-choice-test-v1": [
+            0.94,
+            0.98
+          ],
+          "robust-lr-choice-test-v1": [
+            0.92,
+            0.79
+          ],
+          "scicite-choice-test-v1": [
+            0.79,
+            0.76
+          ],
+          "sgd-choice-test-v1": [
+            0.66,
+            0.59
+          ],
+          "snli-choice-test-v1": [
+            0.95,
+            0.83
+          ],
+          "spartqa-choice-test-v1": [
+            0.89,
+            0.62
+          ],
+          "stepgame-choice-test-v1": [
+            0.61,
+            0.53
+          ],
+          "temporal-nli-choice-test-v1": [
+            0.94,
+            0.68
+          ],
+          "wiqa-choice-test-v1": [
+            0.79,
+            0.53
+          ]
+        }
+      },
+      "noul": {
+        "count": 34,
+        "know": 0.057650468623373745,
+        "jev": 0.07645628414947717,
+        "wins": 24,
+        "ties": 0,
+        "lead": 0.01880581552610343,
+        "leave_one_out": [
+          0.0162958633921392,
+          0.02425602794562986
+        ],
+        "tasks": {
+          "aegis2-noul-test-v1": [
+            0.13654568344890783,
+            0.1552358108108108
+          ],
+          "argument-quality-noul-test-v1": [
+            0.10072598837720374,
+            0.06469459586066086
+          ],
+          "civil-comments-noul-test-v1": [
+            0.05314849799251589,
+            0.10720192402267151
+          ],
+          "cladder-noul-test-v1": [
+            0.07837635992390492,
+            0.150767
+          ],
+          "ethos-noul-test-v1": [
+            0.12579146813980535,
+            0.11322800000000001
+          ],
+          "go-emotions-noul-test-v1": [
+            0.0745100882024095,
+            0.08970067460317553
+          ],
+          "laya--enron-spam-noul-test-v1": [
+            0.011560554863777462,
+            0.03568799999999999
+          ],
+          "laya--typed-decisions-noul-test-v1": [
+            0.023921779601932425,
+            0.029884204429888168
+          ],
+          "open-jev--amount-extraction-control-v1-noul-test-v1": [
+            0.050957269118918694,
+            0.09820312499999997
+          ],
+          "open-jev--context-retention-control-v1-noul-test-v1": [
+            0.05768591286319202,
+            0.04621199999999998
+          ],
+          "open-jev--customer-control-v1-noul-test-v1": [
+            0.0002647833066225282,
+            0.004396969696969698
+          ],
+          "open-jev--drone-control-v1-noul-test-v1": [
+            4.261519463162575e-06,
+            0.09869999999999997
+          ],
+          "open-jev--email-selection-control-v1-noul-test-v1": [
+            2.317727413586838e-05,
+            0.02467884615384614
+          ],
+          "open-jev--entity-alignment-control-v1-noul-test-v1": [
+            2.5717075220123192e-05,
+            0.059199999999999996
+          ],
+          "open-jev--ir-control-v1-noul-test-v1": [
+            1.994358740055158e-05,
+            0.017617857142857147
+          ],
+          "open-jev--mailroom-control-v1-noul-test-v1": [
+            0.010086120593429592,
+            0.023594117647058793
+          ],
+          "open-jev--painting-geometry-v1-noul-test-v1": [
+            0.0142699045246,
+            0.093174
+          ],
+          "open-jev--phone-extraction-control-v1-noul-test-v1": [
+            1.4439207532598105e-06,
+            0.015447619047619052
+          ],
+          "open-jev--reasoning-control-v1-noul-test-v1": [
+            0.12222401838355504,
+            0.17287575757575754
+          ],
+          "open-jev--silent-failure-control-v1-noul-test-v1": [
+            0.20394919431826863,
+            0.04289799999999997
+          ],
+          "open-jev--snake-v1-noul-test-v1": [
+            0.18136476353872044,
+            0.22862
+          ],
+          "open-jev--vizdoom-basic-v1-noul-test-v1": [
+            0.029797577879384397,
+            0.033690909090909084
+          ],
+          "open-jev--workflow-controls-v1--agent-trace-observability-noul-test-v1": [
+            0.04997964807916011,
+            0.10635599999999995
+          ],
+          "open-jev--workflow-controls-v1--customer-service-noul-test-v1": [
+            0.009126720834435425,
+            0.09144099999999997
+          ],
+          "open-jev--workflow-controls-v1--invoice-processing-noul-test-v1": [
+            0.05446401714746462,
+            0.062021999999999994
+          ],
+          "open-jev--workflow-controls-v1--security-incidents-noul-test-v1": [
+            0.014759973152432096,
+            0.069098
+          ],
+          "ruletaker-noul-test-v1": [
+            0.06176867565653531,
+            0.026444000000000002
+          ],
+          "scitail-noul-test-v1": [
+            0.04993819270356827,
+            0.062463999999999985
+          ],
+          "synthetic-relevance--nanobeir--nanodbpedia-noul-test-v1": [
+            0.08125722958529537,
+            0.05797099999999994
+          ],
+          "synthetic-relevance--nanobeir--nanofiqa2018-noul-test-v1": [
+            0.05522378406013721,
+            0.051395249999999955
+          ],
+          "synthetic-relevance--nanobeir--nanohotpotqa-noul-test-v1": [
+            0.07536093904764049,
+            0.03422574999999995
+          ],
+          "synthetic-relevance--nanobeir--nanonq-noul-test-v1": [
+            0.04185179601138298,
+            0.041832749999999974
+          ],
+          "synthetic-relevance--nanocoir-noul-test-v1": [
+            0.03514868440945707,
+            0.03293849999999996
+          ],
+          "tracie-noul-test-v1": [
+            0.15598176405307684,
+            0.2576159999999999
+          ]
+        }
+      },
+      "score": {
+        "count": 14,
+        "know": 0.0764900365618865,
+        "jev": 0.14282035619816866,
+        "wins": 9,
+        "ties": 0,
+        "lead": 0.06633031963628215,
+        "leave_one_out": [
+          0.042425541320279876,
+          0.07344704421338875
+        ],
+        "tasks": {
+          "laya--typed-decisions-score-test-v1": [
+            0.07030364130105525,
+            0.13127269102272732
+          ],
+          "open-jev--customer-control-v1-score-test-v1": [
+            0.041874954027019566,
+            0.13570000000000002
+          ],
+          "open-jev--drone-control-v1-score-test-v1": [
+            0.028164543836199343,
+            0.405256981580511
+          ],
+          "open-jev--entity-alignment-control-v1-score-test-v1": [
+            0.017546572982594835,
+            0.26180000000000003
+          ],
+          "open-jev--ir-control-v1-score-test-v1": [
+            0.0008124393164567467,
+            0.03557575757575758
+          ],
+          "open-jev--painting-geometry-v1-score-test-v1": [
+            0.0046226397682767595,
+            0.1562
+          ],
+          "open-jev--reasoning-control-v1-score-test-v1": [
+            0.03817442628462873,
+            0.04887254901960784
+          ],
+          "open-jev--vizdoom-basic-v1-score-test-v1": [
+            0.01500377044842819,
+            0.013333333333333336
+          ],
+          "patent-similarity-score-test-v1": [
+            0.12498581220600798,
+            0.1383739898989899
+          ],
+          "synthetic-relevance--nanobeir--nanodbpedia-score-test-v1": [
+            0.16191399505434073,
+            0.15126748737373727
+          ],
+          "synthetic-relevance--nanobeir--nanofiqa2018-score-test-v1": [
+            0.15982299644152953,
+            0.1641426767676768
+          ],
+          "synthetic-relevance--nanobeir--nanohotpotqa-score-test-v1": [
+            0.12878842562367943,
+            0.1026013257575758
+          ],
+          "synthetic-relevance--nanobeir--nanonq-score-test-v1": [
+            0.1416185178701353,
+            0.1374868055555555
+          ],
+          "synthetic-relevance--nanocoir-score-test-v1": [
+            0.1372277767060589,
+            0.11760138888888878
+          ]
+        }
+      }
+    },
+    "undeclared": {
+      "choice": {
+        "count": 15,
+        "know": 0.8664867093733893,
+        "jev": 0.8799547897798393,
+        "wins": 5,
+        "ties": 1,
+        "lead": -0.013468080406450167,
+        "leave_one_out": [
+          -0.026334848054529937,
+          0.00119047619047621
+        ],
+        "tasks": {
+          "arct-choice-test-v1": [
+            0.89,
+            0.95
+          ],
+          "bbq-choice-test-v1": [
+            0.94,
+            0.96
+          ],
+          "crows-pairs-choice-test-v1": [
+            0.84,
+            0.85
+          ],
+          "defeasible-nli-choice-test-v1": [
+            0.88,
+            0.91
+          ],
+          "ethics-choice-test-v1": [
+            0.9444444444444444,
+            0.7777777777777778
+          ],
+          "laya--ag-news-choice-test-v1": [
+            0.89,
+            0.87
+          ],
+          "lonli-choice-test-v1": [
+            0.93,
+            0.91
+          ],
+          "miqa-choice-test-v1": [
+            0.95,
+            0.94
+          ],
+          "poem-sentiment-choice-test-v1": [
+            0.64,
+            0.59
+          ],
+          "quartz-choice-test-v1": [
+            0.93,
+            0.95
+          ],
+          "s1mb-generalization-contextual-choice-choice-test-v1": [
+            1,
+            1
+          ],
+          "s1mb-generalization-diverse-choice-choice-test-v1": [
+            0.97,
+            0.98
+          ],
+          "scone-choice-test-v1": [
+            0.9,
+            0.94
+          ],
+          "ud-ewt-choice-test-v1": [
+            0.41285619615639496,
+            0.6315440689198144
+          ],
+          "winobias-choice-test-v1": [
+            0.88,
+            0.94
+          ]
+        }
+      },
+      "noul": {
+        "count": 25,
+        "know": 0.11695777793496634,
+        "jev": 0.10558437465903435,
+        "wins": 8,
+        "ties": 0,
+        "lead": -0.011373403275931983,
+        "leave_one_out": [
+          -0.0130491298787362,
+          -0.009573712157394203
+        ],
+        "tasks": {
+          "babi-nli-noul-test-v1": [
+            0.09201956412674671,
+            0.07095699999999998
+          ],
+          "canttalk-noul-test-v1": [
+            0.13652275060113697,
+            0.140154
+          ],
+          "creak-noul-test-v1": [
+            0.11405317819700196,
+            0.06458499999999999
+          ],
+          "ethics-noul-test-v1": [
+            0.185507453535473,
+            0.13094146341463428
+          ],
+          "followir-core17-noul-test-v1": [
+            0.17900498906332338,
+            0.17136699999999996
+          ],
+          "followir-news21-noul-test-v1": [
+            0.15791240323487413,
+            0.15801700000000005
+          ],
+          "followir-robust04-noul-test-v1": [
+            0.03095674539226213,
+            0.043945000000000005
+          ],
+          "hans-noul-test-v1": [
+            0.09254747680132237,
+            0.094617
+          ],
+          "hatecheck-noul-test-v1": [
+            0.06531771173348987,
+            0.017464999999999998
+          ],
+          "impli-noul-test-v1": [
+            0.07792561305783369,
+            0.05863299999999999
+          ],
+          "lexcomp-noul-test-v1": [
+            0.24099534571494047,
+            0.1963209999999999
+          ],
+          "logical-entailment-noul-test-v1": [
+            0.18313308817228027,
+            0.16882900000000003
+          ],
+          "nlsat-noul-test-v1": [
+            0.25759696480863076,
+            0.28644099999999995
+          ],
+          "paws-noul-test-v1": [
+            0.11798056940132755,
+            0.11428900000000004
+          ],
+          "plane-noul-test-v1": [
+            0.3019732567386492,
+            0.279461
+          ],
+          "qasper-noul-test-v1": [
+            0.09716506619076525,
+            0.09146299999999999
+          ],
+          "s1mb-generalization-contextual-noul-noul-test-v1": [
+            0.02486612910888257,
+            0.025942999999999997
+          ],
+          "s1mb-generalization-diverse-noul-noul-test-v1": [
+            0.013983229638291947,
+            0.009075000000000001
+          ],
+          "sdoh-nli-noul-test-v1": [
+            0.052968173828242614,
+            0.05874099999999996
+          ],
+          "synthetic-relevance--nanobeir--nanoarguana-noul-test-v1": [
+            0.06662618748776457,
+            0.052575000000000004
+          ],
+          "synthetic-relevance--nanobeir--nanomsmarco-noul-test-v1": [
+            0.03434067186453374,
+            0.04230775000000001
+          ],
+          "synthetic-relevance--nanobeir--nanonfcorpus-noul-test-v1": [
+            0.06633140412224134,
+            0.06555775000000007
+          ],
+          "synthetic-relevance--nanobeir--nanoscidocs-noul-test-v1": [
+            0.07051142991314725,
+            0.05717125
+          ],
+          "synthetic-relevance--nanobeir--nanotouche2020-noul-test-v1": [
+            0.07189722535314548,
+            0.07187015306122448
+          ],
+          "winowhy-noul-test-v1": [
+            0.19180782028785107,
+            0.168883
+          ]
+        }
+      },
+      "score": {
+        "count": 7,
+        "know": 0.13066883963649398,
+        "jev": 0.11939314901934803,
+        "wins": 4,
+        "ties": 0,
+        "lead": -0.01127569061714597,
+        "leave_one_out": [
+          -0.018849166191624394,
+          0.002910000930235787
+        ],
+        "tasks": {
+          "s1mb-generalization-contextual-score-score-test-v1": [
+            0.03350670561027582,
+            0.039125505050505056
+          ],
+          "s1mb-generalization-diverse-score-score-test-v1": [
+            0.03914463721614615,
+            0.014213333333333335
+          ],
+          "synthetic-relevance--nanobeir--nanoarguana-score-test-v1": [
+            0.23457525656810327,
+            0.13818541666666675
+          ],
+          "synthetic-relevance--nanobeir--nanomsmarco-score-test-v1": [
+            0.1306327503639733,
+            0.14472178030303037
+          ],
+          "synthetic-relevance--nanobeir--nanonfcorpus-score-test-v1": [
+            0.14111269477856872,
+            0.14376584595959596
+          ],
+          "synthetic-relevance--nanobeir--nanoscidocs-score-test-v1": [
+            0.16559733392581052,
+            0.15146249999999994
+          ],
+          "synthetic-relevance--nanobeir--nanotouche2020-score-test-v1": [
+            0.17011249899258019,
+            0.20427766182230475
+          ]
+        }
+      }
+    }
+  }
+}
