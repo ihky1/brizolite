@@ -30,5 +30,5 @@ Follow [VERSIONING](docs/VERSIONING.md). Use Ray for the Nano decision line and 
 - Link artifacts from the model report. Do not equate synthetic scores with unrestricted language understanding. Run the prior baseline only where its contract permits the same task.
 - Free-only Modal runs use the workspace's confirmed zero spend cap. Reuse the last confirmed credit balance minus subsequent metered usage. Check billing before and after each run, budget conservatively and use one bounded job without automatic retries. Do not routinely ask for confirmation. Stop if credits cannot cover the budget, the workspace changes or the cap is no longer reliable. Never substitute paid compute.
 
-Public names follow `brizolite <Ray|Prism> <Nano|Core>-<version>`.
-All 17M models are Nano and all 68M models are Core. Continue the research version across sizes. New family-specific inference packages start at 0.1.0 separately. See docs/VERSIONING.md.
+Public names follow `brizolite <Ray|Prism> <Nano|Core|Nova|Pulsar>-<version>`.
+All 17M models are Nano and all 68M models are Core. Keep published Nova names through 17.1. Use Pulsar for new 4B-class Ray models starting at 18. Continue the research version across sizes. New family-specific inference packages start at 0.1.0 separately. See docs/VERSIONING.md.

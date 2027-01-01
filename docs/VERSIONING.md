@@ -32,12 +32,15 @@ independent research histories. Every 17M model belongs to Nano and every
 
 | Public name | Meaning |
 |---|---|
+| brizolite Ray Pulsar-18 | 4B-class native decision research, Qwen3.5 and KnowLine arms |
 | brizolite Ray Nova-12 | First 0.6B Qwen3 decision experiment |
 | brizolite Ray Nano-9.7 | Latest 17M Ray milestone, currently paused |
 | brizolite Ray Core-9.7 | 68M comparison in the same experiment |
 | brizolite Ray Core-9.8 | 68M language transfer |
 | brizolite Ray Core-10 | Universal candidate scoring |
 | brizolite Prism Nano-0.10 | Independent 17M world model milestone |
+
+Starting at Ray 18, use Pulsar for the 4B class. Keep Nova as the historical name through 17.1, including its 4B experiments. Pulsar names the size tier going forward. Version 18 marks the new decision architecture.
 
 A size change alone keeps the research version. Do not rename published
 weights, folders or Git tags. Cite the seed and arm separately.

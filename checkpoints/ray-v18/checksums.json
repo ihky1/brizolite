@@ -1,0 +1,8 @@
+{
+  "base-predictions.json": "760deb2f035c822ae6f2805d279f29500ae7e5fb80b4a3ef8e8fed2bf867893a",
+  "base-training.json": "2e7a966336b1e947fef91823336e84e1cb30cbab80540b9f4cbb34933f0e5fe2",
+  "base.safetensors": "83c081c2d69ddbfd90f7dee16e4699825d47a2dfeca53881ec76091d5c40ce67",
+  "know-predictions.json": "6e2700c3e8cf5b78a93d7a3725c469eb194680f330f1df37e83eda90acc4dc91",
+  "know-training.json": "f62eb50bd1b0cbd4a4a1ccc7921e1917d558debbfbd25278765e8b470cfe0e8e",
+  "know.safetensors": "86851d8e2270c1b6c95d50db0d2a3d5cca5b222c65550670b91b30b7718f268a"
+}

@@ -1,0 +1,46 @@
+{
+  "splits": [
+    16384,
+    512,
+    2600
+  ],
+  "dense": [
+    4096,
+    20,
+    3
+  ],
+  "sources": {
+    "rte": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "rte/validation-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "fb2aa2e04f551133ba663617a15ae133dc22b0f6a969bc0629b5ea6003ee9cf8"
+    },
+    "swag": {
+      "repo": "allenai/swag",
+      "revision": "dc48148372b3853a9c7bae7bb06c161b46d8364a",
+      "file": "regular/validation-00000-of-00001.parquet",
+      "license": [
+        "unknown"
+      ],
+      "sha256": "647853ce22228033dd6bbcc79c93d50620c62a66c1a9ad1ec115129aa574bba0"
+    }
+  },
+  "prior": {
+    "once.bin": "b8126e06e216b2df9d6b3af55b832e73b236de3417dc7ede729664a8559f8eaf",
+    "twice.bin": "b9e8bacc493227fe8f21cea8adf28df24ea9bffd3cd36187c4cc66fb1715816c",
+    "flash.bin": "eeeb058f9c1c4b3f822dc21ed4b6df4d1bff65aeb0ac3b52c5cea6a6df181316",
+    "meta.json": "b6bb18e56b25e909bf48c06b73cd07065d57dff1f6ee824baf09c9c0ba19dc2b"
+  },
+  "test_sha256": "b587e0ac6aff9a106092e88955b5365814215f051ba7e9c759f611bf28eda7c9",
+  "hashes": {
+    "once.bin": "a7753379b5165dadc06cf36cf07b40e34d7059f56a2827985fc1597f3a574675",
+    "twice.bin": "7b686eff0aafe57dac8413854e83ab824a11c13b425a9864f6413383391eb5cd",
+    "meta.json": "40e4e7e4924ea0a9694a38f6423c5728c9867bccab3e704574b4649fff6afbd8",
+    "cal.json": "1813cb60bbf73716498116dc7a50e6ac05b9e49922c9eeb3f511916dcde6dbdb",
+    "blocks.json": "1b287e2435473869f0edab2dfd327e9985f90cac221ddae7f2ee6f82e7a767ba"
+  }
+}
