@@ -1,0 +1,35 @@
+{
+  "splits": [
+    6144,
+    512,
+    1640
+  ],
+  "s1mb_revision": "10bcb8c6916b98b966cc1f03aab1781a7c354b4c",
+  "sets": {
+    "arct": "448be6239191e7240082048fc803fccfad1af154d63dcae92fb0075b001c5d01",
+    "boardgameqa": "def36301ca92bd052bffb4ca375a0f0edcee4379ccb0c44f0327e619d6b1ec24",
+    "corr2cause": "a614fe0280d7bbb2dbc2801257865bafc594eac6358c5db4c1f2a328af7e9826",
+    "lonli": "a1fed13b70d6415f3ba4cd9d9808680e90114e46e230bfb7ca33f42379fc164f",
+    "miqa": "efea27f61eb1fda351a1fd4ce1680764023cee3a41e854f62264231977b4f955",
+    "temporal-nli": "405046874415283473780b8c4e880e57fdda91ca4cbd2899342132993e002a21",
+    "hans": "f462a4c624fc6e62afd43a41b6bbfb790e18af786ca1576a20047c4ba6b52f4e",
+    "logical_entailment": "fe7ce0b677a8352c3857a1df9dafc8f41310e2366f75672970e0933220955bde",
+    "patent_similarity": "5d2af5cba65070460e0dcda55b4f1d03c08ba07a185613062dda7ef8f0e65896",
+    "s1mb-generalization-diverse-score": "470f7a91e490f3e08203a2539823b74d96e692b0147550d579f3ab786899c362"
+  },
+  "test_sha256": "d584dbdbb614a5a84197f5a2f02a9020825536ef783141acd15320dbc44fef0f",
+  "stsb": {
+    "repo": "nyu-mll/glue",
+    "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "file": "stsb/train-00000-of-00001.parquet",
+    "license": [
+      "other"
+    ],
+    "sha256": "bbd93bbb988fd18437e02185fe3b2bd9a18350376c392e7820de9df1b247ed1f"
+  },
+  "hashes": {
+    "once.bin": "6978b5c654a209b9cd44ce21e007e4fefd34e6b8ceda1ac6db89601573b9824c",
+    "twice.bin": "ff795add7f56fe59d02392c7db66e3d7e700b8fd0cd68f6932af84e62b53f778",
+    "meta.json": "ccf0da2cb4e529477178d7b5a9cf31c7c971e6a3438ee89fe720702153c16bce"
+  }
+}

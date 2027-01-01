@@ -1,0 +1,110 @@
+[
+  {
+    "repo": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "license": "apache-2.0",
+    "type": "qwen3_5",
+    "tensors": 4659865088,
+    "remote_code": false,
+    "context": 262144
+  },
+  {
+    "repo": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "license": "apache-2.0",
+    "type": "qwen3_5",
+    "tensors": 2274069824,
+    "remote_code": false,
+    "context": 262144
+  },
+  {
+    "repo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "license": "apache-2.0",
+    "type": "qwen3_5",
+    "tensors": 873438784,
+    "remote_code": false,
+    "context": 262144
+  },
+  {
+    "repo": "PelaAI/KnowLine-4B-Gen5.5",
+    "revision": "890ecc3765a16c8e22b884807e19827fa695eb9a",
+    "license": "apache-2.0",
+    "type": "qwen3_5",
+    "tensors": 4659865088,
+    "remote_code": false,
+    "context": 262144
+  },
+  {
+    "repo": "Nanbeige/Nanbeige4.3-3B",
+    "revision": "1839e48bbb22c1991b1b7ff53122a26d981fc82d",
+    "license": "apache-2.0",
+    "type": "nanbeige",
+    "tensors": 4169800704,
+    "remote_code": true,
+    "context": 524288
+  },
+  {
+    "repo": "IFM/K2-Horizon-3.7B",
+    "revision": "be17816c7c029f94a87ffd45602019cc1dfc750c",
+    "license": "apache-2.0",
+    "type": "k2_horizon",
+    "tensors": 5058255360,
+    "remote_code": true,
+    "context": 524288
+  },
+  {
+    "repo": "google/gemma-4-E2B-it",
+    "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+    "license": "apache-2.0",
+    "type": "gemma4",
+    "tensors": 5123178051,
+    "remote_code": false,
+    "context": 131072
+  },
+  {
+    "repo": "ibm-granite/granite-4.2-3b",
+    "revision": "4e9c275e232f10211ec88644d106a1f6a1b60e06",
+    "license": "apache-2.0",
+    "type": "granite",
+    "tensors": 3659737600,
+    "remote_code": false,
+    "context": 131072
+  },
+  {
+    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "revision": "dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f",
+    "license": "other",
+    "type": "nemotron_h",
+    "tensors": 3973556832,
+    "remote_code": true,
+    "context": 262144
+  },
+  {
+    "repo": "rycerzes/Qwen3.5-4B-Decision",
+    "revision": "56cb98b613748a1999d6336598e049f81d2a8bf0",
+    "license": "apache-2.0",
+    "type": "qwen3_5_text",
+    "tensors": 4205751296,
+    "remote_code": false,
+    "context": 262144
+  },
+  {
+    "repo": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "license": "apache-2.0",
+    "type": "qwen3",
+    "tensors": 4022468096,
+    "remote_code": false,
+    "context": 40960
+  },
+  {
+    "repo": "PelaAI/KnowLine-4B-Gen4",
+    "revision": "9df3151947537b50f611e5de3d9dfa289f53a053",
+    "license": "apache-2.0",
+    "type": "qwen3_5",
+    "tensors": 4659865088,
+    "remote_code": false,
+    "context": 262144
+  }
+]

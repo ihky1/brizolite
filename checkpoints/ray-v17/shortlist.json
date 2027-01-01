@@ -1,0 +1,1115 @@
+[
+  {
+    "name": "PelaAI/KnowLine-4B-Gen5.5",
+    "parameters": 4659865088,
+    "choice": 0.915,
+    "noul": 0.13784028248680133,
+    "score": 0.08206522471107706,
+    "declared": [
+      "patent-similarity-score-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "perplexity-ai/pplx-decider-flash-v1.2",
+    "parameters": 4539918336,
+    "choice": 0.8966666666666666,
+    "noul": 0.0893595505850762,
+    "score": 0.09253183782769825,
+    "declared": []
+  },
+  {
+    "name": "perplexity-ai/pplx-decider-flash-v1.3",
+    "parameters": 4539918336,
+    "choice": 0.8766666666666666,
+    "noul": 0.07892820241289887,
+    "score": 0.07952011967787587,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/d3-mini",
+    "parameters": 4539918336,
+    "choice": 0.8666666666666667,
+    "noul": 0.10335370445111329,
+    "score": 0.080503064077826,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/d3-nano",
+    "parameters": 2213763904,
+    "choice": 0.8233333333333333,
+    "noul": 0.18684842308645,
+    "score": 0.11671539172818461,
+    "declared": []
+  },
+  {
+    "name": "hotchpotch/bekko-system-one-v0-400m",
+    "parameters": 394784771,
+    "choice": 0.8166666666666668,
+    "noul": 0.04277009459255199,
+    "score": 0.16593036895628838,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "vllm-sr/d3-lite",
+    "parameters": 853247040,
+    "choice": 0.7916666666666666,
+    "noul": 0.22571553080544116,
+    "score": 0.16496830853088668,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/d3-edge",
+    "parameters": 594582720,
+    "choice": 0.7666666666666666,
+    "noul": 0.2614764184460543,
+    "score": 0.20590892625150659,
+    "declared": []
+  },
+  {
+    "name": "hotchpotch/bekko-system-one-v0-68m",
+    "parameters": 68146179,
+    "choice": 0.7616666666666667,
+    "noul": 0.05440464663283226,
+    "score": 0.20835188669721133,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "hotchpotch/saihai-v1-310m",
+    "parameters": 314614275,
+    "choice": 0.7383333333333333,
+    "noul": 0.12380013707840276,
+    "score": 0.21783746840703436,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "PelaAI/KnowLine-4B-Gen3",
+    "parameters": 4659865088,
+    "choice": 0.73,
+    "noul": 0.16755288975145582,
+    "score": 0.11304049479211833,
+    "declared": []
+  },
+  {
+    "name": "PelaAI/KnowLine-4B-Gen4",
+    "parameters": 4659865088,
+    "choice": 0.7283333333333334,
+    "noul": 0.17152817041028282,
+    "score": 0.11591332657574294,
+    "declared": []
+  },
+  {
+    "name": "kirp/jpt-4b",
+    "parameters": 4539265536,
+    "choice": 0.725,
+    "noul": 0.1953583470927051,
+    "score": 0.12548056128751678,
+    "declared": []
+  },
+  {
+    "name": "PelaAI/KnowLine-4B-Gen2",
+    "parameters": 4659865088,
+    "choice": 0.7000000000000001,
+    "noul": 0.18593878315511952,
+    "score": 0.11705518621090483,
+    "declared": []
+  },
+  {
+    "name": "shgao/rsi-jev-v6.1-vl-4b",
+    "parameters": 4688752134,
+    "choice": 0.6916666666666668,
+    "noul": 0.16004047880388306,
+    "score": 0.17114704384954854,
+    "declared": []
+  },
+  {
+    "name": "unee-2b",
+    "parameters": 1881825088,
+    "choice": 0.6916666666666668,
+    "noul": 0.16349740339999996,
+    "score": 0.14716632122914586,
+    "declared": []
+  },
+  {
+    "name": "interfaze-ai/lev",
+    "parameters": 4209424896,
+    "choice": 0.6816666666666666,
+    "noul": 0.22026059283117788,
+    "score": 0.1410734995215552,
+    "declared": []
+  },
+  {
+    "name": "frontier-infra/jebadiah-4b-v2",
+    "parameters": 4205751296,
+    "choice": 0.68,
+    "noul": 0.19378163476339405,
+    "score": 0.125689602579221,
+    "declared": []
+  },
+  {
+    "name": "Mapika/decider-4b",
+    "parameters": 4205751296,
+    "choice": 0.6783333333333333,
+    "noul": 0.17574300275000004,
+    "score": 0.14488890604950602,
+    "declared": []
+  },
+  {
+    "name": "mohit67890/imajev-4b",
+    "parameters": 4661817856,
+    "choice": 0.6783333333333333,
+    "noul": 0.21052018845663228,
+    "score": 0.11974237896386411,
+    "declared": []
+  },
+  {
+    "name": "abhishek085/spark-s1-4b-v6",
+    "parameters": 4205751296,
+    "choice": 0.6749999999999999,
+    "noul": 0.21991321838916666,
+    "score": 0.1265341292520278,
+    "declared": []
+  },
+  {
+    "name": "everettjf/ezjev-4b-s2",
+    "parameters": 4539265536,
+    "choice": 0.6716666666666667,
+    "noul": 0.20090157161384292,
+    "score": 0.13022565804163289,
+    "declared": []
+  },
+  {
+    "name": "PelaAI/KnowLine-2B-Gen1",
+    "parameters": 2274069824,
+    "choice": 0.6716666666666667,
+    "noul": 0.18351770390577415,
+    "score": 0.1272383333152328,
+    "declared": [
+      "patent-similarity-score-test-v1"
+    ]
+  },
+  {
+    "name": "vllm-sr/Decision-2.0-Nox-4B",
+    "parameters": 4208383488,
+    "choice": 0.6716666666666667,
+    "noul": 0.22694445875054942,
+    "score": 0.129345692682116,
+    "declared": []
+  },
+  {
+    "name": "TokenRhythm/NeoHorse-Jev-4B",
+    "parameters": 4540576768,
+    "choice": 0.67,
+    "noul": 0.19927295054417166,
+    "score": 0.12336530632796944,
+    "declared": []
+  },
+  {
+    "name": "LiquidAI/d1-2B",
+    "parameters": 1918181888,
+    "choice": 0.6699999999999999,
+    "noul": 0.1656752233309995,
+    "score": 0.12805502620887377,
+    "declared": []
+  },
+  {
+    "name": "crh225/plumb-4b",
+    "parameters": 4205751296,
+    "choice": 0.6633333333333333,
+    "noul": 0.1839537082758729,
+    "score": 0.14480404305608113,
+    "declared": []
+  },
+  {
+    "name": "jaredpalmer/kev-4b",
+    "parameters": 4207062528,
+    "choice": 0.6616666666666667,
+    "noul": 0.20857779403783383,
+    "score": 0.15211098121563232,
+    "declared": []
+  },
+  {
+    "name": "evalengine/decision-4b",
+    "parameters": 4221983744,
+    "choice": 0.6566666666666666,
+    "noul": 0.2437560365107001,
+    "score": 0.11706844796749692,
+    "declared": []
+  },
+  {
+    "name": "HopitAI/hopper",
+    "parameters": 4205751296,
+    "choice": 0.6566666666666666,
+    "noul": 0.18613812643311434,
+    "score": 0.1396790742205422,
+    "declared": []
+  },
+  {
+    "name": "eljiwo/jiwo-4b",
+    "parameters": 4206404096,
+    "choice": 0.6549999999999999,
+    "noul": 0.20771470327007352,
+    "score": 0.12297086910907082,
+    "declared": []
+  },
+  {
+    "name": "shgao/rsi-jev-v5.0-vl-3b",
+    "parameters": 3250325826,
+    "choice": 0.6549999999999999,
+    "noul": 0.17673713971813226,
+    "score": 0.1626917581087004,
+    "declared": []
+  },
+  {
+    "name": "CountingSheep/vev-4b",
+    "parameters": 4539265536,
+    "choice": 0.6533333333333333,
+    "noul": 0.1883345458916441,
+    "score": 0.15072081517302688,
+    "declared": []
+  },
+  {
+    "name": "flymy-ai/decision-4b-v1.1",
+    "parameters": 4205751296,
+    "choice": 0.6516666666666667,
+    "noul": 0.17219722589342015,
+    "score": 0.12702107146588565,
+    "declared": []
+  },
+  {
+    "name": "wayfind/metask-jev-4b-policy-mix",
+    "parameters": 4539265536,
+    "choice": 0.6516666666666667,
+    "noul": 0.2663133695898785,
+    "score": 0.1630853012143117,
+    "declared": []
+  },
+  {
+    "name": "kpiya/kas-4b",
+    "parameters": 4022468096,
+    "choice": 0.65,
+    "noul": 0.2238739441903903,
+    "score": 0.12424748663846305,
+    "declared": []
+  },
+  {
+    "name": "dhtocks/malkuth-4b",
+    "parameters": 4239527424,
+    "choice": 0.6466666666666666,
+    "noul": 0.21193975928148798,
+    "score": 0.1295292123805654,
+    "declared": []
+  },
+  {
+    "name": "togethercomputer/Tev1-4B-experimental",
+    "parameters": 4539265536,
+    "choice": 0.645,
+    "noul": 0.206410476308865,
+    "score": 0.11365525097120163,
+    "declared": []
+  },
+  {
+    "name": "flymy-ai/decision-4b-v1.2",
+    "parameters": 4205751296,
+    "choice": 0.6433333333333333,
+    "noul": 0.17450542406734765,
+    "score": 0.1315232955543874,
+    "declared": []
+  },
+  {
+    "name": "chaoliangUNSW/Jev-Style-2B-Decision-v3",
+    "parameters": 1881825088,
+    "choice": 0.6416666666666667,
+    "noul": 0.20791567521192236,
+    "score": 0.1687106741288258,
+    "declared": []
+  },
+  {
+    "name": "caiovicentino1/Eikos-4B",
+    "parameters": 4205751296,
+    "choice": 0.6416666666666666,
+    "noul": 0.18513601246494432,
+    "score": 0.14098267473073467,
+    "declared": []
+  },
+  {
+    "name": "kshetrajna12/reflex-qwen3.5-4b-lora",
+    "parameters": 4539265536,
+    "choice": 0.64,
+    "noul": 0.19027052607254502,
+    "score": 0.17793583512332983,
+    "declared": []
+  },
+  {
+    "name": "michaljach/jet",
+    "parameters": 4205751296,
+    "choice": 0.6383333333333333,
+    "noul": 0.2041886832613316,
+    "score": 0.10952778891168657,
+    "declared": []
+  },
+  {
+    "name": "alibiserikbay/JevK5",
+    "parameters": 4205751296,
+    "choice": 0.635,
+    "noul": 0.19460056271507944,
+    "score": 0.14377839209463092,
+    "declared": []
+  },
+  {
+    "name": "flock-io/this-that-model-1.2",
+    "parameters": 1881825088,
+    "choice": 0.6233333333333334,
+    "noul": 0.29886699572221387,
+    "score": 0.152532495089384,
+    "declared": []
+  },
+  {
+    "name": "hotchpotch/bekko-system-one-v0-17m",
+    "parameters": 16798211,
+    "choice": 0.6233333333333334,
+    "noul": 0.09115074848454698,
+    "score": 0.2410556479127829,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "oraculumai/Manchego",
+    "parameters": 4205751296,
+    "choice": 0.6216666666666667,
+    "noul": 0.2082617679626797,
+    "score": 0.1422203606677172,
+    "declared": []
+  },
+  {
+    "name": "AlexWortega/openjev/qwen3.5-4b-nli-v5",
+    "parameters": 4539273216,
+    "choice": 0.62,
+    "noul": 0.20923651888237627,
+    "score": 0.17938315205212307,
+    "declared": []
+  },
+  {
+    "name": "5ak3t/scm-mid-4b-v1",
+    "parameters": 4022468096,
+    "choice": 0.6166666666666667,
+    "noul": 0.18467107948225364,
+    "score": 0.1973988304406049,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "pngwn/system-one-qwen3.5-4b-scorer-v2b",
+    "parameters": 4236230656,
+    "choice": 0.6166666666666667,
+    "noul": 0.2074957577371796,
+    "score": 0.18522471197392282,
+    "declared": []
+  },
+  {
+    "name": "AnkitAI/TinyJev-4B",
+    "parameters": 4023779328,
+    "choice": 0.6116666666666667,
+    "noul": 0.31269280904999996,
+    "score": 0.1525938861312947,
+    "declared": []
+  },
+  {
+    "name": "pngwn/system-one-qwen3.5-4b-scorer",
+    "parameters": 4236230656,
+    "choice": 0.61,
+    "noul": 0.20202221333667836,
+    "score": 0.15399292155426691,
+    "declared": []
+  },
+  {
+    "name": "unee-0.8b",
+    "parameters": 752393024,
+    "choice": 0.6083333333333333,
+    "noul": 0.19156342559999995,
+    "score": 0.188124459305626,
+    "declared": []
+  },
+  {
+    "name": "apus-ailab/APUS-OpenJev-v1-4B",
+    "parameters": 4539265536,
+    "choice": 0.6033333333333334,
+    "noul": 0.282919549692127,
+    "score": 0.11906896393151045,
+    "declared": []
+  },
+  {
+    "name": "GestaltLabs/Jeff-1",
+    "parameters": 4034264576,
+    "choice": 0.6,
+    "noul": 0.31395194771402724,
+    "score": 0.11382566393089842,
+    "declared": []
+  },
+  {
+    "name": "Mapika/decider-2b",
+    "parameters": 1881825088,
+    "choice": 0.5933333333333334,
+    "noul": 0.22025937344999996,
+    "score": 0.20026857202749054,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/Decision-2.0-Sol-2B",
+    "parameters": 1883930944,
+    "choice": 0.5933333333333334,
+    "noul": 0.32355874804663454,
+    "score": 0.1646630785990611,
+    "declared": []
+  },
+  {
+    "name": "dhtocks/malkuth-2b",
+    "parameters": 1882874176,
+    "choice": 0.59,
+    "noul": 0.25290255397096206,
+    "score": 0.1703379160986757,
+    "declared": []
+  },
+  {
+    "name": "AlexWortega/openjev/qwen3.5-2b-nli-v5",
+    "parameters": 2213247808,
+    "choice": 0.5883333333333334,
+    "noul": 0.23034087851916402,
+    "score": 0.2159380208896699,
+    "declared": []
+  },
+  {
+    "name": "mstrasser/Jeff-Gemma4-E2B",
+    "parameters": 4628961024,
+    "choice": 0.5883333333333333,
+    "noul": 0.2509435306816171,
+    "score": 0.1530413777859487,
+    "declared": []
+  },
+  {
+    "name": "carrtesy/EXAONE-4.0-1.2B-JEV",
+    "parameters": 1279391488,
+    "choice": 0.5866666666666667,
+    "noul": 0.24524348430135098,
+    "score": 0.2127656429258183,
+    "declared": []
+  },
+  {
+    "name": "PelaAI/KnowLine-0.8B-Gen1",
+    "parameters": 873438784,
+    "choice": 0.5850000000000001,
+    "noul": 0.25238549634713114,
+    "score": 0.17614009057807037,
+    "declared": [
+      "patent-similarity-score-test-v1"
+    ]
+  },
+  {
+    "name": "UserMoonlight/intelif-qwen3-4b",
+    "parameters": 4022470656,
+    "choice": 0.58,
+    "noul": 0.26031803512444984,
+    "score": 0.17169438660657355,
+    "declared": []
+  },
+  {
+    "name": "ZefanCai/Open-Jev-2B",
+    "parameters": 1884333889,
+    "choice": 0.5783333333333333,
+    "noul": 0.27604648870183307,
+    "score": 0.1906008072625975,
+    "declared": []
+  },
+  {
+    "name": "wfzyx/von",
+    "parameters": 394781696,
+    "choice": 0.5733333333333334,
+    "noul": 0.20116010459951839,
+    "score": 0.21092718406444566,
+    "declared": []
+  },
+  {
+    "name": "Airavat-ai/Jalebi-E",
+    "parameters": 66618241,
+    "choice": 0.5683333333333334,
+    "noul": 0.2879943182805222,
+    "score": 0.241710791091287,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "corr2cause-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "sthanika-ai/sieve-2b",
+    "parameters": 1428761473,
+    "choice": 0.5683333333333334,
+    "noul": 0.219605108989751,
+    "score": 0.21458977701127557,
+    "declared": []
+  },
+  {
+    "name": "flymy-ai/decision-2b-preview",
+    "parameters": 2275545600,
+    "choice": 0.5650000000000001,
+    "noul": 0.21232792147761168,
+    "score": 0.15780518301858754,
+    "declared": []
+  },
+  {
+    "name": "mohit67890/imajev-2b",
+    "parameters": 2229394240,
+    "choice": 0.5650000000000001,
+    "noul": 0.24442888228917647,
+    "score": 0.19295656169531866,
+    "declared": []
+  },
+  {
+    "name": "Mapika/decider-2b-vision",
+    "parameters": 2213241664,
+    "choice": 0.5633333333333334,
+    "noul": 0.23316264318212288,
+    "score": 0.1739225731826025,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/Decision-2.0-Eos-0.8B",
+    "parameters": 753446208,
+    "choice": 0.5633333333333334,
+    "noul": 0.2960537678508246,
+    "score": 0.19033683431298487,
+    "declared": []
+  },
+  {
+    "name": "mstrasser/Jeff-Qwen3.5-2B",
+    "parameters": 2213763904,
+    "choice": 0.5583333333333333,
+    "noul": 0.22826206209232405,
+    "score": 0.15598650980265746,
+    "declared": []
+  },
+  {
+    "name": "OmniJev/OneJev1.6-0.8B",
+    "parameters": 1107265600,
+    "choice": 0.5583333333333333,
+    "noul": 0.22901554403235502,
+    "score": 0.20581374365007013,
+    "declared": []
+  },
+  {
+    "name": "kirp/jpt-0.8b",
+    "parameters": 852985920,
+    "choice": 0.5416666666666666,
+    "noul": 0.23330164488736188,
+    "score": 0.23363479442882315,
+    "declared": []
+  },
+  {
+    "name": "zeroentropy/zerank-2-reranker",
+    "parameters": 4022468096,
+    "choice": 0.5416666666666666,
+    "noul": 0.25424392398131446,
+    "score": 0.2640829829460124,
+    "declared": []
+  },
+  {
+    "name": "OmniJev/OneJev1.5-0.8B",
+    "parameters": 1107265600,
+    "choice": 0.5333333333333333,
+    "noul": 0.235846580630925,
+    "score": 0.20211038530290232,
+    "declared": []
+  },
+  {
+    "name": "vllm-sr/Decision-2.0-Kai-0.6B",
+    "parameters": 597103104,
+    "choice": 0.5333333333333333,
+    "noul": 0.2917761598248708,
+    "score": 0.21754157986479006,
+    "declared": []
+  },
+  {
+    "name": "mstrasser/Jeff-Qwen3.5-0.8B",
+    "parameters": 853247040,
+    "choice": 0.5283333333333333,
+    "noul": 0.2776692088194238,
+    "score": 0.19667793029801559,
+    "declared": []
+  },
+  {
+    "name": "Hanno-Labs/bosun-v3.1-1.7b",
+    "parameters": 1737985024,
+    "choice": 0.5216666666666666,
+    "noul": 0.3210555296386067,
+    "score": 0.17143240056116424,
+    "declared": []
+  },
+  {
+    "name": "OmniJev/OneJev-0.8B",
+    "parameters": 1107265600,
+    "choice": 0.5166666666666667,
+    "noul": 0.21584483961479503,
+    "score": 0.20505117168199655,
+    "declared": []
+  },
+  {
+    "name": "chaoliangUNSW/Jev-Style-0.8B-Decision-v3",
+    "parameters": 752393024,
+    "choice": 0.5133333333333333,
+    "noul": 0.3156900428298065,
+    "score": 0.22355519452840167,
+    "declared": []
+  },
+  {
+    "name": "flymy-ai/decision-fast-preview",
+    "parameters": 606672384,
+    "choice": 0.5083333333333333,
+    "noul": 0.2538277785570733,
+    "score": 0.2770338864278596,
+    "declared": []
+  },
+  {
+    "name": "jaredpalmer/kev-0.8b",
+    "parameters": 752917824,
+    "choice": 0.5033333333333333,
+    "noul": 0.24303836632037754,
+    "score": 0.23460111234047354,
+    "declared": []
+  },
+  {
+    "name": "Mapika/decider-0.8b",
+    "parameters": 752393024,
+    "choice": 0.5033333333333333,
+    "noul": 0.21920608789999996,
+    "score": 0.22205176102438856,
+    "declared": []
+  },
+  {
+    "name": "togethercomputer/Tev1-0.8B-experimental",
+    "parameters": 852985920,
+    "choice": 0.5033333333333333,
+    "noul": 0.23385702864961116,
+    "score": 0.23030393633079566,
+    "declared": []
+  },
+  {
+    "name": "moganai/lavoir",
+    "parameters": 421562379,
+    "choice": 0.5016666666666667,
+    "noul": 0.31491389375845724,
+    "score": 0.24923622354182112,
+    "declared": []
+  },
+  {
+    "name": "eljiwo/jiwo-0.8b",
+    "parameters": 752654144,
+    "choice": 0.5,
+    "noul": 0.3207607763223718,
+    "score": 0.17932840538671085,
+    "declared": []
+  },
+  {
+    "name": "iapp/OpenThai-SystemOne",
+    "parameters": 752674883,
+    "choice": 0.5,
+    "noul": 0.35256159641984786,
+    "score": 0.2572770557294522,
+    "declared": []
+  },
+  {
+    "name": "AlexWortega/openjev/qwen3.5-0.8b-nli-v2s-long",
+    "parameters": 852988992,
+    "choice": 0.49666666666666665,
+    "noul": 0.36666926417006906,
+    "score": 0.2939998724934364,
+    "declared": []
+  },
+  {
+    "name": "mstrasser/Jeff-Qwen3.5-0.8B-Chess",
+    "parameters": 853247040,
+    "choice": 0.49500000000000005,
+    "noul": 0.2558459755369207,
+    "score": 0.2856399196701952,
+    "declared": []
+  },
+  {
+    "name": "AnkitAI/tinyjev-0.6b",
+    "parameters": 596574720,
+    "choice": 0.49499999999999994,
+    "noul": 0.34610197220000005,
+    "score": 0.2768655805525738,
+    "declared": []
+  },
+  {
+    "name": "divyanshx11/JEVision",
+    "parameters": 864333376,
+    "choice": 0.49499999999999994,
+    "noul": 0.39635695858192227,
+    "score": 0.21365613813593443,
+    "declared": []
+  },
+  {
+    "name": "LibertAIDAI/deem-0.8-v1",
+    "parameters": 752393024,
+    "choice": 0.49,
+    "noul": 0.2668039994550191,
+    "score": 0.2709540680501639,
+    "declared": []
+  },
+  {
+    "name": "com-kotobalabs/open-jev-deberta-v3-large",
+    "parameters": 437159937,
+    "choice": 0.48833333333333334,
+    "noul": 0.27564976079443215,
+    "score": 0.26024780271140235,
+    "declared": []
+  },
+  {
+    "name": "fastino/GLiNER2.5-Decide",
+    "parameters": 486444053,
+    "choice": 0.48333333333333334,
+    "noul": 0.2708698461393805,
+    "score": 0.24731393052415096,
+    "declared": []
+  },
+  {
+    "name": "convaiinnovations/laya-typed-decisions",
+    "parameters": 421293830,
+    "choice": 0.4816666666666667,
+    "noul": 0.3499627375832469,
+    "score": 0.2550980000723567,
+    "declared": []
+  },
+  {
+    "name": "convaiinnovations/laya",
+    "parameters": 421293830,
+    "choice": 0.48,
+    "noul": 0.4031617143547482,
+    "score": 0.2387280749042079,
+    "declared": []
+  },
+  {
+    "name": "MoritzLaurer/ModernBERT-large-zeroshot-v2.0",
+    "parameters": 395833346,
+    "choice": 0.4766666666666666,
+    "noul": 0.24213600641249217,
+    "score": 0.24322354366387136,
+    "declared": []
+  },
+  {
+    "name": "Qwen/Qwen3-Reranker-4B",
+    "parameters": 4021784576,
+    "choice": 0.4766666666666666,
+    "noul": 0.36716930108591106,
+    "score": 0.28698786719935176,
+    "declared": []
+  },
+  {
+    "name": "Lukitaduarte/dinah-0",
+    "parameters": 149614978,
+    "choice": 0.4716666666666667,
+    "noul": 0.25026278712041866,
+    "score": 0.26874080845087067,
+    "declared": []
+  },
+  {
+    "name": "monotykamary/LFM2.5-2.6B-RLCD",
+    "parameters": 2697198592,
+    "choice": 0.47,
+    "noul": 0.2122162226548323,
+    "score": 0.2660197440239357,
+    "declared": []
+  },
+  {
+    "name": "/root/autodl-tmp/jevforge-v2/runs/curated-v3-evaluation-checkpoint",
+    "parameters": 854036545,
+    "choice": 0.4683333333333333,
+    "noul": 0.24079100325999636,
+    "score": 0.2249702059763723,
+    "declared": [
+      "arct-choice-test-v1",
+      "boardgameqa-choice-test-v1",
+      "hans-noul-test-v1",
+      "logical-entailment-noul-test-v1",
+      "patent-similarity-score-test-v1",
+      "temporal-nli-choice-test-v1"
+    ]
+  },
+  {
+    "name": "jaredpalmer/kev-0.6b",
+    "parameters": 596574720,
+    "choice": 0.465,
+    "noul": 0.4100293284812073,
+    "score": 0.2495341597531996,
+    "declared": []
+  },
+  {
+    "name": "mohamedlotfy50/sifr-0.8b-v3",
+    "parameters": 852985920,
+    "choice": 0.46166666666666667,
+    "noul": 0.25206812677720597,
+    "score": 0.26262398817936994,
+    "declared": []
+  },
+  {
+    "name": "fastino/gliner2-large-v1",
+    "parameters": 486444053,
+    "choice": 0.45333333333333337,
+    "noul": 0.4742762714626898,
+    "score": 0.2512453867378044,
+    "declared": []
+  },
+  {
+    "name": "zeredy879/minojev",
+    "parameters": 1721369346,
+    "choice": 0.45166666666666666,
+    "noul": 0.29280430575543137,
+    "score": 0.2976769726374816,
+    "declared": []
+  },
+  {
+    "name": "Manav2op/verdict-small",
+    "parameters": 117653760,
+    "choice": 0.45,
+    "noul": 0.3231823252980798,
+    "score": 0.26895255192115697,
+    "declared": []
+  },
+  {
+    "name": "PIXELZX/XERON-0.1",
+    "parameters": 321908995,
+    "choice": 0.45,
+    "noul": 0.3755348794707166,
+    "score": 0.24895234225548077,
+    "declared": []
+  },
+  {
+    "name": "heman10x/rlcd-modernbert-151m",
+    "parameters": 151378178,
+    "choice": 0.4483333333333333,
+    "noul": 0.2570754855968324,
+    "score": 0.30312371473609784,
+    "declared": []
+  },
+  {
+    "name": "fastino/gliner2.5-base-v1",
+    "parameters": 193581591,
+    "choice": 0.44166666666666665,
+    "noul": 0.37512721498191415,
+    "score": 0.26416640579311135,
+    "declared": []
+  },
+  {
+    "name": "DangerLabs/DM-JEPA",
+    "parameters": 159258370,
+    "choice": 0.44,
+    "noul": 0.47694439071267447,
+    "score": 0.3187942054341362,
+    "declared": []
+  },
+  {
+    "name": "mghafiri/qwen3.5-0.8B-decision-model",
+    "parameters": 752393024,
+    "choice": 0.44,
+    "noul": 0.27375722793941704,
+    "score": 0.2339480823107814,
+    "declared": []
+  },
+  {
+    "name": "jaredpalmer/kev-0.5b",
+    "parameters": 494492032,
+    "choice": 0.4366666666666667,
+    "noul": 0.2928305008313866,
+    "score": 0.2782030387585627,
+    "declared": []
+  },
+  {
+    "name": "fastino/gliner2.5-small-v1",
+    "parameters": 73881879,
+    "choice": 0.43333333333333335,
+    "noul": 0.45963931603043073,
+    "score": 0.2644312942053916,
+    "declared": []
+  },
+  {
+    "name": "franckverrot/lev-350m",
+    "parameters": 361005312,
+    "choice": 0.4283333333333334,
+    "noul": 0.3252736863945808,
+    "score": 0.2647818537048685,
+    "declared": []
+  },
+  {
+    "name": "convaiinnovations/laya-multilingual",
+    "parameters": 321908998,
+    "choice": 0.4266666666666667,
+    "noul": 0.3821182689597779,
+    "score": 0.27934051347156735,
+    "declared": []
+  },
+  {
+    "name": "Hanno-Labs/bosun-v3.1-0.6b",
+    "parameters": 606131200,
+    "choice": 0.4266666666666667,
+    "noul": 0.2815931951512336,
+    "score": 0.19907800457238528,
+    "declared": []
+  },
+  {
+    "name": "knowledgator/gliformer-large-v1",
+    "parameters": 575637510,
+    "choice": 0.42,
+    "noul": 0.27611271377569363,
+    "score": 0.2671037562447235,
+    "declared": []
+  },
+  {
+    "name": "fastino/gliner2.5-multi-v1",
+    "parameters": 287355159,
+    "choice": 0.4183333333333333,
+    "noul": 0.42592730670110956,
+    "score": 0.32669036275041674,
+    "declared": []
+  },
+  {
+    "name": "Cactus-Compute/needle3",
+    "parameters": 121019861,
+    "choice": 0.4166666666666667,
+    "noul": 0.3048586251247177,
+    "score": 0.3710701112910888,
+    "declared": []
+  },
+  {
+    "name": "jerichosiahaya/Naluri-308M-encoder",
+    "parameters": 307532545,
+    "choice": 0.41333333333333333,
+    "noul": 0.30613343821858435,
+    "score": 0.29384138632276,
+    "declared": [
+      "hans-noul-test-v1"
+    ]
+  },
+  {
+    "name": "samatv256/mini-Jev",
+    "parameters": 599267841,
+    "choice": 0.41333333333333333,
+    "noul": 0.2517701777303821,
+    "score": 0.2708647857113845,
+    "declared": []
+  },
+  {
+    "name": "mixedbread-ai/mxbai-rerank-base-v2",
+    "parameters": 494032768,
+    "choice": 0.4083333333333334,
+    "noul": 0.2772691558769353,
+    "score": 0.3414472013286626,
+    "declared": []
+  },
+  {
+    "name": "notnotsamuel/LFM2.5-350M-RLCD",
+    "parameters": 354483968,
+    "choice": 0.4033333333333333,
+    "noul": 0.46057534029629366,
+    "score": 0.3291080817995286,
+    "declared": []
+  },
+  {
+    "name": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "parameters": 149605633,
+    "choice": 0.39999999999999997,
+    "noul": 0.2552468847957488,
+    "score": 0.2961096432221433,
+    "declared": []
+  },
+  {
+    "name": "FrontiersMind/Lumma-fev-0.6b",
+    "parameters": 649282476,
+    "choice": 0.3983333333333334,
+    "noul": 0.32084579235,
+    "score": 0.3017580206541112,
+    "declared": []
+  },
+  {
+    "name": "alibiserikbay/JevK5-Lite",
+    "parameters": 437060609,
+    "choice": 0.38999999999999996,
+    "noul": 0.25045946623882187,
+    "score": 0.26118344569123453,
+    "declared": []
+  },
+  {
+    "name": "LMDHQ-0420/vision-jev",
+    "parameters": 858866757,
+    "choice": 0.38833333333333336,
+    "noul": 0.22650566618439152,
+    "score": 0.3103914909595106,
+    "declared": []
+  },
+  {
+    "name": "altslate/certo-decision-model",
+    "parameters": 401081345,
+    "choice": 0.38000000000000006,
+    "noul": 0.25061199369480974,
+    "score": 0.27746042537109716,
+    "declared": []
+  },
+  {
+    "name": "Phocinae/Phocinae-Largha-150M-v1",
+    "parameters": 144292867,
+    "choice": 0.37166666666666665,
+    "noul": 0.2507129778204662,
+    "score": 0.2849956483936144,
+    "declared": []
+  },
+  {
+    "name": "isHeSatoshi/smalljev-semantic-v9",
+    "parameters": 2521057280,
+    "choice": 0.36000000000000004,
+    "noul": 0.2492055943092567,
+    "score": 0.24176777631065083,
+    "declared": []
+  }
+]
