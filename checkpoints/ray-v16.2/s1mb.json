@@ -1,0 +1,42 @@
+{
+  "data": "10bcb8c6916b98b966cc1f03aab1781a7c354b4c",
+  "results": "f30d776d891811c555a5546fb96acc3d791a7826",
+  "sets": {
+    "arct": {
+      "license": "Apache-2.0",
+      "sha256": "448be6239191e7240082048fc803fccfad1af154d63dcae92fb0075b001c5d01",
+      "results_sha256": "ccbdf37240c3c62f7a8cc0d99129297dbaa5ea162be290b7d21c76482716ef8b",
+      "published_jev_113": 0.95
+    },
+    "boardgameqa": {
+      "license": "CC-BY-4.0",
+      "sha256": "def36301ca92bd052bffb4ca375a0f0edcee4379ccb0c44f0327e619d6b1ec24",
+      "results_sha256": "1583351e614faaafdc508b0e5228c4be57b2f756afef219b63159080bc60c280",
+      "published_jev_113": 0.61
+    },
+    "corr2cause": {
+      "license": "MIT",
+      "sha256": "a614fe0280d7bbb2dbc2801257865bafc594eac6358c5db4c1f2a328af7e9826",
+      "results_sha256": "cafce611b6397d5bed468379a87b124af08d2dc3a86bef7c6e8bde5e2bc305b1",
+      "published_jev_113": 0.4
+    },
+    "lonli": {
+      "license": "MIT",
+      "sha256": "a1fed13b70d6415f3ba4cd9d9808680e90114e46e230bfb7ca33f42379fc164f",
+      "results_sha256": "9dae12a91985f290aef3379829736d2efd2594b255cc0d16dcc78f7b5d89d2f7",
+      "published_jev_113": 0.91
+    },
+    "miqa": {
+      "license": "CC-BY-4.0",
+      "sha256": "efea27f61eb1fda351a1fd4ce1680764023cee3a41e854f62264231977b4f955",
+      "results_sha256": "9e58e7068084240f8d7553949ba2ffe84e4f23af0ed814f0fe6a7ecafd2f45da",
+      "published_jev_113": 0.94
+    },
+    "temporal-nli": {
+      "license": "Apache-2.0",
+      "sha256": "405046874415283473780b8c4e880e57fdda91ca4cbd2899342132993e002a21",
+      "results_sha256": "4fc2e80fb5e15dc63a19ba1f7727f136b8346305cd04e057de18795d2dae0c71",
+      "published_jev_113": 0.68
+    }
+  }
+}

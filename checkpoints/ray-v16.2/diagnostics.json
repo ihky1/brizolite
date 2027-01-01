@@ -1,0 +1,83 @@
+{
+  "fresh": {
+    "nimble-gold": {
+      "changed": 3,
+      "median_initial_margin": 1.6713199615478516,
+      "median_max_relative_logit_change": 0.31123924255371094
+    },
+    "adaptive-gold": {
+      "changed": 4,
+      "median_initial_margin": 1.6713199615478516,
+      "median_max_relative_logit_change": 0.2894916534423828
+    },
+    "q35-gold": {
+      "changed": 3,
+      "median_initial_margin": 1.6713199615478516,
+      "median_max_relative_logit_change": 0.34064483642578125
+    },
+    "nimble-q35": {
+      "changed": 0,
+      "median_initial_margin": 1.911489486694336,
+      "median_max_relative_logit_change": 0.04067516326904297
+    },
+    "nimble-adaptive": {
+      "changed": 1,
+      "median_initial_margin": 1.869283676147461,
+      "median_max_relative_logit_change": 0.03760337829589844
+    }
+  },
+  "retention": {
+    "nimble-gold": {
+      "changed": 70,
+      "median_initial_margin": 1.3175277709960938,
+      "median_max_relative_logit_change": 0.3042411804199219
+    },
+    "adaptive-gold": {
+      "changed": 68,
+      "median_initial_margin": 1.3175277709960938,
+      "median_max_relative_logit_change": 0.28336334228515625
+    },
+    "q35-gold": {
+      "changed": 69,
+      "median_initial_margin": 1.3175277709960938,
+      "median_max_relative_logit_change": 0.3201255798339844
+    },
+    "nimble-q35": {
+      "changed": 9,
+      "median_initial_margin": 1.5696220397949219,
+      "median_max_relative_logit_change": 0.029619216918945312
+    },
+    "nimble-adaptive": {
+      "changed": 10,
+      "median_initial_margin": 1.5475234985351562,
+      "median_max_relative_logit_change": 0.0333709716796875
+    }
+  },
+  "mosaic": {
+    "nimble-gold": {
+      "changed": 7,
+      "median_initial_margin": 1.4619903564453125,
+      "median_max_relative_logit_change": 0.23912811279296875
+    },
+    "adaptive-gold": {
+      "changed": 4,
+      "median_initial_margin": 1.4619903564453125,
+      "median_max_relative_logit_change": 0.2216949462890625
+    },
+    "q35-gold": {
+      "changed": 6,
+      "median_initial_margin": 1.4619903564453125,
+      "median_max_relative_logit_change": 0.2552509307861328
+    },
+    "nimble-q35": {
+      "changed": 3,
+      "median_initial_margin": 1.6525402069091797,
+      "median_max_relative_logit_change": 0.026136398315429688
+    },
+    "nimble-adaptive": {
+      "changed": 3,
+      "median_initial_margin": 1.6291828155517578,
+      "median_max_relative_logit_change": 0.028715133666992188
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "splits": [
+    16384,
+    2560,
+    5080
+  ],
+  "train_tokens": 1074895,
+  "maximum": 843,
+  "hashes": {
+    "meta.json": "d564dcf0d5dea92e5655eddb26b37738264cc18661179a30d94f38e32a1f8368",
+    "direct.bin": "efe6a28f33960a23bc85048e45c0f16c11a0c314a51028dd99680c16658986b7",
+    "views.json": "483994854696f649a2867e2684f8ab0565ae56c7b2575cfcff467a46faf0f2ff"
+  },
+  "test_sha256": "fcc831103f638995c078bcecd510986593b09a50226e01f6388c84269cbbf550"
+}

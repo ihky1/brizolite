@@ -1,0 +1,783 @@
+{
+  "fresh": {
+    "models": {
+      "gold": {
+        "n": 640,
+        "correct": 479,
+        "accuracy": 0.7484375,
+        "by_task": {
+          "logical_fallacies": 64,
+          "high_school_geography": 68,
+          "business_ethics": 58,
+          "conceptual_physics": 52,
+          "prehistory": 58,
+          "marketing": 64,
+          "swag": 50,
+          "rte": 65
+        },
+        "invalid": 0,
+        "brier": 0.32672207120072966,
+        "confidence": 0.7457713265709726,
+        "ece10": 0.027762848891406195,
+        "nll": 0.6020069212621172
+      },
+      "adaptive": {
+        "n": 640,
+        "correct": 477,
+        "accuracy": 0.7453125,
+        "by_task": {
+          "logical_fallacies": 63,
+          "high_school_geography": 68,
+          "business_ethics": 58,
+          "conceptual_physics": 52,
+          "prehistory": 58,
+          "marketing": 63,
+          "swag": 50,
+          "rte": 65
+        },
+        "invalid": 0,
+        "brier": 0.32559924680191044,
+        "confidence": 0.7469119465159698,
+        "ece10": 0.02782283681567657,
+        "nll": 0.5989952934913712
+      },
+      "nimble": {
+        "n": 640,
+        "correct": 477,
+        "accuracy": 0.7453125,
+        "by_task": {
+          "logical_fallacies": 63,
+          "high_school_geography": 68,
+          "business_ethics": 58,
+          "conceptual_physics": 52,
+          "prehistory": 58,
+          "marketing": 63,
+          "swag": 50,
+          "rte": 65
+        },
+        "invalid": 0,
+        "brier": 0.32563028686380907,
+        "confidence": 0.7481082284238056,
+        "ece10": 0.02589417378836234,
+        "nll": 0.5990637169390813
+      },
+      "q35": {
+        "n": 640,
+        "correct": 477,
+        "accuracy": 0.7453125,
+        "by_task": {
+          "logical_fallacies": 63,
+          "high_school_geography": 68,
+          "business_ethics": 58,
+          "conceptual_physics": 52,
+          "prehistory": 58,
+          "marketing": 63,
+          "swag": 50,
+          "rte": 65
+        },
+        "invalid": 0,
+        "brier": 0.32593801317288934,
+        "confidence": 0.7442426711546738,
+        "ece10": 0.028230645638089726,
+        "nll": 0.5998011996207178
+      }
+    },
+    "delta": {
+      "nimble-gold": {
+        "pp": -0.3125,
+        "ci95": [
+          -0.78125,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "both": 477,
+        "task_ci95": [
+          -0.78125,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "adaptive-gold": {
+        "pp": -0.3125,
+        "ci95": [
+          -0.78125,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "both": 477,
+        "task_ci95": [
+          -0.78125,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "q35-gold": {
+        "pp": -0.3125,
+        "ci95": [
+          -0.78125,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "both": 477,
+        "task_ci95": [
+          -0.78125,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 2
+      },
+      "nimble-adaptive": {
+        "pp": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "both": 477,
+        "task_ci95": [
+          0.0,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 0
+      },
+      "q35-adaptive": {
+        "pp": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "both": 477,
+        "task_ci95": [
+          0.0,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 0
+      },
+      "nimble-q35": {
+        "pp": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "both": 477,
+        "task_ci95": [
+          0.0,
+          0.0
+        ],
+        "tasks_won": 0,
+        "tasks_lost": 0
+      }
+    },
+    "uniform": 0.28125,
+    "majority_position": 0.359375
+  },
+  "retention": {
+    "models": {
+      "gold": {
+        "n": 3200,
+        "correct": 2396,
+        "accuracy": 0.74875,
+        "by_task": {
+          "0_tweet": 54,
+          "1_winogrande": 50,
+          "2_wic": 52,
+          "3_copa": 73,
+          "4_piqa": 67,
+          "5_hella": 53,
+          "6_social": 57,
+          "7_openbook": 64,
+          "8_subject": 54,
+          "9_tweet": 53,
+          "10_bbc": 73,
+          "11_hella": 56,
+          "12_movie": 70,
+          "13_paws": 62,
+          "14_emotion": 44,
+          "15_intent2": 77,
+          "16_yelp": 79,
+          "17_climate": 41,
+          "18_ledgar": 79,
+          "19_social": 60,
+          "20_winogrande": 50,
+          "21_wic": 53,
+          "22_mrpc": 45,
+          "23_openbook": 62,
+          "24_winogrande": 56,
+          "25_wic": 49,
+          "26_mrpc": 47,
+          "27_openbook": 66,
+          "28_winogrande": 54,
+          "29_wic": 53,
+          "30_mrpc": 49,
+          "31_openbook": 65,
+          "32_piqa": 64,
+          "33_sciq": 69,
+          "34_cola": 58,
+          "35_poem": 44,
+          "36_news": 70,
+          "37_entity": 78,
+          "38_trec": 70,
+          "39_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.3390862791218127,
+        "confidence": 0.7591190821228053,
+        "ece10": 0.01934106143550027,
+        "nll": 0.5668390118864028
+      },
+      "adaptive": {
+        "n": 3200,
+        "correct": 2403,
+        "accuracy": 0.7509375,
+        "by_task": {
+          "0_tweet": 53,
+          "1_winogrande": 49,
+          "2_wic": 52,
+          "3_copa": 74,
+          "4_piqa": 67,
+          "5_hella": 54,
+          "6_social": 57,
+          "7_openbook": 64,
+          "8_subject": 53,
+          "9_tweet": 52,
+          "10_bbc": 73,
+          "11_hella": 56,
+          "12_movie": 69,
+          "13_paws": 62,
+          "14_emotion": 44,
+          "15_intent2": 77,
+          "16_yelp": 79,
+          "17_climate": 43,
+          "18_ledgar": 79,
+          "19_social": 60,
+          "20_winogrande": 49,
+          "21_wic": 53,
+          "22_mrpc": 46,
+          "23_openbook": 62,
+          "24_winogrande": 56,
+          "25_wic": 53,
+          "26_mrpc": 47,
+          "27_openbook": 67,
+          "28_winogrande": 54,
+          "29_wic": 51,
+          "30_mrpc": 49,
+          "31_openbook": 65,
+          "32_piqa": 64,
+          "33_sciq": 69,
+          "34_cola": 62,
+          "35_poem": 45,
+          "36_news": 70,
+          "37_entity": 78,
+          "38_trec": 70,
+          "39_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.3387294174337115,
+        "confidence": 0.7676517866907281,
+        "ece10": 0.02718623497038186,
+        "nll": 0.5672532343385024
+      },
+      "nimble": {
+        "n": 3200,
+        "correct": 2400,
+        "accuracy": 0.75,
+        "by_task": {
+          "0_tweet": 53,
+          "1_winogrande": 49,
+          "2_wic": 52,
+          "3_copa": 73,
+          "4_piqa": 66,
+          "5_hella": 54,
+          "6_social": 57,
+          "7_openbook": 64,
+          "8_subject": 54,
+          "9_tweet": 52,
+          "10_bbc": 73,
+          "11_hella": 57,
+          "12_movie": 69,
+          "13_paws": 62,
+          "14_emotion": 44,
+          "15_intent2": 77,
+          "16_yelp": 79,
+          "17_climate": 43,
+          "18_ledgar": 79,
+          "19_social": 60,
+          "20_winogrande": 49,
+          "21_wic": 53,
+          "22_mrpc": 46,
+          "23_openbook": 62,
+          "24_winogrande": 56,
+          "25_wic": 53,
+          "26_mrpc": 47,
+          "27_openbook": 67,
+          "28_winogrande": 54,
+          "29_wic": 51,
+          "30_mrpc": 49,
+          "31_openbook": 65,
+          "32_piqa": 64,
+          "33_sciq": 69,
+          "34_cola": 60,
+          "35_poem": 44,
+          "36_news": 70,
+          "37_entity": 78,
+          "38_trec": 70,
+          "39_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.33878761356447545,
+        "confidence": 0.7689814881748598,
+        "ece10": 0.025161859009926887,
+        "nll": 0.5677023609366014
+      },
+      "q35": {
+        "n": 3200,
+        "correct": 2398,
+        "accuracy": 0.749375,
+        "by_task": {
+          "0_tweet": 53,
+          "1_winogrande": 50,
+          "2_wic": 52,
+          "3_copa": 73,
+          "4_piqa": 67,
+          "5_hella": 53,
+          "6_social": 57,
+          "7_openbook": 64,
+          "8_subject": 54,
+          "9_tweet": 52,
+          "10_bbc": 73,
+          "11_hella": 56,
+          "12_movie": 69,
+          "13_paws": 62,
+          "14_emotion": 44,
+          "15_intent2": 77,
+          "16_yelp": 79,
+          "17_climate": 42,
+          "18_ledgar": 79,
+          "19_social": 60,
+          "20_winogrande": 49,
+          "21_wic": 53,
+          "22_mrpc": 46,
+          "23_openbook": 62,
+          "24_winogrande": 56,
+          "25_wic": 53,
+          "26_mrpc": 47,
+          "27_openbook": 67,
+          "28_winogrande": 54,
+          "29_wic": 51,
+          "30_mrpc": 49,
+          "31_openbook": 65,
+          "32_piqa": 64,
+          "33_sciq": 69,
+          "34_cola": 59,
+          "35_poem": 44,
+          "36_news": 70,
+          "37_entity": 78,
+          "38_trec": 70,
+          "39_wiki": 76
+        },
+        "invalid": 0,
+        "brier": 0.338558747541242,
+        "confidence": 0.7661795483489547,
+        "ece10": 0.022011600406194595,
+        "nll": 0.5662394775513652
+      }
+    },
+    "delta": {
+      "nimble-gold": {
+        "pp": 0.125,
+        "ci95": [
+          -0.375,
+          0.625
+        ],
+        "wins": 35,
+        "losses": 31,
+        "both": 2365,
+        "task_ci95": [
+          -0.21875,
+          0.53125
+        ],
+        "tasks_won": 7,
+        "tasks_lost": 7
+      },
+      "adaptive-gold": {
+        "pp": 0.21875,
+        "ci95": [
+          -0.25,
+          0.6875
+        ],
+        "wins": 36,
+        "losses": 29,
+        "both": 2367,
+        "task_ci95": [
+          -0.1875,
+          0.6875
+        ],
+        "tasks_won": 8,
+        "tasks_lost": 7
+      },
+      "q35-gold": {
+        "pp": 0.0625,
+        "ci95": [
+          -0.40625,
+          0.53125
+        ],
+        "wins": 33,
+        "losses": 31,
+        "both": 2365,
+        "task_ci95": [
+          -0.21875,
+          0.40703124999998863
+        ],
+        "tasks_won": 5,
+        "tasks_lost": 5
+      },
+      "nimble-adaptive": {
+        "pp": -0.09375,
+        "ci95": [
+          -0.28125,
+          0.09375
+        ],
+        "wins": 3,
+        "losses": 6,
+        "both": 2397,
+        "task_ci95": [
+          -0.28125,
+          0.0625
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 4
+      },
+      "q35-adaptive": {
+        "pp": -0.15625,
+        "ci95": [
+          -0.34375,
+          0.03125
+        ],
+        "wins": 3,
+        "losses": 8,
+        "both": 2395,
+        "task_ci95": [
+          -0.40625,
+          0.0625
+        ],
+        "tasks_won": 2,
+        "tasks_lost": 5
+      },
+      "nimble-q35": {
+        "pp": 0.0625,
+        "ci95": [
+          -0.09375,
+          0.21875
+        ],
+        "wins": 5,
+        "losses": 3,
+        "both": 2395,
+        "task_ci95": [
+          -0.09375,
+          0.21875
+        ],
+        "tasks_won": 4,
+        "tasks_lost": 2
+      }
+    },
+    "uniform": 0.3925,
+    "majority_position": 0.44781249999999995
+  },
+  "s1mb": {
+    "gold": {
+      "macro": 0.5666666666666667,
+      "by_task": {
+        "arct": 0.62,
+        "boardgameqa": 0.42,
+        "corr2cause": 0.31,
+        "lonli": 0.74,
+        "miqa": 0.89,
+        "temporal-nli": 0.42
+      }
+    },
+    "adaptive": {
+      "macro": 0.5666666666666667,
+      "by_task": {
+        "arct": 0.62,
+        "boardgameqa": 0.41,
+        "corr2cause": 0.31,
+        "lonli": 0.75,
+        "miqa": 0.89,
+        "temporal-nli": 0.42
+      }
+    },
+    "nimble": {
+      "macro": 0.5633333333333334,
+      "by_task": {
+        "arct": 0.62,
+        "boardgameqa": 0.41,
+        "corr2cause": 0.31,
+        "lonli": 0.73,
+        "miqa": 0.89,
+        "temporal-nli": 0.42
+      }
+    },
+    "q35": {
+      "macro": 0.565,
+      "by_task": {
+        "arct": 0.62,
+        "boardgameqa": 0.4,
+        "corr2cause": 0.31,
+        "lonli": 0.75,
+        "miqa": 0.89,
+        "temporal-nli": 0.42
+      }
+    },
+    "published_jev_113": {
+      "macro": 0.7483333333333334,
+      "by_task": {
+        "arct": 0.95,
+        "boardgameqa": 0.61,
+        "corr2cause": 0.4,
+        "lonli": 0.91,
+        "miqa": 0.94,
+        "temporal-nli": 0.68
+      }
+    }
+  },
+  "probe151": {
+    "gold": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "adaptive": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "nimble": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    },
+    "q35": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 159,
+      "by_task": {
+        "order": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "cause": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "binding": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 160,
+      "changed_correct": 159
+    }
+  },
+  "probe153": {
+    "gold": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "adaptive": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "nimble": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    },
+    "q35": {
+      "correct": 319,
+      "both_wordings": 159,
+      "both_contexts": 159,
+      "all_four": 79,
+      "rephrase_flips": 1,
+      "context_flips": 119,
+      "by_task": {
+        "negation": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "ambiguity": {
+          "correct": 80,
+          "all_four": 20
+        },
+        "causality": {
+          "correct": 79,
+          "all_four": 19
+        },
+        "uncertain": {
+          "correct": 80,
+          "all_four": 20
+        }
+      },
+      "change_pairs": 120,
+      "changed_correct": 119
+    }
+  }
+}

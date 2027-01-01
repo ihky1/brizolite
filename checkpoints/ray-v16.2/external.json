@@ -1,0 +1,113 @@
+{
+  "digest": "a220f02b805305ac086f63194b48a3663cef357def9795468faf6341622ca7cf",
+  "sources": {
+    "logical_fallacies": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "logical_fallacies/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "87eefcf75ec88f69379d848bddab3f8936e4d340ef1e51498c334c5a76031fe7"
+    },
+    "high_school_geography": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "high_school_geography/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "d083f0a37e9802ff70af8c0ccee95dc6836d80db74f45327519756327076a2c1"
+    },
+    "business_ethics": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "business_ethics/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "7910a4b8236c64ef339410a41d5806637087c84635278dda0ff674b8f894dfbb"
+    },
+    "conceptual_physics": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "conceptual_physics/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "c66a861048a25f96baa59517b613c3ed1a26abf4d7717ae5aab2da29bac7fa70"
+    },
+    "prehistory": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "prehistory/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "f4cf1e103e6494dd2f77bd1d732b58d8386cc3182346609b7c04353207122a25"
+    },
+    "marketing": {
+      "repo": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "file": "marketing/test-00000-of-00001.parquet",
+      "license": [
+        "mit"
+      ],
+      "sha256": "3c975f1b0dc699b113fe9ac9a438cda04995b5fab8613e949693cd85e360240a"
+    },
+    "swag": {
+      "repo": "allenai/swag",
+      "revision": "dc48148372b3853a9c7bae7bb06c161b46d8364a",
+      "file": "regular/validation-00000-of-00001.parquet",
+      "license": [
+        "unknown"
+      ],
+      "sha256": "647853ce22228033dd6bbcc79c93d50620c62a66c1a9ad1ec115129aa574bba0"
+    },
+    "rte": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "rte/validation-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "fb2aa2e04f551133ba663617a15ae133dc22b0f6a969bc0629b5ea6003ee9cf8"
+    },
+    "science": {
+      "repo": "allenai/sciq",
+      "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "file": "data/train-00000-of-00001.parquet",
+      "license": [
+        "cc-by-nc-3.0"
+      ],
+      "sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167"
+    },
+    "grammar": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "cola/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "2e7538afa2000e63f5343f16a758d75c452661a384208399d2035cd2fce45c33"
+    },
+    "sentiment": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "sst2/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229"
+    },
+    "duplicates": {
+      "repo": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "file": "qqp/train-00000-of-00001.parquet",
+      "license": [
+        "other"
+      ],
+      "sha256": "4d6f02e643f7c36e9a4f7d4971a5ee9bd74063a319452fe6c87850c739774cd7"
+    }
+  }
+}

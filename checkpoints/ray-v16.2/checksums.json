@@ -1,0 +1,7 @@
+{
+  "adaptive.safetensors": "fe777ca527b881d447f5c6be4e2a86579be155da884b9672bbc78007cd44fe9d",
+  "nimble.safetensors": "9cf02bce0dd612b435ac117415befee1fccb9d5bb331524adc1e9c96485438f0",
+  "predictions.json": "30dcd68ce45b41a1a8198a5a3d7bb4ced5891c11cd94a1dc1feadec8d2f8deb0",
+  "q35.safetensors": "178022ab4ab2c7ad008d9c5b12fce2a91ef1043110d7c713cf05707f4f38a0d9",
+  "training.json": "e0685ba030de9efc49a5c4c722f3cb3e11062c96d1cbaa01c887b038aeea4a4f"
+}
