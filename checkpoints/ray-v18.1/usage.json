@@ -1,0 +1,9 @@
+{
+  "seeds": [17, 29, 43],
+  "modal_app": "ap-4O1nIggEHBtAWaXGhE7tzV",
+  "state": "stopped",
+  "platform_preemptions": 1,
+  "modal_job_usd": 1.24919041,
+  "modal_billed_usd": 0,
+  "wall_seconds": 495
+}

@@ -1,0 +1,20 @@
+{
+  "base-diagnostics.json": "9825dd155b2041e2bf34b02ae15c84d341e82633cd12a637f7d777138561775f",
+  "base-plain-17.safetensors": "e0b486558eff751dfcd707bb32d03d165aecedf657af5574e2a84b71ddc4d3e4",
+  "base-plain-29.safetensors": "133e0ea826d901126c0cb392fcec1d4dce0da554965ee9fc1b0ad0a3a6f0ab10",
+  "base-plain-43.safetensors": "a69e84a01637df5ec0f51e617f397db36b53ef195836796bc4d40cba16208cb8",
+  "base-predictions.json": "24cbc443f88ba3754029e5cac321d2a62561e57921a3037da670a54994dba98c",
+  "base-prism-17.safetensors": "bdeee959c3f533006844f01adabf3473deadff5f2b72d3f38728a17d460883df",
+  "base-prism-29.safetensors": "62077be0a1411a3f144fcb44c82c8052c67addfd3e4a49f082a660c5cef95421",
+  "base-prism-43.safetensors": "7d638f16e8ff8007704e3593092d023f61259ee083ce53e4dadbcbbaab9e165f",
+  "base-training.json": "7ee0aeef06eaa853643c19be45dcde7b3f245589198dbb2316015efef3e8272a",
+  "know-diagnostics.json": "e811ff6f5f714535e92061807de855400d995a67871a82f62b957d6da8633cf3",
+  "know-plain-17.safetensors": "4dc5721178373ff2f568eab543c63f843bc534510eea3b2a740d64c5ac5533d5",
+  "know-plain-29.safetensors": "d4c6fb46121fad3c58be326f713a14a79448e1a1e166a2c18945da1abcfc8b56",
+  "know-plain-43.safetensors": "106ecfb44d459d22be808cb3f5014f3f19b8f6443895a5ec179d28a0a19bc689",
+  "know-predictions.json": "f9defd1ca52b6f809dbbc1ae5f6bf2c37520782115fd52bc884e2a13c6dbb7a6",
+  "know-prism-17.safetensors": "dbb717b43510ba21a333475a3823a42808c79f36a68d8b514927406edae3b5c2",
+  "know-prism-29.safetensors": "a12e2ebacb1346084d74a876b25e43a36c0cd0b4cd42e67a611985ee274738f2",
+  "know-prism-43.safetensors": "b8dfb461d506ef2b611a9371852074b728af3fb6e84ac5cbe87705253b6dbb16",
+  "know-training.json": "85b9f6bd5c8218f52518e7c2bfe6c4ad913c97c5be772eb9fc6782cbcdd664e8"
+}

@@ -1,0 +1,46 @@
+{
+  "splits": [
+    8192,
+    2048,
+    512,
+    3560
+  ],
+  "sources": {
+    "winogrande": [
+      "allenai/winogrande",
+      "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "unspecified",
+      "winogrande_xl",
+      "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+    ],
+    "wic": [
+      "aps/super_glue",
+      "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+      "other",
+      "wic",
+      "22cc5df62bf76c8ed47ea0c92b4bb1bce698984ac1c10493250365d3419ac6da"
+    ]
+  },
+  "families": [
+    "badges",
+    "lockers_uk",
+    "sum",
+    "conditional",
+    "winogrande",
+    "wic"
+  ],
+  "prism": "695fae5877f8fe1658987bbc4ab9c9342a14530eee3acee3be6e28d42446fb1b",
+  "parent": {
+    "base-predictions.json": "760deb2f035c822ae6f2805d279f29500ae7e5fb80b4a3ef8e8fed2bf867893a",
+    "base-training.json": "2e7a966336b1e947fef91823336e84e1cb30cbab80540b9f4cbb34933f0e5fe2",
+    "base.safetensors": "83c081c2d69ddbfd90f7dee16e4699825d47a2dfeca53881ec76091d5c40ce67",
+    "know-predictions.json": "6e2700c3e8cf5b78a93d7a3725c469eb194680f330f1df37e83eda90acc4dc91",
+    "know-training.json": "f62eb50bd1b0cbd4a4a1ccc7921e1917d558debbfbd25278765e8b470cfe0e8e",
+    "know.safetensors": "86851d8e2270c1b6c95d50db0d2a3d5cca5b222c65550670b91b30b7718f268a"
+  },
+  "test_sha256": "5d3b2f30215a85923bd4f3f1fac682b6aeb3d25e83a3f24e56d867d85b3ec6f4",
+  "hashes": {
+    "ids.bin": "ccb891c58ed857e57fcfc5c325673af3b2c8002851172845b6a30a05fb70b149",
+    "meta.json": "008bfc85ab11d3fe43390baa8cf9c2ec4ac975876af6dd9ae346912fad425330"
+  }
+}
