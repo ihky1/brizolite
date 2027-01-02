@@ -1,0 +1,34 @@
+{
+  "stages": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "count": 1024,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "train_lines": 15166,
+  "total_lines": 17005,
+  "test_sha256": "54f1c3c0011a844c7af0df606c9f8fdae63bd05a00736c936a48b413b40323e9",
+  "routed": 1200,
+  "parent": {
+    "base-predictions.json": "760deb2f035c822ae6f2805d279f29500ae7e5fb80b4a3ef8e8fed2bf867893a",
+    "base-training.json": "2e7a966336b1e947fef91823336e84e1cb30cbab80540b9f4cbb34933f0e5fe2",
+    "base.safetensors": "83c081c2d69ddbfd90f7dee16e4699825d47a2dfeca53881ec76091d5c40ce67",
+    "know-predictions.json": "6e2700c3e8cf5b78a93d7a3725c469eb194680f330f1df37e83eda90acc4dc91",
+    "know-training.json": "f62eb50bd1b0cbd4a4a1ccc7921e1917d558debbfbd25278765e8b470cfe0e8e",
+    "know.safetensors": "86851d8e2270c1b6c95d50db0d2a3d5cca5b222c65550670b91b30b7718f268a"
+  },
+  "prism": "695fae5877f8fe1658987bbc4ab9c9342a14530eee3acee3be6e28d42446fb1b",
+  "hashes": {
+    "labels.json": "b03af20498ee6006915d17e82038dee793d3804d35d5718a33cc1ab9bac64c1a",
+    "bench.json": "1887e8ba11837132749bf5e45bb512c81eef445873240beb914b6247f6f0e32e",
+    "qwen.json": "e088e3acc8a7c85462f3f2ad47afab519a31eee9bb8623cc24f52f8065f75d81",
+    "ettin.json": "6359090188a4dab21a16db505e2952c85c23f14bc4155ac9cbafb9cf0fe507b3"
+  }
+}

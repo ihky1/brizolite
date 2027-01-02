@@ -1,0 +1,974 @@
+{
+  "metrics": {
+    "base": {
+      "runs": {
+        "17": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8743055555555556,
+            "operation": 0.8739583333333333,
+            "quantity": 1.0,
+            "action": 0.8274305555555556,
+            "slots": 0.81328125,
+            "changed": 0.6721556886227545,
+            "all_steps": 0.5666666666666667,
+            "final": 0.5666666666666667,
+            "copy_final": 0.05625,
+            "accuracy": 0.6263888888888889,
+            "unhandled": 203,
+            "executed": 720,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5625,
+            "all_three": 0.5625,
+            "both_facts": 0.6125,
+            "both_wordings": 0.5666666666666667,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.12222222222222222,
+              "conditional": 0.38333333333333336
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.1,
+              "conditional": 0.16666666666666666
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.9104166666666667,
+            "operation": 0.96875,
+            "quantity": 1.0,
+            "action": 0.9104166666666667,
+            "slots": 0.9598958333333333,
+            "changed": 0.9104166666666667,
+            "all_steps": 0.9104166666666667,
+            "final": 0.9104166666666667,
+            "copy_final": 0.0,
+            "accuracy": 0.9208333333333333,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.675,
+            "active": 0.8375,
+            "passive": 0.9833333333333333,
+            "group_answer": 0.7166666666666667
+          }
+        },
+        "29": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.7795138888888888,
+            "operation": 0.8215277777777777,
+            "quantity": 0.578239608801956,
+            "action": 0.7701388888888889,
+            "slots": 0.5511284722222223,
+            "changed": 0.561751497005988,
+            "all_steps": 0.5125,
+            "final": 0.5145833333333333,
+            "copy_final": 0.05625,
+            "accuracy": 0.5263888888888889,
+            "unhandled": 328,
+            "executed": 401,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5,
+            "all_three": 0.5083333333333333,
+            "both_facts": 0.5083333333333333,
+            "both_wordings": 0.5083333333333333,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.011111111111111112,
+              "conditional": 0.09444444444444444
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.008333333333333333,
+              "conditional": 0.05
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.8666666666666667,
+            "operation": 1.0,
+            "quantity": 1.0,
+            "action": 0.8666666666666667,
+            "slots": 0.9333333333333333,
+            "changed": 0.8666666666666667,
+            "all_steps": 0.8666666666666667,
+            "final": 0.8666666666666667,
+            "copy_final": 0.0,
+            "accuracy": 0.8666666666666667,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.4666666666666667,
+            "active": 0.7333333333333333,
+            "passive": 1.0,
+            "group_answer": 0.4666666666666667
+          }
+        },
+        "43": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8916666666666667,
+            "operation": 0.8270833333333333,
+            "quantity": 1.0,
+            "action": 0.7944444444444444,
+            "slots": 0.7990451388888888,
+            "changed": 0.6336077844311377,
+            "all_steps": 0.51875,
+            "final": 0.51875,
+            "copy_final": 0.05625,
+            "accuracy": 0.5833333333333334,
+            "unhandled": 222,
+            "executed": 720,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5125,
+            "all_three": 0.45416666666666666,
+            "both_facts": 0.5458333333333333,
+            "both_wordings": 0.5041666666666667,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 0.8888888888888888,
+              "sum": 0.14444444444444443,
+              "conditional": 0.3
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.008333333333333333,
+              "conditional": 0.06666666666666667
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.5416666666666666,
+            "operation": 0.5958333333333333,
+            "quantity": 1.0,
+            "action": 0.5416666666666666,
+            "slots": 0.7770833333333333,
+            "changed": 0.5416666666666666,
+            "all_steps": 0.5416666666666666,
+            "final": 0.5416666666666666,
+            "copy_final": 0.0,
+            "accuracy": 0.5520833333333334,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.1,
+            "active": 0.775,
+            "passive": 0.30833333333333335,
+            "group_answer": 0.1
+          }
+        }
+      },
+      "mean": {
+        "world": {
+          "initial": 1.0,
+          "binding": 0.8484953703703703,
+          "operation": 0.8408564814814814,
+          "quantity": 0.8594132029339853,
+          "action": 0.7973379629629629,
+          "slots": 0.7211516203703704,
+          "changed": 0.6225049900199601,
+          "all_steps": 0.5326388888888889,
+          "final": 0.5333333333333333,
+          "copy_final": 0.05625,
+          "accuracy": 0.5787037037037037,
+          "unhandled": 251.0,
+          "executed": 613.6666666666666,
+          "simulator_mismatch": 0.0,
+          "causal_pairs": 0.525,
+          "all_three": 0.5083333333333333,
+          "both_facts": 0.5555555555555555,
+          "both_wordings": 0.5263888888888889,
+          "families": {
+            "badges": 1.0,
+            "lockers_uk": 0.9629629629629629,
+            "sum": 0.0925925925925926,
+            "conditional": 0.25925925925925924
+          },
+          "final_by_family": {
+            "badges": 1.0,
+            "lockers_uk": 1.0,
+            "sum": 0.03888888888888889,
+            "conditional": 0.09444444444444444
+          }
+        },
+        "payment": {
+          "initial": 1.0,
+          "binding": 0.7729166666666667,
+          "operation": 0.8548611111111111,
+          "quantity": 1.0,
+          "action": 0.7729166666666667,
+          "slots": 0.8901041666666666,
+          "changed": 0.7729166666666667,
+          "all_steps": 0.7729166666666667,
+          "final": 0.7729166666666667,
+          "copy_final": 0.0,
+          "accuracy": 0.7798611111111112,
+          "unhandled": 0.0,
+          "executed": 480.0,
+          "simulator_mismatch": 0.0,
+          "group_final": 0.4138888888888889,
+          "active": 0.7819444444444444,
+          "passive": 0.763888888888889,
+          "group_answer": 0.4277777777777778
+        }
+      },
+      "with_fallback": {
+        "base": {
+          "mean": 0.6089506172839506,
+          "seeds": [
+            0.6412037037037037,
+            0.5745370370370371,
+            0.611111111111111
+          ]
+        }
+      }
+    },
+    "know": {
+      "runs": {
+        "17": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8923611111111112,
+            "operation": 0.8635416666666667,
+            "quantity": 0.9511002444987775,
+            "action": 0.8350694444444444,
+            "slots": 0.7733506944444445,
+            "changed": 0.6369760479041916,
+            "all_steps": 0.5375,
+            "final": 0.5395833333333333,
+            "copy_final": 0.05625,
+            "accuracy": 0.6277777777777778,
+            "unhandled": 196,
+            "executed": 661,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.525,
+            "all_three": 0.5791666666666667,
+            "both_facts": 0.5791666666666667,
+            "both_wordings": 0.6208333333333333,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.10555555555555556,
+              "conditional": 0.40555555555555556
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.05,
+              "conditional": 0.10833333333333334
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.6333333333333333,
+            "operation": 1.0,
+            "quantity": 1.0,
+            "action": 0.6333333333333333,
+            "slots": 0.8166666666666667,
+            "changed": 0.6333333333333333,
+            "all_steps": 0.6333333333333333,
+            "final": 0.6333333333333333,
+            "copy_final": 0.0,
+            "accuracy": 0.6333333333333333,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.016666666666666666,
+            "active": 0.26666666666666666,
+            "passive": 1.0,
+            "group_answer": 0.016666666666666666
+          }
+        },
+        "29": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8055555555555556,
+            "operation": 0.7381944444444445,
+            "quantity": 0.7188264058679706,
+            "action": 0.6861111111111111,
+            "slots": 0.5936631944444445,
+            "changed": 0.5568862275449101,
+            "all_steps": 0.49583333333333335,
+            "final": 0.49583333333333335,
+            "copy_final": 0.05625,
+            "accuracy": 0.5375,
+            "unhandled": 304,
+            "executed": 473,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.49583333333333335,
+            "all_three": 0.5083333333333333,
+            "both_facts": 0.5083333333333333,
+            "both_wordings": 0.5375,
+            "families": {
+              "badges": 0.9833333333333333,
+              "lockers_uk": 1.0,
+              "sum": 0.05,
+              "conditional": 0.11666666666666667
+            },
+            "final_by_family": {
+              "badges": 0.9833333333333333,
+              "lockers_uk": 1.0,
+              "sum": 0.0,
+              "conditional": 0.0
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.78125,
+            "operation": 1.0,
+            "quantity": 1.0,
+            "action": 0.78125,
+            "slots": 0.890625,
+            "changed": 0.78125,
+            "all_steps": 0.78125,
+            "final": 0.78125,
+            "copy_final": 0.0,
+            "accuracy": 0.78125,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.23333333333333334,
+            "active": 0.5625,
+            "passive": 1.0,
+            "group_answer": 0.23333333333333334
+          }
+        },
+        "43": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.9180555555555555,
+            "operation": 0.8256944444444444,
+            "quantity": 1.0,
+            "action": 0.8090277777777778,
+            "slots": 0.8243923611111111,
+            "changed": 0.6392215568862275,
+            "all_steps": 0.5229166666666667,
+            "final": 0.525,
+            "copy_final": 0.05625,
+            "accuracy": 0.6555555555555556,
+            "unhandled": 152,
+            "executed": 720,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5083333333333333,
+            "all_three": 0.5416666666666666,
+            "both_facts": 0.55,
+            "both_wordings": 0.6583333333333333,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.17222222222222222,
+              "conditional": 0.45
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.016666666666666666,
+              "conditional": 0.08333333333333333
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.5625,
+            "operation": 1.0,
+            "quantity": 1.0,
+            "action": 0.5625,
+            "slots": 0.78125,
+            "changed": 0.5625,
+            "all_steps": 0.5625,
+            "final": 0.5625,
+            "copy_final": 0.0,
+            "accuracy": 0.5625,
+            "unhandled": 0,
+            "executed": 480,
+            "simulator_mismatch": 0,
+            "group_final": 0.008333333333333333,
+            "active": 0.125,
+            "passive": 1.0,
+            "group_answer": 0.008333333333333333
+          }
+        }
+      },
+      "mean": {
+        "world": {
+          "initial": 1.0,
+          "binding": 0.8719907407407407,
+          "operation": 0.8091435185185185,
+          "quantity": 0.8899755501222494,
+          "action": 0.7767361111111111,
+          "slots": 0.73046875,
+          "changed": 0.6110279441117764,
+          "all_steps": 0.5187499999999999,
+          "final": 0.5201388888888889,
+          "copy_final": 0.05625,
+          "accuracy": 0.6069444444444444,
+          "unhandled": 217.33333333333334,
+          "executed": 618.0,
+          "simulator_mismatch": 0.0,
+          "causal_pairs": 0.5097222222222223,
+          "all_three": 0.5430555555555555,
+          "both_facts": 0.5458333333333333,
+          "both_wordings": 0.6055555555555555,
+          "families": {
+            "badges": 0.9944444444444445,
+            "lockers_uk": 1.0,
+            "sum": 0.10925925925925926,
+            "conditional": 0.3240740740740741
+          },
+          "final_by_family": {
+            "badges": 0.9944444444444445,
+            "lockers_uk": 1.0,
+            "sum": 0.022222222222222223,
+            "conditional": 0.06388888888888888
+          }
+        },
+        "payment": {
+          "initial": 1.0,
+          "binding": 0.6590277777777778,
+          "operation": 1.0,
+          "quantity": 1.0,
+          "action": 0.6590277777777778,
+          "slots": 0.8295138888888888,
+          "changed": 0.6590277777777778,
+          "all_steps": 0.6590277777777778,
+          "final": 0.6590277777777778,
+          "copy_final": 0.0,
+          "accuracy": 0.6590277777777778,
+          "unhandled": 0.0,
+          "executed": 480.0,
+          "simulator_mismatch": 0.0,
+          "group_final": 0.08611111111111112,
+          "active": 0.31805555555555554,
+          "passive": 1.0,
+          "group_answer": 0.08611111111111112
+        }
+      },
+      "with_fallback": {
+        "know": {
+          "mean": 0.6708333333333334,
+          "seeds": [
+            0.6837962962962963,
+            0.625,
+            0.7037037037037037
+          ]
+        }
+      }
+    },
+    "ettin": {
+      "runs": {
+        "17": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8684027777777777,
+            "operation": 0.8815972222222223,
+            "quantity": 0.7127139364303179,
+            "action": 0.8524305555555556,
+            "slots": 0.6447916666666667,
+            "changed": 0.6208832335329342,
+            "all_steps": 0.58125,
+            "final": 0.58125,
+            "copy_final": 0.05625,
+            "accuracy": 0.5291666666666667,
+            "unhandled": 327,
+            "executed": 471,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5375,
+            "all_three": 0.4625,
+            "both_facts": 0.4625,
+            "both_wordings": 0.4666666666666667,
+            "families": {
+              "badges": 0.8888888888888888,
+              "lockers_uk": 0.8333333333333334,
+              "sum": 0.08333333333333333,
+              "conditional": 0.3111111111111111
+            },
+            "final_by_family": {
+              "badges": 0.9666666666666667,
+              "lockers_uk": 1.0,
+              "sum": 0.03333333333333333,
+              "conditional": 0.325
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.30833333333333335,
+            "operation": 0.30833333333333335,
+            "quantity": 0.775,
+            "action": 0.30833333333333335,
+            "slots": 0.5473958333333333,
+            "changed": 0.30833333333333335,
+            "all_steps": 0.30833333333333335,
+            "final": 0.30833333333333335,
+            "copy_final": 0.0,
+            "accuracy": 0.3104166666666667,
+            "unhandled": 108,
+            "executed": 372,
+            "simulator_mismatch": 0,
+            "group_final": 0.10833333333333334,
+            "active": 0.3458333333333333,
+            "passive": 0.2708333333333333,
+            "group_answer": 0.10833333333333334
+          }
+        },
+        "29": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8934027777777778,
+            "operation": 0.8722222222222222,
+            "quantity": 0.8740831295843521,
+            "action": 0.8270833333333333,
+            "slots": 0.7296875,
+            "changed": 0.6279940119760479,
+            "all_steps": 0.5354166666666667,
+            "final": 0.5395833333333333,
+            "copy_final": 0.05625,
+            "accuracy": 0.5777777777777777,
+            "unhandled": 240,
+            "executed": 583,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5166666666666667,
+            "all_three": 0.525,
+            "both_facts": 0.525,
+            "both_wordings": 0.5333333333333333,
+            "families": {
+              "badges": 0.9055555555555556,
+              "lockers_uk": 1.0,
+              "sum": 0.11666666666666667,
+              "conditional": 0.28888888888888886
+            },
+            "final_by_family": {
+              "badges": 0.95,
+              "lockers_uk": 1.0,
+              "sum": 0.03333333333333333,
+              "conditional": 0.175
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.15,
+            "operation": 0.16666666666666666,
+            "quantity": 0.8041666666666667,
+            "action": 0.15,
+            "slots": 0.4901041666666667,
+            "changed": 0.15,
+            "all_steps": 0.15,
+            "final": 0.15,
+            "copy_final": 0.0,
+            "accuracy": 0.17291666666666666,
+            "unhandled": 94,
+            "executed": 386,
+            "simulator_mismatch": 0,
+            "group_final": 0.0,
+            "active": 0.10416666666666667,
+            "passive": 0.19583333333333333,
+            "group_answer": 0.0
+          }
+        },
+        "43": {
+          "world": {
+            "initial": 1.0,
+            "binding": 0.8003472222222222,
+            "operation": 0.8003472222222222,
+            "quantity": 0.578239608801956,
+            "action": 0.8003472222222222,
+            "slots": 0.5657986111111111,
+            "changed": 0.5658682634730539,
+            "all_steps": 0.5229166666666667,
+            "final": 0.5229166666666667,
+            "copy_final": 0.05625,
+            "accuracy": 0.37083333333333335,
+            "unhandled": 452,
+            "executed": 401,
+            "simulator_mismatch": 0,
+            "causal_pairs": 0.5,
+            "all_three": 0.2833333333333333,
+            "both_facts": 0.2916666666666667,
+            "both_wordings": 0.2833333333333333,
+            "families": {
+              "badges": 1.0,
+              "lockers_uk": 0.4222222222222222,
+              "sum": 0.0,
+              "conditional": 0.06111111111111111
+            },
+            "final_by_family": {
+              "badges": 1.0,
+              "lockers_uk": 1.0,
+              "sum": 0.0,
+              "conditional": 0.09166666666666666
+            }
+          },
+          "payment": {
+            "initial": 1.0,
+            "binding": 0.43125,
+            "operation": 0.4395833333333333,
+            "quantity": 0.76875,
+            "action": 0.43125,
+            "slots": 0.6057291666666667,
+            "changed": 0.43125,
+            "all_steps": 0.43125,
+            "final": 0.43125,
+            "copy_final": 0.0,
+            "accuracy": 0.4354166666666667,
+            "unhandled": 111,
+            "executed": 369,
+            "simulator_mismatch": 0,
+            "group_final": 0.13333333333333333,
+            "active": 0.37916666666666665,
+            "passive": 0.48333333333333334,
+            "group_answer": 0.13333333333333333
+          }
+        }
+      },
+      "mean": {
+        "world": {
+          "initial": 1.0,
+          "binding": 0.854050925925926,
+          "operation": 0.8513888888888889,
+          "quantity": 0.721678891605542,
+          "action": 0.8266203703703704,
+          "slots": 0.6467592592592593,
+          "changed": 0.6049151696606786,
+          "all_steps": 0.5465277777777778,
+          "final": 0.5479166666666667,
+          "copy_final": 0.05625,
+          "accuracy": 0.4925925925925925,
+          "unhandled": 339.6666666666667,
+          "executed": 485.0,
+          "simulator_mismatch": 0.0,
+          "causal_pairs": 0.5180555555555556,
+          "all_three": 0.42361111111111116,
+          "both_facts": 0.42638888888888893,
+          "both_wordings": 0.42777777777777776,
+          "families": {
+            "badges": 0.9314814814814815,
+            "lockers_uk": 0.7518518518518519,
+            "sum": 0.06666666666666667,
+            "conditional": 0.22037037037037036
+          },
+          "final_by_family": {
+            "badges": 0.9722222222222222,
+            "lockers_uk": 1.0,
+            "sum": 0.022222222222222223,
+            "conditional": 0.19722222222222222
+          }
+        },
+        "payment": {
+          "initial": 1.0,
+          "binding": 0.2965277777777778,
+          "operation": 0.3048611111111111,
+          "quantity": 0.7826388888888888,
+          "action": 0.2965277777777778,
+          "slots": 0.5477430555555556,
+          "changed": 0.2965277777777778,
+          "all_steps": 0.2965277777777778,
+          "final": 0.2965277777777778,
+          "copy_final": 0.0,
+          "accuracy": 0.30624999999999997,
+          "unhandled": 104.33333333333333,
+          "executed": 375.6666666666667,
+          "simulator_mismatch": 0.0,
+          "group_final": 0.08055555555555556,
+          "active": 0.27638888888888885,
+          "passive": 0.31666666666666665,
+          "group_answer": 0.08055555555555556
+        }
+      },
+      "with_fallback": {
+        "base": {
+          "mean": 0.5515432098765432,
+          "seeds": [
+            0.576388888888889,
+            0.6087962962962963,
+            0.4694444444444444
+          ]
+        },
+        "know": {
+          "mean": 0.5945987654320987,
+          "seeds": [
+            0.6180555555555556,
+            0.6518518518518518,
+            0.5138888888888888
+          ]
+        }
+      }
+    },
+    "base_plain": {
+      "runs": {
+        "17": {
+          "macro": 0.42546296296296293,
+          "accuracy": 0.3069444444444444,
+          "final": 0.0,
+          "external": 0.6625000000000001,
+          "all_three": 0.025
+        },
+        "29": {
+          "macro": 0.4412037037037037,
+          "accuracy": 0.33055555555555555,
+          "final": 0.0,
+          "external": 0.6625,
+          "all_three": 0.025
+        },
+        "43": {
+          "macro": 0.4421296296296296,
+          "accuracy": 0.32361111111111107,
+          "final": 0.0,
+          "external": 0.6791666666666667,
+          "all_three": 0.020833333333333332
+        }
+      },
+      "mean": {
+        "macro": 0.4362654320987654,
+        "accuracy": 0.32037037037037036,
+        "final": 0.0,
+        "external": 0.6680555555555556,
+        "all_three": 0.02361111111111111
+      }
+    },
+    "base_prism": {
+      "runs": {
+        "17": {
+          "macro": 0.42083333333333334,
+          "accuracy": 0.29583333333333334,
+          "final": 0.0,
+          "external": 0.6708333333333334,
+          "all_three": 0.016666666666666666
+        },
+        "29": {
+          "macro": 0.4375,
+          "accuracy": 0.32083333333333336,
+          "final": 0.0,
+          "external": 0.6708333333333334,
+          "all_three": 0.029166666666666667
+        },
+        "43": {
+          "macro": 0.42407407407407405,
+          "accuracy": 0.30277777777777776,
+          "final": 0.0,
+          "external": 0.6666666666666666,
+          "all_three": 0.016666666666666666
+        }
+      },
+      "mean": {
+        "macro": 0.42746913580246915,
+        "accuracy": 0.3064814814814815,
+        "final": 0.0,
+        "external": 0.6694444444444444,
+        "all_three": 0.020833333333333332
+      }
+    },
+    "know_plain": {
+      "runs": {
+        "17": {
+          "macro": 0.5949074074074073,
+          "accuracy": 0.49027777777777776,
+          "final": 0.0020833333333333333,
+          "external": 0.8041666666666667,
+          "all_three": 0.25416666666666665
+        },
+        "29": {
+          "macro": 0.575462962962963,
+          "accuracy": 0.4611111111111111,
+          "final": 0.0,
+          "external": 0.8041666666666667,
+          "all_three": 0.2125
+        },
+        "43": {
+          "macro": 0.5930555555555556,
+          "accuracy": 0.49166666666666664,
+          "final": 0.0020833333333333333,
+          "external": 0.7958333333333334,
+          "all_three": 0.24583333333333332
+        }
+      },
+      "mean": {
+        "macro": 0.5878086419753087,
+        "accuracy": 0.4810185185185185,
+        "final": 0.001388888888888889,
+        "external": 0.8013888888888889,
+        "all_three": 0.23750000000000002
+      }
+    },
+    "know_prism": {
+      "runs": {
+        "17": {
+          "macro": 0.5810185185185185,
+          "accuracy": 0.47361111111111115,
+          "final": 0.0020833333333333333,
+          "external": 0.7958333333333334,
+          "all_three": 0.225
+        },
+        "29": {
+          "macro": 0.5842592592592593,
+          "accuracy": 0.4763888888888888,
+          "final": 0.0,
+          "external": 0.8,
+          "all_three": 0.2375
+        },
+        "43": {
+          "macro": 0.5972222222222222,
+          "accuracy": 0.49583333333333335,
+          "final": 0.0,
+          "external": 0.8,
+          "all_three": 0.24166666666666667
+        }
+      },
+      "mean": {
+        "macro": 0.5875,
+        "accuracy": 0.48194444444444445,
+        "final": 0.0006944444444444445,
+        "external": 0.7986111111111112,
+        "all_three": 0.23472222222222225
+      }
+    }
+  },
+  "contrasts": {
+    "base-base_prism": {
+      "accuracy": {
+        "mean": 0.27222222222222225,
+        "ci95": [
+          0.23703703703703707,
+          0.3078819444444443
+        ]
+      },
+      "final": {
+        "mean": 0.5333333333333333,
+        "ci95": [
+          0.5208333333333333,
+          0.5479166666666666
+        ]
+      }
+    },
+    "base-base_plain": {
+      "accuracy": {
+        "mean": 0.2583333333333333,
+        "ci95": [
+          0.22128472222222223,
+          0.2958333333333333
+        ]
+      },
+      "final": {
+        "mean": 0.5333333333333333,
+        "ci95": [
+          0.5208333333333333,
+          0.5479166666666666
+        ]
+      }
+    },
+    "ettin-base_prism": {
+      "accuracy": {
+        "mean": 0.18611111111111112,
+        "ci95": [
+          0.14907407407407408,
+          0.22361111111111115
+        ]
+      },
+      "final": {
+        "mean": 0.5479166666666666,
+        "ci95": [
+          0.5298611111111111,
+          0.5659722222222222
+        ]
+      }
+    },
+    "ettin-base": {
+      "accuracy": {
+        "mean": -0.0861111111111111,
+        "ci95": [
+          -0.1125,
+          -0.060185185185185175
+        ]
+      },
+      "final": {
+        "mean": 0.014583333333333334,
+        "ci95": [
+          -0.0048611111111111095,
+          0.03333333333333333
+        ]
+      },
+      "payment_group": {
+        "mean": -0.3333333333333333,
+        "ci95": [
+          -0.3944444444444445,
+          -0.26944444444444443
+        ]
+      }
+    },
+    "know-know_prism": {
+      "accuracy": {
+        "mean": 0.12499999999999999,
+        "ci95": [
+          0.08101851851851856,
+          0.16898148148148148
+        ]
+      },
+      "final": {
+        "mean": 0.5194444444444445,
+        "ci95": [
+          0.5097222222222222,
+          0.5298611111111111
+        ]
+      }
+    },
+    "know-know_plain": {
+      "accuracy": {
+        "mean": 0.12592592592592589,
+        "ci95": [
+          0.08101851851851856,
+          0.17037037037037028
+        ]
+      },
+      "final": {
+        "mean": 0.51875,
+        "ci95": [
+          0.5083333333333333,
+          0.5291666666666667
+        ]
+      }
+    },
+    "ettin-know_prism": {
+      "accuracy": {
+        "mean": 0.010648148148148157,
+        "ci95": [
+          -0.03379629629629627,
+          0.05417824074074062
+        ]
+      },
+      "final": {
+        "mean": 0.5472222222222222,
+        "ci95": [
+          0.5291666666666667,
+          0.5659722222222222
+        ]
+      }
+    },
+    "ettin-know": {
+      "accuracy": {
+        "mean": -0.11435185185185184,
+        "ci95": [
+          -0.1425925925925926,
+          -0.0860995370370372
+        ]
+      },
+      "final": {
+        "mean": 0.027777777777777776,
+        "ci95": [
+          0.008333333333333338,
+          0.047222222222222214
+        ]
+      },
+      "payment_group": {
+        "mean": -0.005555555555555551,
+        "ci95": [
+          -0.04444444444444444,
+          0.03611111111111111
+        ]
+      }
+    }
+  }
+}
