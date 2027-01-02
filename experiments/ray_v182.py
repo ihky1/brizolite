@@ -60,13 +60,13 @@ def load_encoder(key,path,device,adapter=None):
     return model
 
 
-def train(feat,valid,stages,seed):
+def train(feat,valid,stages,seed,aux=None):
     torch.manual_seed(seed)
     net = Ground(feat.size(2)).cuda()
     opt = torch.optim.AdamW(net.parameters(),lr=.001)
     rng = np.random.default_rng(seed)
     costs = []
-    for stage in stages:
+    for stage_id,stage in enumerate(stages):
         # Shuffle whole stories. Every step in the current horizon contributes a label.
         labels = [r for s in stage for r in s]
         x,y,t,p,q = zip(*labels)
@@ -79,7 +79,10 @@ def train(feat,valid,stages,seed):
             for batch in np.array_split(rng.permutation(len(stage)),32):
                 idx = (batch[:,None]*size+np.arange(size)).flatten()
                 ids,op,tags,ptr = [a[idx] for a in data]
-                loss = objective(net(feat[ids],valid[ids]),op,tags,ptr)
+                outputs = net(feat[ids],valid[ids])
+                loss = objective(outputs,op,tags,ptr)
+                if aux is not None:
+                    loss = loss+aux(stage_id,outputs,ptr)
                 opt.zero_grad(set_to_none=True)
                 loss.backward()
                 torch.nn.utils.clip_grad_norm_(net.parameters(),1.,error_if_nonfinite=True)
@@ -103,7 +106,7 @@ def measure(lm,net,items,key):
     return dict(samples=samples,ms=np.percentile(samples,[50,95]).tolist(),peak=torch.cuda.max_memory_allocated())
 
 
-def run(key,out,read,audit):
+def run(key,out,read,audit,aux=None,control=None):
     start = clock()
     spec = read('models')[key]
     if key=='ettin':
@@ -135,7 +138,7 @@ def run(key,out,read,audit):
     for seed in SEEDS:
         torch.cuda.reset_peak_memory_stats()
         begin = clock()
-        net,costs = train(feat,valid,stages,seed)
+        net,costs = train(feat,valid,stages,seed,aux)
         stats['train_s'][seed] = clock()-begin
         stats['costs'][seed] = costs
         stats['trainable'] = sum(p.numel() for p in net.parameters())
@@ -146,6 +149,8 @@ def run(key,out,read,audit):
             scores = [torch.cat(a).cpu().numpy() for a in zip(*raw)]
             assert all(np.isfinite(a).all() for a in scores)
             np.savez_compressed(out/f'{key}-{seed}.npz',intent=scores[0],tags=scores[1],roles=scores[2])
+        if control is not None:
+            control(key,seed,feat[test:],valid[test:],out)
         save_file(net.state_dict(),str(out/f'{key}-{seed}.safetensors'))
         if seed==17:
             stats['timing'] = measure(lm,net,scenes,key)
