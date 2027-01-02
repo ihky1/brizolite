@@ -25,23 +25,23 @@ def cascade(small,large,lines):
     return scores,route
 
 
-def scorer(path,key,seed,device):
+def scorer(path,key,seed,device,root=OUT):
     from tokenizers import Tokenizer
     if key not in ('base','know','ettin') or seed not in SEEDS:
         raise ValueError('Unknown encoder or seed')
     path = Path(path)
-    read = lambda k:json.loads((OUT/(k+'.json')).read_text())
+    read = lambda k:json.loads((root/(k+'.json')).read_text())
     for name,digest in read('models')[key]['files'].items():
         verify(path/name,digest)
-    adapter = OUT.parent/'ray-v18'/(key+'.safetensors')
+    adapter = root.parent/'ray-v18'/(key+'.safetensors')
     if key!='ettin':
         verify(adapter,read('data')['parent'][adapter.name])
     lm = load_encoder(key,path,device,adapter)
     tok = Tokenizer.from_file(str(path/'tokenizer.json'))
     file = f'{key}-{seed}.safetensors'
-    verify(OUT/file,read('checksums')[file])
+    verify(root/file,read('checksums')[file])
     net = Ground(256 if key=='ettin' else 2560)
-    net.load_state_dict(load_file(str(OUT/file)))
+    net.load_state_dict(load_file(str(root/file)))
     net.to(device).eval()
 
     @torch.inference_mode()

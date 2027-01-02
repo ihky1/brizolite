@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "train_lines": 29327,
+  "total_lines": 33340,
+  "test_sha256": "de157b1cb9e0493741bfc88ee0ab30ed8dfae9c2aaaeb6679075ab07174d5777",
+  "routed": 2560,
+  "parent": {
+    "base-predictions.json": "760deb2f035c822ae6f2805d279f29500ae7e5fb80b4a3ef8e8fed2bf867893a",
+    "base-training.json": "2e7a966336b1e947fef91823336e84e1cb30cbab80540b9f4cbb34933f0e5fe2",
+    "base.safetensors": "83c081c2d69ddbfd90f7dee16e4699825d47a2dfeca53881ec76091d5c40ce67",
+    "know-predictions.json": "6e2700c3e8cf5b78a93d7a3725c469eb194680f330f1df37e83eda90acc4dc91",
+    "know-training.json": "f62eb50bd1b0cbd4a4a1ccc7921e1917d558debbfbd25278765e8b470cfe0e8e",
+    "know.safetensors": "86851d8e2270c1b6c95d50db0d2a3d5cca5b222c65550670b91b30b7718f268a"
+  },
+  "prism": "695fae5877f8fe1658987bbc4ab9c9342a14530eee3acee3be6e28d42446fb1b",
+  "hashes": {
+    "labels.json": "434727fec37f22fff3c64aeb0a6e82165d266205f3757a88e23249fbed608cdd",
+    "transitions.json": "20ea717297cf4d459eb5e7638047c90179f336ba1adb15dd58f617eac9d72ef0",
+    "calibration.json": "0fb77154cbd7f8e5ef99397f22beac7e5c2379d9abce79fc47605c5be729b7a6",
+    "bench.json": "c520e676cc1cfa426fe37831444e8eed80ef31ed29eab0315dcd339939742c1e",
+    "qwen.json": "5663d8f00326222495b7504fd82c699c778f47196ee6ae3771c2cd58c21199a0",
+    "ettin.json": "245eeb626feddf19cb9669eecb18a48ab6a2f3fee5ad8cf5683c56846dc8b087"
+  },
+  "train_rows": 40960,
+  "calibration_rows": 3072
+}

@@ -106,7 +106,7 @@ def measure(lm,net,items,key):
     return dict(samples=samples,ms=np.percentile(samples,[50,95]).tolist(),peak=torch.cuda.max_memory_allocated())
 
 
-def run(key,out,read,audit,aux=None,control=None):
+def run(key,out,read,audit,aux=None,control=None,trainer=None):
     start = clock()
     spec = read('models')[key]
     if key=='ettin':
@@ -138,7 +138,7 @@ def run(key,out,read,audit,aux=None,control=None):
     for seed in SEEDS:
         torch.cuda.reset_peak_memory_stats()
         begin = clock()
-        net,costs = train(feat,valid,stages,seed,aux)
+        net,costs = (train if trainer is None else trainer)(feat,valid,stages,seed,aux)
         stats['train_s'][seed] = clock()-begin
         stats['costs'][seed] = costs
         stats['trainable'] = sum(p.numel() for p in net.parameters())

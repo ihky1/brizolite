@@ -1,0 +1,13 @@
+{
+  "base": {
+    "gate-other_roles": 960
+  },
+  "know": {
+    "gate-other_roles": 956,
+    "gate-correct_roles": 4
+  },
+  "ettin": {
+    "gate-other_roles": 547,
+    "gate-correct_roles": 413
+  }
+}
